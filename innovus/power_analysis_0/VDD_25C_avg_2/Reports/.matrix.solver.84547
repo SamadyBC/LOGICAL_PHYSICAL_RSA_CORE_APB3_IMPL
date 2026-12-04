@@ -1,0 +1,28 @@
+
+#================================================
+# Matrix Solver Manager run time performance profile:
+	Stamp Matrix (1): 0.0004 user, 0.0000 system, 0.0004 real seconds
+	Factorize Matrix (1): 0.0486 user, 0.0010 system, 0.0443 real seconds
+	Solve Matrix (1): 0.0002 user, 0.0000 system, 0.0002 real seconds
+		Direct Solve (1): 0.0000 user, 0.0000 system, 0.0000 real seconds
+
+# Matrix Solver Manager memory performance profile:
+	Before DC Factorization: 2160.9320 peak virtual, 2160.9320 current virtual, 623.7840 peak resident, 113.7040 current resident mbytes
+	After DC Factorization: 2168.4480 peak virtual, 2168.4480 current virtual, 623.7840 peak resident, 118.2160 current resident mbytes
+#================================================
+
+#================================================
+# rsa_apb_VDD:0 performance profile:
+	Stamping Stimulus:       0.0001 user, 0.0000 system, 0.0001 real seconds
+	Stamping DC:             0.0002 user, 0.0000 system, 0.0002 real seconds
+	Stamping Transient:      0.0000 user, 0.0000 system, 0.0000 real seconds
+	Stamping Transient Step: 0.0000 user, 0.0000 system, 0.0000 real seconds
+	Stamping Matrix Change:  0.0000 user, 0.0000 system, 0.0000 real seconds
+		Resistor             (10631     ,	0.1701    M):  0.0001 user, 0.0000 system, 0.0001 real seconds
+		VSource              (1         ,	0.0000    M):  0.0000 user, 0.0000 system, 0.0000 real seconds
+		Node                 (10594     ,	0.1271    M):  0.0000 user, 0.0000 system, 0.0000 real seconds
+	Equation Solver:        tesla
+	Factorization Time:     0.0484 user, 0.0010 system, 0.0441 real seconds
+	Forward Solve Time:     0.0001 user, 0.0000 system, 0.0001 real seconds
+	Backward Solve Time:    0.0001 user, 0.0000 system, 0.0001 real seconds
+#================================================

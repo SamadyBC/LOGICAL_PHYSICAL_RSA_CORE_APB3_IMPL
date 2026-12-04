@@ -1,0 +1,74 @@
+* The organization, structure, and layout of this file are copyrights and
+* confidential and proprietary trade secrets of Cadence Design Systems, Inc.,
+* subject to the terms and conditions of the license agreement in effect
+* between you and Cadence Design Systems, Inc. This file and its information
+* may not be disclosed, sold, or otherwise transferred to any third party
+* without the express written consent of Cadence Design Systems, Inc. Export
+* of any or all of this file in violation of any statute or regulation is
+* strictly prohibited.
+* 
+
+FORMAT: 11.0
+PROJECT: rsa_apb
+NET: VDD 
+CREATOR: smg
+
+CREATED: 2026-Dec-04 11:02:10 (2026-Dec-04 14:02:10 GMT)
+
+LAYOUT_XMIN: 0
+LAYOUT_YMIN: 0
+LAYOUT_XMAX: 269600
+LAYOUT_YMAX: 266800
+
+NODES: 11237
+NODE_FILE: VDD.mnode
+RESISTORS: 11425
+INDUCTORS: 0
+
+LAYERS: 29
+LAYER: metal11_conn M 0 VDD.ml00
+LAYER: via10_nocap V 0 VDD.ml01
+LAYER: via10_cap V 0 VDD.ml02
+LAYER: metal10_conn M 0 VDD.ml03
+LAYER: Via9 V 0 VDD.ml04
+LAYER: metal9_conn M 0 VDD.ml05
+LAYER: Via8 V 0 VDD.ml06
+LAYER: metal8_conn M 0 VDD.ml07
+LAYER: Via7 V 0 VDD.ml08
+LAYER: metal7_conn M 0 VDD.ml09
+LAYER: Via6 V 0 VDD.ml10
+LAYER: metal6_conn M 0 VDD.ml11
+LAYER: Via5 V 0 VDD.ml12
+LAYER: metal5_conn M 10 VDD.ml13
+LAYER: Via4 V 12 VDD.ml14
+LAYER: metal4_conn M 228 VDD.ml15
+LAYER: Via3 V 222 VDD.ml16
+LAYER: metal3_conn M 0 VDD.ml17
+LAYER: Via2 V 222 VDD.ml18
+LAYER: metal2_conn M 0 VDD.ml19
+LAYER: Via1 V 222 VDD.ml20
+LAYER: metal1_conn M 10509 VDD.ml21
+LAYER: cont_poly V 0 VDD.ml22
+LAYER: cont_pdiff V 0 VDD.ml23
+LAYER: cont_ndiff V 0 VDD.ml24
+LAYER: poly_conn P 0 VDD.ml25
+LAYER: Oxide D 0 VDD.ml26
+LAYER: CSUBSTRATE M 0 VDD.ml27
+LAYER: REDUCED V 0 VDD.ml28
+
+CUT_LAYER: none
+GRID_CAP: false
+DIFF_CAP: false
+NUM_PINS: 7017
+PINS: VDD.bmpin
+NUM_INSTANCE_TAPS: 7017
+INSTANCES: VDD.bminst
+NUM_INSTANCES: 7017
+I_LOADS:
+NODE_MAP:
+RESISTOR_MAP:
+OUTPUT_WLT: drawn
+LAYOUT_SCALE_FACTOR: 1
+TEMPERATURE: 25
+BINARY_INST: true
+MICRON_UNITS: 2000

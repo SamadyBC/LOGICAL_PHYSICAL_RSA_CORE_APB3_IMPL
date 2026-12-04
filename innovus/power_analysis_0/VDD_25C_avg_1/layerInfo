@@ -1,0 +1,36 @@
+
+REDUCED
+
+CSUBSTRATE
+Oxide*
+	poly_conn*
+
+cont_ndiff*2
+
+cont_pdiff*2
+	cont_poly"Cont*2
+!metal1_conn"Metal1*2
+Via1"Via1*	2
+	metal2_conn"Metal2*
+2
+
+Via2"Via2*2	
+metal3_conn"Metal3*2
+
+Via3"Via3*2
+metal4_conn"Metal4*2
+Via4"Via4*2
+metal5_conn"Metal5*2
+Via5"Via5*2
+metal6_conn"Metal6*2
+Via6"Via6*2
+metal7_conn"Metal7*2
+Via7"Via7*2
+metal8_conn"Metal8*2
+Via8"Via8*2
+metal9_conn"Metal9*2
+Via9"Via9*2
+"metal10_conn"Metal10*2
+	via10_cap"Via10*2
+via10_nocap*2
+metal11_conn"Metal112

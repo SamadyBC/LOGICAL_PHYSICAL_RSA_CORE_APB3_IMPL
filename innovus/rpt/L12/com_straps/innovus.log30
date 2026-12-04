@@ -1,0 +1,1799 @@
+
+Cadence Innovus(TM) Implementation System.
+Copyright 2022 Cadence Design Systems, Inc. All rights reserved worldwide.
+
+Version:	v22.18-s118_1, built Mon Apr 28 11:32:56 PDT 2025
+Options:	
+Date:		Fri Dec  4 09:33:33 2026
+Host:		rock8 (x86_64 w/Linux 4.18.0-553.190.1.el8_10.x86_64) (14cores*20cpus*Intel(R) Core(TM) i5-14500 24576KB)
+OS:		Rocky Linux 8.10 (Green Obsidian)
+
+License:
+		[09:33:33.048042] Configured Lic search path (22.01-s003): 5280@logus.unisinos.br:27020@modelab.unisinos.br
+
+		invs	Innovus Implementation System	22.1	checkout succeeded
+		8 CPU jobs allowed with the current license(s). Use setMultiCpuUsage to set your required CPU count.
+Change the soft stacksize limit to 0.2%RAM (63 mbytes). Set global soft_stack_size_limit to change the value.
+
+**INFO:  MMMC transition support version v31-84 
+
+<CMD> set_global _enable_mmmc_by_default_flow      $CTE::mmmc_default
+<CMD> suppressMessage ENCEXT-2799
+<CMD> win
+<CMD> set enc_check_rename_command_name 1
+<CMD> restoreDesign db/L08_final_fix_optmized.enc
+#% Begin load design ... (date=12/04 09:38:38, mem=1550.3M)
+**ERROR: (IMPSYT-7338):	The specified design session directory '/home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L08_final_fix_optmized.enc' could not be located as specified. Check your file system, correct the location, and try restoring the design again.
+
+
+ERROR: 
+
+
+    while executing
+"error $catchMsg"
+    (procedure "restoreDesign" line 33)
+
+
+<CMD> restoreDesign db/L08_final_fix_optmized.enc.data rsa_apb
+% Begin load design ... (date=12/04 09:38:44, mem=1549.6M)
+**ERROR: (IMPSYT-7338):	The specified design session directory '/home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L08_final_fix_optmized.enc.data' could not be located as specified. Check your file system, correct the location, and try restoring the design again.
+
+
+ERROR: 
+
+
+    while executing
+"error $catchMsg"
+    (procedure "restoreDesign" line 33)
+
+
+<CMD> restoreDesign db/L08_final_fix_optmized.enc.dat rsa_apb
+% Begin load design ... (date=12/04 09:38:49, mem=1549.6M)
+Set Default Input Pin Transition as 0.1 ps.
+Loading design 'rsa_apb' saved by 'Innovus' '22.18-s118_1' on 'Mon Nov 30 17:08:22 2026'.
+% Begin Load MMMC data ... (date=12/04 09:38:49, mem=1552.2M)
+% End Load MMMC data ... (date=12/04 09:38:49, total cpu=0:00:00.0, real=0:00:00.0, peak res=1552.5M, current mem=1552.5M)
+QX
+
+Loading LEF file /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L08_final_fix_optmized.enc.dat/libs/lef/gsclib045_tech.lef ...
+Set DBUPerIGU to M2 pitch 400.
+
+Loading LEF file /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L08_final_fix_optmized.enc.dat/libs/lef/gsclib045_macro.lef ...
+**WARN: (IMPLF-200):	Pin 'A' in macro 'ANTENNA' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+
+##  Check design process and node:  
+##  Both design process and tech node are not set.
+
+Loading view definition file from /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L08_final_fix_optmized.enc.dat/viewDefinition.tcl
+Reading Slow1.0 timing library '/home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib' ...
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP9'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP8'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP7'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP6'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP5'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP4'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP3'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP2'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP10'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'ANTENNA'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+Read 489 cells in library 'slow_vdd1v0' 
+*** End library_loading (cpu=0.01min, real=0.00min, mem=72.5M, fe_cpu=0.53min, fe_real=5.27min, fe_mem=1627.3M) ***
+% Begin Load netlist data ... (date=12/04 09:38:49, mem=1574.7M)
+*** Begin netlist parsing (mem=1627.3M) ***
+Created 489 new cells from 1 timing libraries.
+Reading netlist ...
+Backslashed names will retain backslash and a trailing blank character.
+Reading verilogBinary netlist '/home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L08_final_fix_optmized.enc.dat/rsa_apb.v.bin'
+
+*** Memory Usage v#2 (Current mem = 1627.258M, initial mem = 653.535M) ***
+*** End netlist parsing (cpu=0:00:00.0, real=0:00:00.0, mem=1627.3M) ***
+% End Load netlist data ... (date=12/04 09:38:49, total cpu=0:00:00.0, real=0:00:00.0, peak res=1584.4M, current mem=1584.4M)
+Set top cell to rsa_apb.
+Hooked 489 DB cells to tlib cells.
+Starting recursive module instantiation check.
+No recursion found.
+Building hierarchical netlist for Cell rsa_apb ...
+***** UseNewTieNetMode *****.
+*** Netlist is unique.
+** info: there are 584 modules.
+** info: there are 4240 stdCell insts.
+** info: there are 4240 stdCell insts with at least one signal pin.
+
+*** Memory Usage v#2 (Current mem = 1655.258M, initial mem = 653.535M) ***
+*info: set bottom ioPad orient R0
+**WARN: (IMPFP-3961):	The techSite 'CornerSite' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+Type 'man IMPFP-3961' for more detail.
+**WARN: (IMPFP-3961):	The techSite 'IOSite' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+Type 'man IMPFP-3961' for more detail.
+Start create_tracks
+Loading preference file /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L08_final_fix_optmized.enc.dat/gui.pref.tcl ...
+**WARN: (IMPOPT-3602):	The specified path group name reg2reg is not defined.
+Type 'man IMPOPT-3602' for more detail.
+Effort level <high> specified for reg2reg path_group
+Slack adjustment of -0 applied on reg2reg path_group
+**WARN: (IMPTCM-77):	Option "-drouteStartIteration" for command setNanoRouteMode is obsolete and will be removed in a future release. The obsolete option still works in this release but to avoid this warning and to ensure compatibility with future releases, remove the obsolete option from your script.
+AAE_INFO: switching -siAware from false to true ...
+AAE_INFO: The setting is changed from false to true in setDelayCalMode -SIAware
+Change floorplan default-technical-site to 'CoreSite'.
+*Info: initialize multi-corner CTS.
+Reading Fast1.0 timing library '/home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_basicCells.lib' ...
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP9'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP8'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP7'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP6'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP5'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP4'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP3'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP2'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP10'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'ANTENNA'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_basicCells.lib)
+Read 489 cells in library 'fast_vdd1v0' 
+Total number of combinational cells: 318
+Total number of sequential cells: 152
+Total number of tristate cells: 10
+Total number of level shifter cells: 0
+Total number of power gating cells: 0
+Total number of isolation cells: 0
+Total number of power switch cells: 0
+Total number of pulse generator cells: 0
+Total number of always on buffers: 0
+Total number of retention cells: 0
+Total number of physical cells: 9
+List of usable buffers: BUFX2 BUFX12 BUFX16 BUFX20 CLKBUFX2 BUFX3 BUFX4 BUFX6 BUFX8 CLKBUFX12 CLKBUFX16 CLKBUFX20 CLKBUFX3 CLKBUFX4 CLKBUFX6 CLKBUFX8
+Total number of usable buffers: 16
+List of unusable buffers:
+Total number of unusable buffers: 0
+List of usable inverters: CLKINVX1 CLKINVX2 CLKINVX12 CLKINVX16 CLKINVX20 CLKINVX4 CLKINVX3 CLKINVX6 CLKINVX8 INVX1 INVX2 INVX12 INVX16 INVX20 INVXL INVX3 INVX4 INVX6 INVX8
+Total number of usable inverters: 19
+List of unusable inverters:
+Total number of unusable inverters: 0
+List of identified usable delay cells: DLY1X1 DLY1X4 DLY2X1 DLY2X4 DLY3X1 DLY3X4 DLY4X1 DLY4X4
+Total number of identified usable delay cells: 8
+List of identified unusable delay cells:
+Total number of identified unusable delay cells: 0
+% Begin Load MMMC data post ... (date=12/04 09:38:50, mem=1904.4M)
+% End Load MMMC data post ... (date=12/04 09:38:50, total cpu=0:00:00.0, real=0:00:00.0, peak res=1904.4M, current mem=1904.3M)
+Reading floorplan file - /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L08_final_fix_optmized.enc.dat/rsa_apb.fp.gz (mem = 1925.0M).
+% Begin Load floorplan data ... (date=12/04 09:38:50, mem=1905.1M)
+*info: reset 4351 existing net BottomPreferredLayer and AvoidDetour
+Deleting old partition specification.
+Set FPlanBox to (0 0 269600 266800)
+**WARN: (IMPFP-3961):	The techSite 'CornerSite' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+Type 'man IMPFP-3961' for more detail.
+**WARN: (IMPFP-3961):	The techSite 'IOSite' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+Type 'man IMPFP-3961' for more detail.
+Start create_tracks
+ ... processed partition successfully.
+Reading binary special route file /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L08_final_fix_optmized.enc.dat/rsa_apb.fp.spr.gz (Created by Innovus v22.18-s118_1 on Mon Nov 30 17:08:22 2026, version: 1)
+Ending "Read special route file" (total cpu=0:00:00.0, real=0:00:00.0, peak res=1905.1M, current mem=1905.1M)
+There are 35 nets with weight being set
+There are 35 nets with bottomPreferredRoutingLayer being set
+There are 35 nets with avoidDetour being set
+Extracting standard cell pins and blockage ...... 
+Pin and blockage extraction finished
+% End Load floorplan data ... (date=12/04 09:38:50, total cpu=0:00:00.0, real=0:00:00.0, peak res=1907.9M, current mem=1907.9M)
+Reading congestion map file /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L08_final_fix_optmized.enc.dat/rsa_apb.route.congmap.gz ...
+% Begin Load SymbolTable ... (date=12/04 09:38:50, mem=1907.9M)
+Suppress "**WARN ..." messages.
+Un-suppress "**WARN ..." messages.
+% End Load SymbolTable ... (date=12/04 09:38:50, total cpu=0:00:00.0, real=0:00:00.0, peak res=1909.8M, current mem=1909.8M)
+Loading place ...
+% Begin Load placement data ... (date=12/04 09:38:50, mem=1909.8M)
+Reading placement file - /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L08_final_fix_optmized.enc.dat/rsa_apb.place.gz.
+** Reading stdCellPlacement_binary (Created by Innovus v22.18-s118_1 on Mon Nov 30 17:08:22 2026, version# 2) ...
+Read Views for adaptive view pruning ...
+Read 0 views from Binary DB for adaptive view pruning
+*** applyConnectGlobalNets disabled.
+*** Completed restorePlace (cpu=0:00:00.0 real=0:00:00.0 mem=1925.0M) ***
+Total net length = 4.243e+04 (2.115e+04 2.128e+04) (ext = 1.076e+03)
+% End Load placement data ... (date=12/04 09:38:50, total cpu=0:00:00.0, real=0:00:00.0, peak res=1911.6M, current mem=1911.4M)
+Reading PG file /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L08_final_fix_optmized.enc.dat/rsa_apb.pg.gz, version#2, (Created by Innovus v22.18-s118_1 on       Mon Nov 30 17:08:22 2026)
+*** Completed restorePGFile (cpu=0:00:00.0 real=0:00:00.0 mem=1925.0M) ***
+% Begin Load routing data ... (date=12/04 09:38:50, mem=1911.8M)
+Reading routing file - /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L08_final_fix_optmized.enc.dat/rsa_apb.route.gz.
+Reading Innovus routing data (Created by Innovus v22.18-s118_1 on Mon Nov 30 17:08:22 2026 Format: 20.1) ...
+*** Total 4350 nets are successfully restored.
+*** Completed restoreRoute (cpu=0:00:00.0 real=0:00:00.0 mem=1925.0M) ***
+% End Load routing data ... (date=12/04 09:38:50, total cpu=0:00:00.0, real=0:00:00.0, peak res=1918.7M, current mem=1917.9M)
+% Begin Load DEF data ... (date=12/04 09:38:50, mem=1917.9M)
+Reading DEF file '/home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L08_final_fix_optmized.enc.dat/rsa_apb.scandef.gz', current time is Fri Dec  4 09:38:50 2026 ...
+--- DIVIDERCHAR '/'
+--- UnitsPerDBU = 1.0000
+DEF file '/home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L08_final_fix_optmized.enc.dat/rsa_apb.scandef.gz' is parsed, current time is Fri Dec  4 09:38:50 2026.
+% End Load DEF data ... (date=12/04 09:38:50, total cpu=0:00:00.0, real=0:00:00.0, peak res=1919.8M, current mem=1919.8M)
+TAT_INFO: restoreCongMap REAL = 0 : CPU = 0 : MEM = 0.
+Reading property file /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L08_final_fix_optmized.enc.dat/rsa_apb.prop
+*** Completed restoreProperty (cpu=0:00:00.0 real=0:00:00.0 mem=1929.0M) ***
+Reading dirtyarea snapshot file /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L08_final_fix_optmized.enc.dat/rsa_apb.db.da.gz (Create by Innovus v22.18-s118_1 on Mon Nov 30 17:08:22 2026, version: 7).
+Set Default Input Pin Transition as 0.1 ps.
+Extraction setup Started 
+Initializing multi-corner RC extraction with 1 active RC Corners ...
+Captable file(s) not specified in multi-corner setup. PreRoute extraction will use technology file. For postRoute extraction, default value for effort level would be 'medium' and effort level 'low' would not be allowed.
+Generating auto layer map file.
+Loading preRoute extracted patterns from file '/home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L08_final_fix_optmized.enc.dat/rsa_apb.techData.gz' ...
+Completed (cpu: 0:00:00.3 real: 0:00:00.0)
+Set Shrink Factor to 1.00000
+Summary of Active RC-Corners : 
+ 
+ Analysis View: AV1
+    RC-Corner Name        : QX
+    RC-Corner Index       : 0
+    RC-Corner Temperature : 25 Celsius
+    RC-Corner Cap Table   : ''
+    RC-Corner PreRoute Res Factor         : 1
+    RC-Corner PreRoute Cap Factor         : 1
+    RC-Corner PostRoute Res Factor        : 1 {1 1 1}
+    RC-Corner PostRoute Cap Factor        : 1 {1 1 1}
+    RC-Corner PostRoute XCap Factor       : 1 {1 1 1}
+    RC-Corner PreRoute Clock Res Factor   : 1	[Derived from postRoute_res (effortLevel low)]
+    RC-Corner PreRoute Clock Cap Factor   : 1	[Derived from postRoute_cap (effortLevel low)]
+    RC-Corner PostRoute Clock Cap Factor  : 1 {1 1 1} 
+    RC-Corner PostRoute Clock Res Factor  : 1 {1 1 1} 
+    RC-Corner PostRoute Clock coupling capacitance Factor : 1 {1 1 1} 
+    RC-Corner Technology file: '/home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L08_final_fix_optmized.enc.dat/libs/mmmc/QX/gpdk045.tch'
+ 
+ Analysis View: AV2
+    RC-Corner Name        : QX
+    RC-Corner Index       : 0
+    RC-Corner Temperature : 25 Celsius
+    RC-Corner Cap Table   : ''
+    RC-Corner PreRoute Res Factor         : 1
+    RC-Corner PreRoute Cap Factor         : 1
+    RC-Corner PostRoute Res Factor        : 1 {1 1 1}
+    RC-Corner PostRoute Cap Factor        : 1 {1 1 1}
+    RC-Corner PostRoute XCap Factor       : 1 {1 1 1}
+    RC-Corner PreRoute Clock Res Factor   : 1	[Derived from postRoute_res (effortLevel low)]
+    RC-Corner PreRoute Clock Cap Factor   : 1	[Derived from postRoute_cap (effortLevel low)]
+    RC-Corner PostRoute Clock Cap Factor  : 1 {1 1 1} 
+    RC-Corner PostRoute Clock Res Factor  : 1 {1 1 1} 
+    RC-Corner PostRoute Clock coupling capacitance Factor : 1 {1 1 1} 
+    RC-Corner Technology file: '/home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L08_final_fix_optmized.enc.dat/libs/mmmc/QX/gpdk045.tch'
+ 
+ Analysis View: AV3
+    RC-Corner Name        : QX
+    RC-Corner Index       : 0
+    RC-Corner Temperature : 25 Celsius
+    RC-Corner Cap Table   : ''
+    RC-Corner PreRoute Res Factor         : 1
+    RC-Corner PreRoute Cap Factor         : 1
+    RC-Corner PostRoute Res Factor        : 1 {1 1 1}
+    RC-Corner PostRoute Cap Factor        : 1 {1 1 1}
+    RC-Corner PostRoute XCap Factor       : 1 {1 1 1}
+    RC-Corner PreRoute Clock Res Factor   : 1	[Derived from postRoute_res (effortLevel low)]
+    RC-Corner PreRoute Clock Cap Factor   : 1	[Derived from postRoute_cap (effortLevel low)]
+    RC-Corner PostRoute Clock Cap Factor  : 1 {1 1 1} 
+    RC-Corner PostRoute Clock Res Factor  : 1 {1 1 1} 
+    RC-Corner PostRoute Clock coupling capacitance Factor : 1 {1 1 1} 
+    RC-Corner Technology file: '/home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L08_final_fix_optmized.enc.dat/libs/mmmc/QX/gpdk045.tch'
+ 
+ Analysis View: AV4
+    RC-Corner Name        : QX
+    RC-Corner Index       : 0
+    RC-Corner Temperature : 25 Celsius
+    RC-Corner Cap Table   : ''
+    RC-Corner PreRoute Res Factor         : 1
+    RC-Corner PreRoute Cap Factor         : 1
+    RC-Corner PostRoute Res Factor        : 1 {1 1 1}
+    RC-Corner PostRoute Cap Factor        : 1 {1 1 1}
+    RC-Corner PostRoute XCap Factor       : 1 {1 1 1}
+    RC-Corner PreRoute Clock Res Factor   : 1	[Derived from postRoute_res (effortLevel low)]
+    RC-Corner PreRoute Clock Cap Factor   : 1	[Derived from postRoute_cap (effortLevel low)]
+    RC-Corner PostRoute Clock Cap Factor  : 1 {1 1 1} 
+    RC-Corner PostRoute Clock Res Factor  : 1 {1 1 1} 
+    RC-Corner PostRoute Clock coupling capacitance Factor : 1 {1 1 1} 
+    RC-Corner Technology file: '/home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L08_final_fix_optmized.enc.dat/libs/mmmc/QX/gpdk045.tch'
+Initializing multi-corner resistance tables ...
+Default value for postRoute extraction mode's effortLevel (-effortLevel option of setExtractRCMode) changed to 'medium'.
+Start generating vias ..
+#Skip building auto via since it is not turned on.
+Extracting standard cell pins and blockage ...... 
+Pin and blockage extraction finished
+Via generation completed.
+% Begin Load power constraints ... (date=12/04 09:38:51, mem=1968.4M)
+'set_default_switching_activity' finished successfully.
+% End Load power constraints ... (date=12/04 09:38:51, total cpu=0:00:00.0, real=0:00:00.0, peak res=1974.7M, current mem=1974.7M)
+Corner1 Corner2
+% Begin load AAE data ... (date=12/04 09:38:51, mem=1995.0M)
+**WARN: (IMPESI-3505):	setDelayCalMode -eng_enablePrePlacedFlow false (default=false) will be obsoleted along with its sgs2set equivalent.  This parameter will continue to be supported in the current release, but will be removed in the next major release of the software.
+AAE DB initialization (MEM=2040.62 CPU=0:00:00.0 REAL=0:00:00.0) 
+% End load AAE data ... (date=12/04 09:38:51, total cpu=0:00:00.4, real=0:00:00.0, peak res=2008.5M, current mem=2008.5M)
+Restoring CCOpt config...
+  Extracting original clock gating for PCLK...
+    clock_tree PCLK contains 708 sinks and 0 clock gates.
+  Extracting original clock gating for PCLK done.
+  The skew group PCLK/Functional was created. It contains 708 sinks and 1 sources.
+  The skew group PCLK/Redu_clock was created. It contains 708 sinks and 1 sources.
+  The skew group PCLK/Functional was created. It contains 708 sinks and 1 sources.
+Restoring CCOpt config done.
+Total number of combinational cells: 318
+Total number of sequential cells: 152
+Total number of tristate cells: 10
+Total number of level shifter cells: 0
+Total number of power gating cells: 0
+Total number of isolation cells: 0
+Total number of power switch cells: 0
+Total number of pulse generator cells: 0
+Total number of always on buffers: 0
+Total number of retention cells: 0
+Total number of physical cells: 9
+List of usable buffers: BUFX2 BUFX12 BUFX16 BUFX20 CLKBUFX2 BUFX3 BUFX4 BUFX6 BUFX8 CLKBUFX12 CLKBUFX16 CLKBUFX20 CLKBUFX3 CLKBUFX4 CLKBUFX6 CLKBUFX8
+Total number of usable buffers: 16
+List of unusable buffers:
+Total number of unusable buffers: 0
+List of usable inverters: CLKINVX1 CLKINVX2 CLKINVX12 CLKINVX16 CLKINVX20 CLKINVX4 CLKINVX3 CLKINVX6 CLKINVX8 INVX1 INVX2 INVX12 INVX16 INVX20 INVXL INVX3 INVX4 INVX6 INVX8
+Total number of usable inverters: 19
+List of unusable inverters:
+Total number of unusable inverters: 0
+List of identified usable delay cells: DLY1X1 DLY1X4 DLY2X1 DLY2X4 DLY3X1 DLY3X4 DLY4X1 DLY4X4
+Total number of identified usable delay cells: 8
+List of identified unusable delay cells:
+Total number of identified unusable delay cells: 0
+**WARN: (IMPCTE-107):	The following globals have been obsoleted since version (null). They will be removed in the next release. 
+timing_enable_separate_device_slew_effect_sensitivities
+% End load design ... (date=12/04 09:38:52, total cpu=0:00:02.7, real=0:00:03.0, peak res=2025.6M, current mem=2014.3M)
+<CMD> setLayerPreference powerNet -color {#0000FF #0010DE #0020BD #00319C #00417B #00525A #006239 #007318 #088300 #299400 #4AA400 #6AB400 #8BC500 #ACD500 #CDE600 #EEF600 #FFF900 #FFED00 #FFE200 #FFD600 #FFCB00 #FFBF00 #FFB400 #FFA800 #FF9500 #FF8000 #FF6A00 #FF5500 #FF4000 #FF2A00 #FF1500 #FF0000}
+<CMD> set_power_rail_display -plot none
+<CMD> setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+<CMD> set_power_rail_display -enable_voltage_sources 0
+<CMD> set_power_rail_display -enable_percentage_range 0
+<CMD> fit
+<CMD> set_power_rail_display -plot none
+<CMD> setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+<CMD> set_power_rail_display -enable_voltage_sources 1
+no Voltage Source render
+<CMD> set_power_rail_display -enable_voltage_sources 0
+<CMD> set_power_rail_display -enable_voltage_sources 1
+no Voltage Source render
+<CMD> set_power_rail_display -range_min 0 -range_max 5 -advance_mode false
+<CMD> setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+<CMD> setLayerPreference Metal5 -isVisible 0
+no Voltage Source render
+<CMD> setLayerPreference Metal5 -isVisible 1
+no Voltage Source render
+<CMD> setLayerPreference Metal5 -isVisible 0
+no Voltage Source render
+<CMD> setLayerPreference Metal5 -isVisible 1
+no Voltage Source render
+<CMD> setLayerPreference Metal4 -isVisible 0
+no Voltage Source render
+<CMD> setLayerPreference Metal4 -isVisible 1
+no Voltage Source render
+<CMD> setLayerPreference Metal4 -isVisible 0
+no Voltage Source render
+<CMD> setLayerPreference Metal4 -isVisible 1
+no Voltage Source render
+<CMD> setLayerPreference Metal1 -isVisible 0
+no Voltage Source render
+<CMD> setLayerPreference Metal1 -isVisible 1
+no Voltage Source render
+<CMD> zoomBox -2.75200 52.30250 63.04150 131.19850
+no Voltage Source render
+<CMD> zoomBox -0.07150 91.13200 24.74350 120.88900
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+<CMD> pan -5.15400 90.92100
+no Voltage Source render
+<CMD> zoomBox -2.73250 104.17700 8.27850 117.38100
+no Voltage Source render
+<CMD> zoomBox -1.08650 110.09700 3.80000 115.95650
+no Voltage Source render
+<CMD> zoomBox -0.53200 112.32600 2.01900 115.38500
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+<CMD> pan -0.02200 113.99750
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+<CMD> pan -0.04000 114.52350
+no Voltage Source render
+<CMD> zoomBox -2.08900 112.23250 3.66200 119.12850
+no Voltage Source render
+<CMD> zoomBox -2.71550 111.74100 4.05050 119.85450
+no Voltage Source render
+<CMD> zoomBox -4.32450 110.46650 5.04050 121.69650
+no Voltage Source render
+<CMD> zoomBox -6.58650 108.65950 6.37600 124.20350
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+<CMD> pan 4.11200 112.49900
+no Voltage Source render
+<CMD> zoomBox -10.11450 98.69650 14.71750 128.47350
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+no Voltage Source render
+<CMD> pan 11.12700 107.89250
+no Voltage Source render
+<CMD> zoomBox -5.42400 88.16750 35.01050 136.65450
+no Voltage Source render
+<CMD> fit
+no Voltage Source render
+<CMD> setLayerPreference Metal4 -isVisible 0
+no Voltage Source render
+<CMD> setLayerPreference Metal4 -isVisible 1
+no Voltage Source render
+invalid command name "*vsrc_name"
+<CMD> set_power_analysis_mode -method static -analysis_view AV1 -corner max -create_binary_db true -write_static_currents true -honor_negative_energy true -ignore_control_signals true
+** WARN:  (VOLTUS_POWR-3212): The 'set_power_analysis_mode -leakage_power_view |-dynamic_power_view|-analysis_view' will be obsolete in 18.20 release. Use 'set_analysis_view -leakage <> | -dynamic <>' to set leakage and dynamic power views.
+
+<CMD> set_power_output_dir -reset
+<CMD> set_power_output_dir ./power_analysis_0
+<CMD> set_default_switching_activity -reset
+<CMD> set_default_switching_activity -input_activity 0.2 -period 10.0
+** INFO:  (VOLTUS_POWR-3229): Using user defined default frequency 100MHz for power calculation.
+
+'set_default_switching_activity' finished successfully.
+<CMD> read_activity_file -reset
+<CMD> set_power -reset
+<CMD> set_powerup_analysis -reset
+<CMD> set_dynamic_power_simulation -reset
+<CMD> report_power -rail_analysis_format VS -outfile ./power_analysis_0/rsa_apb.rpt
+env CDS_WORKAREA is set to /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus
+
+Power Net Detected:
+        Voltage	    Name
+             0V	    VSS
+           0.9V	    VDD
+Using Power View: AV1.
+AAE_INFO: opIsDesignInPostRouteState() is 1
+AAE_INFO: resetNetProps viewIdx 0 
+AAE_INFO: resetNetProps viewIdx 1 
+AAE_INFO: resetNetProps viewIdx 2 
+AAE_INFO: resetNetProps viewIdx 3 
+Starting SI iteration 1 using Infinite Timing Windows
+#################################################################################
+# Design Stage: PostRoute
+# Design Name: rsa_apb
+# Design Mode: 90nm
+# Analysis Mode: MMMC OCV 
+# Parasitics Mode: No SPEF/RCDB 
+# Signoff Settings: SI On 
+#################################################################################
+#Extract in post route mode
+#Finish check_net_pin_list step Enter extract_rc_in_nr_cmd
+#Fast data preparation for tQuantus.
+#Start routing data preparation on Fri Dec  4 11:01:52 2026
+#
+# Metal1       H   Track-Pitch = 0.19000    Line-2-Via Pitch = 0.13000
+# Metal2       V   Track-Pitch = 0.20000    Line-2-Via Pitch = 0.15000
+# Metal3       H   Track-Pitch = 0.19000    Line-2-Via Pitch = 0.15000
+# Metal4       V   Track-Pitch = 0.20000    Line-2-Via Pitch = 0.15000
+# Metal5       H   Track-Pitch = 0.19000    Line-2-Via Pitch = 0.15000
+# Metal6       V   Track-Pitch = 0.20000    Line-2-Via Pitch = 0.15000
+# Metal7       H   Track-Pitch = 0.19000    Line-2-Via Pitch = 0.15000
+# Metal8       V   Track-Pitch = 0.20000    Line-2-Via Pitch = 0.15000
+# Metal9       H   Track-Pitch = 0.19000    Line-2-Via Pitch = 0.15000
+# Metal10      V   Track-Pitch = 0.50000    Line-2-Via Pitch = 0.42000
+# Metal11      H   Track-Pitch = 0.47500    Line-2-Via Pitch = 0.43000
+#Regenerating Ggrids automatically.
+#Auto generating G-grids with size=15 tracks, using layer Metal2's pitch = 0.20000.
+#Using automatically generated G-grids.
+#Done routing data preparation.
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 2240.42 (MB), peak = 2240.42 (MB)
+#Start routing data preparation on Fri Dec  4 11:01:52 2026
+#
+#Bottom routing layer index=1(Metal1), bottom routing layer for shielding=1(Metal1), bottom shield layer=1(Metal1)
+#shield_bottom_stripe_layer=1(Metal1), shield_top_stripe_layer=4(Metal4)
+#pin_access_rlayer=2(Metal2)
+#shield_top_dpt_rlayer=-1 top_rlayer=4 top_trim_metal_rlayer=-1 rlayer_lowest=1 bottom_rlayer=1
+#enable_trim_layer_shield=F enable_dpt_layer_shield=F has_line_end_grid=F
+#enable_dpt_layer_shield=F
+#has_line_end_grid=F
+#Regenerating Ggrids automatically.
+#Auto generating G-grids with size=15 tracks, using layer Metal2's pitch = 0.20000.
+#Using automatically generated G-grids.
+#Done routing data preparation.
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 2293.25 (MB), peak = 2293.25 (MB)
+#
+#Start tQuantus RC extraction...
+#Start building rc corner(s)...
+#Number of RC Corner = 1
+#Corner QX /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045_tech/qrc/qx/gpdk045.tch 25.000000 (real) 
+#(i=11, n=11 2000)
+#METAL_1 -> Metal1 (1)
+#METAL_2 -> Metal2 (2)
+#METAL_3 -> Metal3 (3)
+#METAL_4 -> Metal4 (4)
+#METAL_5 -> Metal5 (5)
+#METAL_6 -> Metal6 (6)
+#METAL_7 -> Metal7 (7)
+#METAL_8 -> Metal8 (8)
+#METAL_9 -> Metal9 (9)
+#METAL_10 -> Metal10 (10)
+#METAL_11 -> Metal11 (11)
+#SADV-On
+# Corner(s) : 
+#QX [25.00]
+# Corner id: 0
+# Layout Scale: 1.000000
+# Has Metal Fill model: yes
+# Temperature was set
+# Temperature : 25.000000
+# Ref. Temp   : 25.000000
+#SADV-Off
+#total pattern=286 [11, 792]
+#Reading previously stored rc_model file ( /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L08_final_fix_optmized.enc.dat/libs/misc/rc_model.bin ) ...
+#found CAPMODEL /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045_tech/qrc/qx/gpdk045.tch
+#found RESMODEL /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045_tech/qrc/qx/gpdk045.tch 25.000000 
+#number model r/c [1,1] [11,792] read
+#0 rcmodel(s) requires rebuild
+#Build RC corners: cpu time = 00:00:00, elapsed time = 00:00:00, memory = 2313.72 (MB), peak = 2325.98 (MB)
+#Finish check_net_pin_list step Enter extract
+#Start init net ripin tree building
+#Finish init net ripin tree building
+#Cpu time = 00:00:00
+#Elapsed time = 00:00:00
+#Increased memory = 0.00 (MB)
+#Total memory = 2313.72 (MB)
+#Peak memory = 2325.98 (MB)
+#begin processing metal fill model file
+#end processing metal fill model file
+#Length limit = 200 pitches
+#opt mode = 2
+#Finish check_net_pin_list step Fix net pin list
+#Start generate extraction boxes.
+#
+#Extract using 30 x 30 Hboxes
+#3x3 initial hboxes
+#Use area based hbox pruning.
+#0/0 hboxes pruned.
+#Complete generating extraction boxes.
+#Extract 4 hboxes with single thread on machine with  Core_i5 2.60GHz 24576KB Cache 20CPU...
+#Process 0 special clock nets for rc extraction
+#Total 4345 nets were built. 6 nodes added to break long wires. 0 net(s) have incomplete routes.
+#Run Statistics for Extraction:
+#   Cpu time = 00:00:01, elapsed time = 00:00:01 .
+#   Increased memory =    49.48 (MB), total memory =  2363.72 (MB), peak memory =  2363.72 (MB)
+#Register nets and terms for rcdb /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/innovus_temp_68139_d69a9153-b816-4929-8d3c-9bfd227b1b20_rock8_aluno_k2pPJ9/nr68139_6tIBEq.rcdb.d
+#Finish registering nets and terms for rcdb.
+#Simplify RC tree: cpu time = 00:00:00, elapsed time = 00:00:00, memory = 2351.16 (MB), peak = 2363.90 (MB)
+#RC Statistics: 22840 Res, 11788 Ground Cap, 765 XCap (Edge to Edge)
+#RC V/H edge ratio: 0.32, Avg V/H Edge Length: 2235.43 (10683), Avg L-Edge Length: 7627.47 (6707)
+#Nets and terms are pre-registered for rcdb /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/innovus_temp_68139_d69a9153-b816-4929-8d3c-9bfd227b1b20_rock8_aluno_k2pPJ9/nr68139_6tIBEq.rcdb.d.
+#Start writing RC data.
+#Finish writing RC data
+#Finish writing rcdb with 27249 nodes, 22904 edges, and 1564 xcaps
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 2348.01 (MB), peak = 2363.90 (MB)
+Restoring parasitic data from file '/home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/innovus_temp_68139_d69a9153-b816-4929-8d3c-9bfd227b1b20_rock8_aluno_k2pPJ9/nr68139_6tIBEq.rcdb.d' ...
+Reading RCDB with compressed RC data.
+Reading RCDB with compressed RC data.
+Begin read_parasitics... (cpu: 0:00:00.0 real: 0:00:00.0 mem: 2451.836M)
+Following multi-corner parasitics specified:
+	/home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/innovus_temp_68139_d69a9153-b816-4929-8d3c-9bfd227b1b20_rock8_aluno_k2pPJ9/nr68139_6tIBEq.rcdb.d (rcdb)
+Reading RCDB with compressed RC data.
+		Cell rsa_apb has rcdb /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/innovus_temp_68139_d69a9153-b816-4929-8d3c-9bfd227b1b20_rock8_aluno_k2pPJ9/nr68139_6tIBEq.rcdb.d specified
+Cell rsa_apb, hinst 
+Reading RCDB with compressed RC data.
+Done read_parasitics... (cpu: 0:00:00.0 real: 0:00:00.0 mem: 2451.836M)
+#
+#Restore RCDB.
+#
+#Complete tQuantus RC extraction.
+#Cpu time = 00:00:01
+#Elapsed time = 00:00:01
+#Increased memory = 55.82 (MB)
+#Total memory = 2349.07 (MB)
+#Peak memory = 2363.90 (MB)
+#
+#6 inserted nodes are removed
+#Restored 0 tie nets, 0 tie snets, 0 partial nets
+#Start Inst Signature in MT(0)
+#Start Net Signature in MT(64956500)
+#Calculate SNet Signature in MT (116138244)
+#Run time and memory report for RC extraction:
+#RC extraction running on  Core_i5 2.60GHz 24576KB Cache 20CPU.
+#Run Statistics for snet signature:
+#   Cpu time = 00:00:00, elapsed time = 00:00:00 .
+#   Increased memory =     0.00 (MB), total memory =  2318.42 (MB), peak memory =  2363.90 (MB)
+#Run Statistics for Net Final Signature:
+#   Cpu time = 00:00:00, elapsed time = 00:00:00 .
+#   Increased memory =     0.00 (MB), total memory =  2318.42 (MB), peak memory =  2363.90 (MB)
+#Run Statistics for Net launch:
+#   Cpu time = 00:00:00, elapsed time = 00:00:00 .
+#   Increased memory =     0.06 (MB), total memory =  2318.42 (MB), peak memory =  2363.90 (MB)
+#Run Statistics for Net init_dbsNet_slist:
+#   Cpu time = 00:00:00, elapsed time = 00:00:00 .
+#   Increased memory =     0.00 (MB), total memory =  2318.36 (MB), peak memory =  2363.90 (MB)
+#Run Statistics for net signature:
+#   Cpu time = 00:00:00, elapsed time = 00:00:00 .
+#   Increased memory =     0.06 (MB), total memory =  2318.42 (MB), peak memory =  2363.90 (MB)
+#Run Statistics for inst signature:
+#   Cpu time = 00:00:00, elapsed time = 00:00:00 .
+#   Increased memory =    -0.48 (MB), total memory =  2318.36 (MB), peak memory =  2363.90 (MB)
+AAE_INFO: 1 threads acquired from CTE.
+Start delay calculation (fullDC) (1 T). (MEM=2474.85)
+Reading RCDB with compressed RC data.
+Total number of fetched objects 4345
+AAE_INFO-618: Total number of nets in the design is 4351,  100.0 percent of the nets selected for SI analysis
+Total number of fetched objects 4345
+AAE_INFO-618: Total number of nets in the design is 4351,  100.0 percent of the nets selected for SI analysis
+End delay calculation. (MEM=2902.85 CPU=0:00:00.7 REAL=0:00:01.0)
+End delay calculation (fullDC). (MEM=2902.85 CPU=0:00:00.9 REAL=0:00:01.0)
+Loading CTE timing window with TwFlowType 0...(CPU = 0:00:00.0, REAL = 0:00:00.0, MEM = 2894.8M)
+Add other clocks and setupCteToAAEClockMapping during iter 1
+Loading CTE timing window is completed (CPU = 0:00:00.0, REAL = 0:00:00.0, MEM = 2894.8M)
+Starting SI iteration 2
+Start delay calculation (fullDC) (1 T). (MEM=2903.25)
+Glitch Analysis: View AV1 -- Total Number of Nets Skipped = 0. 
+Glitch Analysis: View AV1 -- Total Number of Nets Analyzed = 0. 
+Glitch Analysis: View AV3 -- Total Number of Nets Skipped = 0. 
+Glitch Analysis: View AV3 -- Total Number of Nets Analyzed = 0. 
+Total number of fetched objects 4345
+AAE_INFO-618: Total number of nets in the design is 4351,  0.8 percent of the nets selected for SI analysis
+Glitch Analysis: View AV2 -- Total Number of Nets Skipped = 0. 
+Glitch Analysis: View AV2 -- Total Number of Nets Analyzed = 4345. 
+Glitch Analysis: View AV4 -- Total Number of Nets Skipped = 0. 
+Glitch Analysis: View AV4 -- Total Number of Nets Analyzed = 34. 
+Total number of fetched objects 4345
+AAE_INFO-618: Total number of nets in the design is 4351,  0.8 percent of the nets selected for SI analysis
+End delay calculation. (MEM=2922.32 CPU=0:00:00.1 REAL=0:00:00.0)
+End delay calculation (fullDC). (MEM=2922.32 CPU=0:00:00.1 REAL=0:00:00.0)
+
+Begin Power Analysis
+
+             0V	    VSS
+           0.9V	    VDD
+
+Begin Processing Timing Library for Power Calculation
+
+Ended Processing Timing Library for Power Calculation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2460.38MB/unknown/unknown)
+
+
+
+Begin Processing Power Net/Grid for Power Calculation
+
+Ended Processing Power Net/Grid for Power Calculation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2460.38MB/unknown/unknown)
+
+Begin Processing Timing Window Data for Power Calculation
+
+PCLK(100MHz) Ended Processing Timing Window Data for Power Calculation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2461.73MB/unknown/unknown)
+
+Begin Processing User Attributes
+
+Ended Processing User Attributes: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2461.73MB/unknown/unknown)
+
+Begin Processing Signal Activity
+
+
+Starting Levelizing
+2026-Dec-04 11:01:55 (2026-Dec-04 14:01:55 GMT)
+2026-Dec-04 11:01:55 (2026-Dec-04 14:01:55 GMT): 10%
+2026-Dec-04 11:01:55 (2026-Dec-04 14:01:55 GMT): 20%
+2026-Dec-04 11:01:55 (2026-Dec-04 14:01:55 GMT): 30%
+2026-Dec-04 11:01:55 (2026-Dec-04 14:01:55 GMT): 40%
+2026-Dec-04 11:01:55 (2026-Dec-04 14:01:55 GMT): 50%
+2026-Dec-04 11:01:55 (2026-Dec-04 14:01:55 GMT): 60%
+2026-Dec-04 11:01:55 (2026-Dec-04 14:01:55 GMT): 70%
+2026-Dec-04 11:01:55 (2026-Dec-04 14:01:55 GMT): 80%
+2026-Dec-04 11:01:55 (2026-Dec-04 14:01:55 GMT): 90%
+
+Finished Levelizing
+2026-Dec-04 11:01:55 (2026-Dec-04 14:01:55 GMT)
+
+Starting Activity Propagation
+2026-Dec-04 11:01:55 (2026-Dec-04 14:01:55 GMT)
+2026-Dec-04 11:01:55 (2026-Dec-04 14:01:55 GMT): 10%
+2026-Dec-04 11:01:55 (2026-Dec-04 14:01:55 GMT): 20%
+2026-Dec-04 11:01:55 (2026-Dec-04 14:01:55 GMT): 30%
+2026-Dec-04 11:01:55 (2026-Dec-04 14:01:55 GMT): 40%
+2026-Dec-04 11:01:55 (2026-Dec-04 14:01:55 GMT): 50%
+2026-Dec-04 11:01:55 (2026-Dec-04 14:01:55 GMT): 60%
+2026-Dec-04 11:01:55 (2026-Dec-04 14:01:55 GMT): 70%
+2026-Dec-04 11:01:55 (2026-Dec-04 14:01:55 GMT): 80%
+2026-Dec-04 11:01:55 (2026-Dec-04 14:01:55 GMT): 90%
+
+Finished Activity Propagation
+2026-Dec-04 11:01:55 (2026-Dec-04 14:01:55 GMT)
+Ended Processing Signal Activity: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2462.53MB/unknown/unknown)
+
+Begin Power Computation
+
+      ----------------------------------------------------------
+      # of cell(s) missing both power/leakage table: 0
+      # of cell(s) missing power table: 0
+      # of cell(s) missing leakage table: 0
+      ----------------------------------------------------------
+
+
+
+Starting Calculating power
+2026-Dec-04 11:01:55 (2026-Dec-04 14:01:55 GMT)
+ ... Calculating switching power
+2026-Dec-04 11:01:55 (2026-Dec-04 14:01:55 GMT): 10%
+2026-Dec-04 11:01:55 (2026-Dec-04 14:01:55 GMT): 20%
+2026-Dec-04 11:01:55 (2026-Dec-04 14:01:55 GMT): 30%
+2026-Dec-04 11:01:55 (2026-Dec-04 14:01:55 GMT): 40%
+2026-Dec-04 11:01:55 (2026-Dec-04 14:01:55 GMT): 50%
+ ... Calculating internal and leakage power
+2026-Dec-04 11:01:55 (2026-Dec-04 14:01:55 GMT): 60%
+2026-Dec-04 11:01:55 (2026-Dec-04 14:01:55 GMT): 70%
+2026-Dec-04 11:01:55 (2026-Dec-04 14:01:55 GMT): 80%
+2026-Dec-04 11:01:55 (2026-Dec-04 14:01:55 GMT): 90%
+
+Finished Calculating power
+2026-Dec-04 11:01:55 (2026-Dec-04 14:01:55 GMT)
+      # of MSMV cell(s) missing power_level: 0
+Ended Power Computation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2462.53MB/unknown/unknown)
+
+Begin Processing User Attributes
+
+Begin Processing set_power
+Ended Processing set_power: (cpu=0:00:00, real=0:00:00,
+mem(process/total/peak)=2462.53MB/unknown/unknown)
+Ended Processing User Attributes: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2462.53MB/unknown/unknown)
+
+Ended Power Analysis: (cpu=0:00:01, real=0:00:00, mem(process/total/peak)=2462.53MB/unknown/unknown)
+
+Begin Boundary Leakage Calculation
+Ended Boundary Leakage Calculation: (cpu=0:00:00, real=0:00:00,
+mem(process/total/peak)=2462.53MB/unknown/unknown)
+Begin Static Power Report Generation
+*
+
+
+
+Total Power
+-----------------------------------------------------------------------------------------
+Total Internal Power:        0.48405904 	   73.0133%
+Total Switching Power:       0.17864022 	   26.9453%
+Total Leakage Power:         0.00027441 	    0.0414%
+Total Power:                 0.66297367
+-----------------------------------------------------------------------------------------
+** WARN:  (VOLTUS_POWR-3424): Cell BUFX4 has no power pin defined in LEF/PGV.
+
+** WARN:  (VOLTUS_POWR-3424): Cell XNOR2X1 has no power pin defined in LEF/PGV.
+
+** WARN:  (VOLTUS_POWR-3424): Cell SDFFRHQX1 has no power pin defined in LEF/PGV.
+
+** WARN:  (VOLTUS_POWR-3424): Cell NOR2X2 has no power pin defined in LEF/PGV.
+
+** WARN:  (VOLTUS_POWR-3424): Cell OR2X1 has no power pin defined in LEF/PGV.
+
+** WARN:  (VOLTUS_POWR-3424): Cell AND3X8 has no power pin defined in LEF/PGV.
+
+** WARN:  (VOLTUS_POWR-3424): Cell ADDHX1 has no power pin defined in LEF/PGV.
+
+** WARN:  (VOLTUS_POWR-3424): Cell CLKBUFX2 has no power pin defined in LEF/PGV.
+
+** WARN:  (VOLTUS_POWR-3424): Cell CLKBUFX3 has no power pin defined in LEF/PGV.
+
+** WARN:  (VOLTUS_POWR-3424): Cell NAND3X2 has no power pin defined in LEF/PGV.
+
+** WARN:  (VOLTUS_POWR-3424): Cell OR3X2 has no power pin defined in LEF/PGV.
+
+** WARN:  (VOLTUS_POWR-3424): Cell DLY1X4 has no power pin defined in LEF/PGV.
+
+** WARN:  (VOLTUS_POWR-3424): Cell OAI222X1 has no power pin defined in LEF/PGV.
+
+** WARN:  (VOLTUS_POWR-3424): Cell OAI211X2 has no power pin defined in LEF/PGV.
+
+** WARN:  (VOLTUS_POWR-3424): Cell AOI211X1 has no power pin defined in LEF/PGV.
+
+** WARN:  (VOLTUS_POWR-3424): Cell AND2X1 has no power pin defined in LEF/PGV.
+
+** WARN:  (VOLTUS_POWR-3424): Cell OR2X4 has no power pin defined in LEF/PGV.
+
+** WARN:  (VOLTUS_POWR-3424): Cell BUFX3 has no power pin defined in LEF/PGV.
+
+** WARN:  (VOLTUS_POWR-3424): Cell CLKXOR2X1 has no power pin defined in LEF/PGV.
+
+** WARN:  (VOLTUS_POWR-3424): Cell OR4X1 has no power pin defined in LEF/PGV.
+
+** WARN:  (EMS-27): Message (VOLTUS_POWR-3424) has exceeded the current message display limit of 20.
+To increase the message display limit, refer to the product command reference manual.
+
+Ended Static Power Report Generation: (cpu=0:00:00, real=0:00:00,
+mem(process/total/peak)=2465.96MB/unknown/unknown)
+
+Begin Creating Binary Database
+Ended Creating Binary Database: (cpu=0:00:00, real=0:00:00,
+mem(process/total/peak)=2985.21MB/unknown/unknown)
+
+Output file is ./power_analysis_0/rsa_apb.rpt.
+<CMD> set_rail_analysis_mode -method era_static -power_switch_eco false -generate_movies false -save_voltage_waveforms false -accuracy xd -analysis_view AV1 -process_techgen_em_rules false -enable_rlrp_analysis false -extraction_tech_file ../../gpdk045_workspace/gpdk045_v_6_0/qrc/rcworst/qrcTechFile -vsrc_search_distance 50 -ignore_shorts false -enable_manufacturing_effects false -report_via_current_direction false
+AV2 AV3 AV4 AV1
+**WARN: (VOLTUS-1007):	The distributed processing (DP) mode will be made obsolete in a future release and it is recommended to use the Extensively Parallel (XP) mode. The obsolete DP mode still works in this release, but to avoid this warning and to ensure compatibility with future releases, update your scripts to use the set_rail_analysis_mode -enable_xp true..
+AV2 AV3 AV4 AV1
+**WARN: (VOLTUS-1179):	Settings of all PG nets have been reset to default due to change in the analysis view using set_rail_analysis_mode. Re-run set_pg_nets to set threshold values based on design requirements.
+<CMD> set_pg_nets -net VDD -voltage 0.9 -threshold 0.885
+<CMD> set_power_data -reset
+<CMD> set_power_data -format current -scale 1 power_analysis_0/static_VDD.ptiavg
+<CMD> set_power_pads -reset
+<CMD> set_power_pads -net VDD -format xy -file ../io/rsa_apb.pp
+<CMD> set_package -reset
+<CMD> set_package -spice {} -mapping {}
+<CMD> set_net_group -reset
+<CMD> set_advanced_rail_options -reset
+<CMD> analyze_rail -type net -results_directory power_analysis_0 VDD
+Started PGV Library Generator at 11:01:55 12/04/2026
+
+** INFO:  (VOLTUS_LGEN-3599): Library generation settings: 
+	Mode: TECH 
+	Capacitance: area_cap 
+	Current Distribution: estimation 
+	Grid Port Definition: LEF 
+	Grid Current Sinks: LEF pin 
+	Power Gate: no
+
+** INFO:  (VOLTUS_LGEN-3598): Processing LEF files: 
+/home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L08_final_fix_optmized.enc.dat/libs/lef/gsclib045_tech.lef
+/home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L08_final_fix_optmized.enc.dat/libs/lef/gsclib045_macro.lef
+
+** WARN:  (VOLTUS_LGEN-4286): The Lef Layer to Library Layer mapping for
+the layers given below may be inconsistent and lead to incorrect results.
+It is recommended to review the automatically generated Lef Layermap and
+provide a correct one manually in case of incorrect results. 
+
+	LEF LAYER NAME			LIBRARY LAYER NAME
+	Cont			cont_poly
+
+
+** INFO:  (VOLTUS_LGEN-3611): No lef leyarmap specified. Tool has
+internally generated the mapping between technology layers and lef layers
+using information in technology file and technology lef. To specify your
+own layer mapping, use set_pg_library_mode -lef_layermap.
+
+  TECH-LAYER    LEF-LAYER
+  cont_poly    Cont
+  metal1_conn    Metal1
+  Via1    Via1
+  metal2_conn    Metal2
+  Via2    Via2
+  metal3_conn    Metal3
+  Via3    Via3
+  metal4_conn    Metal4
+  Via4    Via4
+  metal5_conn    Metal5
+  Via5    Via5
+  metal6_conn    Metal6
+  Via6    Via6
+  metal7_conn    Metal7
+  Via7    Via7
+  metal8_conn    Metal8
+  Via8    Via8
+  metal9_conn    Metal9
+  Via9    Via9
+  metal10_conn    Metal10
+  via10_cap    Via10
+  metal11_conn    Metal11
+
+
+** INFO:  (VOLTUS_LGEN-4253): Multiple Via layers cont_poly cont_pdiff
+cont_ndiff  are present between the two Metal Layers none and metal1_conn.
+It is recommended to review the automatically generated Layer Map.
+
+** INFO:  (VOLTUS_LGEN-4253): Multiple Via layers via10_nocap via10_cap 
+are present between the two Metal Layers metal10_conn and metal11_conn. It
+is recommended to review the automatically generated Layer Map.
+
+** WARN:  (VOLTUS_LGEN-3106): The following cells do not contain any supply
+pins: , SDFF4RX1, SDFF4RX2
+
+** INFO:  (VOLTUS_LGEN-3606): 
+Power Grid View Generation Statistics:
+        # Total number of cells: 583 
+        # TECH view created: 583 (100%)
+
+** WARN:  (VOLTUS_LGEN-3971): The following cells failed to create some of
+the PGV views:
+ CELL                      				 REASON                    
+ ==== 							 ====== 
+ SDFF4RX1                  				 No PowerPin found in LEF.
+ 
+ SDFF4RX2                  				 No PowerPin found in LEF.
+ 
+
+Finished PGV Library Generator at 11:02:02 12/04/2026 (cpu=0:00:01, real=0:00:07)
+
+Begin ERA Data Preparation
+All Virtual Vias and Virtual followpins have been skipped. No incremental def would be generated.
+Ended ERA Data Preparation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=3008.84MB/6016.26MB/3008.84MB)
+
+*** sockopt - 113
+* voltus_rail
+*	Version v22.18-s071_1 (02/18/2025 19:47:56)
+*	Copyright 2007 - 2017 Cadence Design Systems, Inc.
+*
+*	Run by aluno on Fri Dec  4 11:02:02 2026
+
+*	Executing 64 bit version on host: rock8
+*
+
+
+Started Rail Analysis at 11:02:01 12/04/2026
+
+
+Multi-CPU Configuration:
+	#CPU: 1
+	Mode: local
+	Host: rock8
+
+Analyze Rail Settings:
+	Temp directory: /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/innovus_temp_68139_d69a9153-b816-4929-8d3c-9bfd227b1b20_rock8_aluno_k2pPJ9
+	Output directory: power_analysis_0
+	Run directory: power_analysis_0/VDD_25C_avg_1
+
+
+
+Running R  extraction for /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/innovus_temp_68139_d69a9153-b816-4929-8d3c-9bfd227b1b20_rock8_aluno_k2pPJ9/eps_out_68139.def.gz ...
+
+Invoking: "/home/cadence/DDI221/INNOVUS221/tools.lnx86/ssvtools/bin/64bit/voltus_scheduler   -nt 1   -usecellid  -session_file ./work/sfe.session    -cmd ./work/voltus_scheduler.cmd" ...
+*** sockopt - 113
+Extraction option setup as:
+setenv gray_data NONE
+setenv enable_cluster_overhang_via false
+setenv enable_dfm_mask_conflict_shape false
+Begin Preparing Data for Parasitic Extraction
+Extracting following DFM effects:
+MetalFill        : n/a
+WEE Effects      : OFF
+Erosion Effects  : none
+T/B Enlargements : ON
+R(w) Effects     : n/a
+R(w,s) Effects   : n/a
+R(sw,st) Effects : n/a
+TC(w) Effects    : n/a
+Some effects indicate n/a because of non-availability of relevant input data (or) requested to be off.
+Ended Preparing Data for Parasitic Extraction: (cpu=0:00:00, real=0:00:01, mem(process/total/peak)=41.27MB/unknown/unknown)
+
+*** sockopt - 113
+Invoking: "/home/cadence/DDI221/INNOVUS221/tools.lnx86/ssvtools/bin/64bit/voltus_scheduler -skip_prep -nt 1 -usecellid -session_file ./work/sfe.session -cmd ./work/voltus_scheduler.cmd -zx /home/cadence/DDI221/INNOVUS221/tools.lnx86/ssvtools/bin/64bit/voltus_extractor" ...
+*** sockopt - 113
+Extraction option setup as:
+setenv gray_data NONE
+setenv enable_cluster_overhang_via false
+setenv enable_dfm_mask_conflict_shape false
+Begin Parasitic Extraction
+Extracting Progress:
+    0% at 11:02:04 12/04/2026
+  100% at 11:02:09 12/04/2026
+Ended Parasitic Extraction: (cpu=0:00:00, real=0:00:05, mem(process/total/peak)=24.06MB/unknown/unknown)
+
+*** sockopt - 113
+Invoking: "/home/cadence/DDI221/INNOVUS221/tools.lnx86/ssvtools/bin/64bit/voltus_rail_smg -cmd power_analysis_0/voltus_rail_smg.VDD.cmd -l power_analysis_0/voltus_rail_smg.VDD.log" ...
+*** sockopt - 113
+Begin Merging power grid
+Tech reference temperature: 25
+Target temperature: 25
+
+Grid Statistics of Net VDD:
+- NODE
+  Total node: 11236
+    Top Level grid node: 11236
+      Top level interface node: 7017
+    Missing interface node: 0
+    Cell internal node: 0
+- ELEM
+  Total element: 11425
+    Top Level grid element: 11425
+    Cell internal element: 0
+- INST
+  Instance logically connected: 7017
+    Tech: 7017
+    StdCell: 0
+    Macro:
+      Early: 0
+      IR: 0
+      EM: 0
+    Current Region:  0
+  Dropped instance due to missing/incomplete cell library: 0
+- TAP
+  Total tap: 7017
+
+Ended Merging power grid: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=48.21MB/unknown/unknown)
+*** sockopt - 113
+
+Begin Preparing Data for Rail Analysis
+  Power Pin Location File: /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/../io/rsa_apb.pp
+  # Voltage Source Added/Total (%): 1/1 (100.00%)
+
+  Power Database: power_analysis_0/static_VDD.ptiavg
+  # Current Taps Matched/Total (%): 4240/4240 (100.00%)
+  # Instances Matched: 4240
+Ended Preparing Data for Rail Analysis: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=109.43MB/unknown/unknown)
+
+
+Begin PowerGrid Integrity Analysis
+Ended PowerGrid Integrity Analysis: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=109.43MB/unknown/unknown)
+
+
+Begin Steady-State Analysis
+Ended Steady-State Analysis: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=120.96MB/unknown/unknown)
+
+
+Begin Report Generation
+
+
+Net VDD:
+
+
+Begin Preparing Database for Report Generation
+
+Circuit profile:
+                                                      Current    Voltage
+Layer Name                       Nodes   Resistors    Sources    Sources
+----- --------------------  ----------  ----------  ---------  ---------
+0     metal5_conn                   12          10          0          0
+1     Via4                           0          12          0          0
+2     metal4_conn                  234         228          0          1
+3     Via3                           0         222          0          0
+4     metal3_conn                  222           0          0          0
+5     Via2                           0         222          0          0
+6     metal2_conn                  222           0          0          0
+7     Via1                           0         222          0          0
+8     metal1_conn                10546       10509       6827          0
+                            ----------  ----------  ---------  ---------
+9     Circuit total              11237       11425       6827          1
+Ended Preparing Database for Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=654.28MB/unknown/unknown)
+
+Initializing Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=654.28MB/unknown/unknown)
+
+Begin IR Drop (Linear) Report Generation
+  Voltage: 0.9
+  Threshold: 0.885
+  Minimum, Average, Maximum IR Drop: 0.898V, 0.898V, 0.900V
+    Range 1(    0.898V  -      0.898V ):      6633 ( 59.03%)
+    Range 2(    0.898V  -      0.898V ):      2767 ( 24.63%)
+    Range 3(    0.898V  -      0.899V ):      1068 (  9.51%)
+    Range 4(    0.899V  -      0.899V ):       411 (  3.66%)
+    Range 5(    0.899V  -      0.899V ):       220 (  1.96%)
+    Range 6(    0.899V  -      0.899V ):       121 (  1.08%)
+    Range 7(    0.899V  -      0.900V ):        13 (  0.12%)
+    Range 8(    0.900V  -      0.900V ):         3 (  0.03%)
+    Layer with maximum IR Drop:  metal4_conn
+      metal5_conn: 0.00055003 [0.89766 - 0.89821]
+      metal4_conn: 0.0023535 [0.89765 - 0.9]
+      metal3_conn: 0.0022312 [0.89765 - 0.89988]
+      metal2_conn: 0.0021089 [0.89765 - 0.89975]
+      metal1_conn: 0.0020014 [0.89763 - 0.89963]
+  IR Report: power_analysis_0/VDD_25C_avg_1/Reports/VDD/VDD.main.rpt
+  GIF plot: power_analysis_0/VDD_25C_avg_1/Reports/VDD/ir_linear.gif
+Ended IR Drop (Linear) Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=702.59MB/unknown/unknown)
+
+
+Begin IR Drop (Limit) Report Generation
+  Voltage: 0.9
+  Threshold: 0.885
+  Minimum, Average, Maximum IR Drop: 0.898V, 0.898V, 0.900V
+    Range 1(    0.885V  -      0.885V ):         0 (  0.00%)
+    Range 2(    0.885V  -      0.886V ):         0 (  0.00%)
+    Range 3(    0.886V  -      0.887V ):         0 (  0.00%)
+    Range 4(    0.887V  -      0.889V ):         0 (  0.00%)
+    Range 5(    0.889V  -      0.890V ):         0 (  0.00%)
+    Range 6(    0.890V  -      0.891V ):         0 (  0.00%)
+    Range 7(    0.891V  -      0.893V ):         0 (  0.00%)
+    Range 8(    0.893V  -      0.900V ):     11236 (100.00%)
+    Layer with maximum IR Drop:  metal4_conn
+      metal5_conn: 0.00055003 [0.89766 - 0.89821]
+      metal4_conn: 0.0023535 [0.89765 - 0.9]
+      metal3_conn: 0.0022312 [0.89765 - 0.89988]
+      metal2_conn: 0.0021089 [0.89765 - 0.89975]
+      metal1_conn: 0.0020014 [0.89763 - 0.89963]
+  IR Report: power_analysis_0/VDD_25C_avg_1/Reports/VDD/VDD.main.rpt
+  GIF plot: power_analysis_0/VDD_25C_avg_1/Reports/VDD/ir_limit.gif
+Ended IR Drop (Limit) Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=704.59MB/unknown/unknown)
+
+
+Begin Tap Current Report Generation
+  Minimum, Average, Maximum Tap Current: 0.000A, 0.108uA, 2.554uA
+  Total Current: 0.737mA
+    Range 1(   1.000mA  -     1.000GA ):         0 (  0.00%)
+    Range 2( 100.000uA  -     1.000mA ):         0 (  0.00%)
+    Range 3(  10.000uA  -   100.000uA ):         0 (  0.00%)
+    Range 4(   1.000uA  -    10.000uA ):        50 (  0.73%)
+    Range 5( 100.000nA  -     1.000uA ):      1842 ( 26.98%)
+    Range 6(  10.000nA  -   100.000nA ):      1930 ( 28.27%)
+    Range 7(   1.000nA  -    10.000nA ):       193 (  2.83%)
+    Range 8(    0.000A  -     1.000nA ):      2812 ( 41.19%)
+  GIF plot: power_analysis_0/VDD_25C_avg_1/Reports/VDD/tc.gif
+Ended Tap Current Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=704.59MB/unknown/unknown)
+
+
+Begin Instance Based IR Drop Report Generation
+  Minimum, Average, Maximum Instance Based IR Drop: 0.898V, 0.898V, 0.899V
+    Range 1(    0.885V  -      0.885V ):         0 (  0.00%)
+    Range 2(    0.885V  -      0.886V ):         0 (  0.00%)
+    Range 3(    0.886V  -      0.887V ):         0 (  0.00%)
+    Range 4(    0.887V  -      0.889V ):         0 (  0.00%)
+    Range 5(    0.889V  -      0.890V ):         0 (  0.00%)
+    Range 6(    0.890V  -      0.891V ):         0 (  0.00%)
+    Range 7(    0.891V  -      0.892V ):         0 (  0.00%)
+    Range 8(    0.892V  -      0.900V ):      6827 (100.00%)
+  GIF plot: power_analysis_0/VDD_25C_avg_1/Reports/VDD/iv.gif
+Ended Instance Based IR Drop Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=704.59MB/unknown/unknown)
+
+
+Begin Voltage Source Current Report Generation
+  Minimum, Average, Maximum Voltage Source Current: -0.737mA, -0.737mA, -0.737mA
+  Total Current: -0.737mA
+    Range 1(  -0.737mA  -    -0.737mA ):         1 (100.00%)
+    Range 2(  -0.737mA  -    -0.737mA ):         0 (  0.00%)
+    Range 3(  -0.737mA  -    -0.737mA ):         0 (  0.00%)
+    Range 4(  -0.737mA  -    -0.737mA ):         0 (  0.00%)
+    Range 5(  -0.737mA  -    -0.737mA ):         0 (  0.00%)
+    Range 6(  -0.737mA  -    -0.737mA ):         0 (  0.00%)
+    Range 7(  -0.737mA  -    -0.737mA ):         0 (  0.00%)
+    Range 8(  -0.737mA  -    -0.737mA ):         0 (  0.00%)
+  GIF plot: power_analysis_0/VDD_25C_avg_1/Reports/VDD/vc.gif
+Ended Voltage Source Current Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=706.59MB/unknown/unknown)
+
+
+Begin Resistor Current Report Generation
+  Minimum, Average, Maximum Resistor Current: 0.000A, 6.693uA, 0.267mA
+    Range 1(   1.000mA  -     1.000GA ):         0 (  0.00%)
+    Range 2( 100.000uA  -     1.000mA ):        37 (  0.32%)
+    Range 3(  10.000uA  -   100.000uA ):      2868 ( 25.10%)
+    Range 4(   1.000uA  -    10.000uA ):      4000 ( 35.01%)
+    Range 5(   0.100uA  -     1.000uA ):      1824 ( 15.96%)
+    Range 6(  10.000nA  -     0.100uA ):       275 (  2.41%)
+    Range 7(   1.000nA  -    10.000nA ):         0 (  0.00%)
+    Range 8(    0.000A  -     1.000nA ):      2421 ( 21.19%)
+  GIF plot: power_analysis_0/VDD_25C_avg_1/Reports/VDD/rc.gif
+Ended Resistor Current Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=807.23MB/unknown/unknown)
+
+
+Begin Resistor Voltage Report Generation
+  Minimum, Average, Maximum Resistor Voltage: 0.000V, 3.923uV, 0.440mV
+    Range 1(   0.385mV  -     0.440mV ):         2 (  0.02%)
+    Range 2(   0.330mV  -     0.385mV ):         0 (  0.00%)
+    Range 3(   0.275mV  -     0.330mV ):         0 (  0.00%)
+    Range 4(   0.220mV  -     0.275mV ):         4 (  0.04%)
+    Range 5(   0.165mV  -     0.220mV ):         5 (  0.04%)
+    Range 6(   0.110mV  -     0.165mV ):         7 (  0.06%)
+    Range 7(  54.963uV  -     0.110mV ):        48 (  0.42%)
+    Range 8(    0.000V  -    54.963uV ):     11359 ( 99.42%)
+  GIF plot: power_analysis_0/VDD_25C_avg_1/Reports/VDD/rv.gif
+Ended Resistor Voltage Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=809.23MB/unknown/unknown)
+
+
+Begin Power Gate I/Idsat Report Generation
+  No data found.
+Ended Power Gate I/Idsat Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=809.23MB/unknown/unknown)
+
+
+Begin Power Gate Voltage Report Generation
+  No data found.
+Ended Power Gate Voltage Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=809.23MB/unknown/unknown)
+
+
+Begin Voltage Across Vias and Contacts Report Generation
+Ended Voltage Across Vias and Contacts Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=809.23MB/unknown/unknown)
+
+
+Begin Weak Grid Connectivity Report
+Ended Weak Grid Connectivity Report: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=809.23MB/unknown/unknown)
+
+
+Begin Grid Integrity Report Generation
+  # Missing Cell Power-Grid Views: 0
+  # Physically Disconnected Instances: 0
+  # Instances with Floating Power Pins: 0
+  # Disconnected Wire Segments: 0
+  # Weakly Connected Metal Segments: 2
+  # Dropped Voltage Sources: 0
+Ended Grid Integrity Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=809.23MB/unknown/unknown)
+
+Ended Report Generation: (cpu=0:00:02, real=0:00:02, mem(process/total/peak)=809.25MB/unknown/unknown)
+
+
+Rail Analysis Statistics:
+Warning messages:      0
+Error messages:        0
+
+Rail Analysis completed successfully.
+*** sockopt - 113
+
+Finished Rail Analysis at 11:02:12 12/04/2026 (cpu=0:00:04, real=0:00:11, peak mem=0.00MB)
+Current Voltus resource usage: (total cpu=0:00:00, real=0:00:00, mem=0.00MB)
+<CMD> read_power_rail_results -power_db power_analysis_0/power.db -rail_directory power_analysis_0/VDD_25C_avg_1
+Will reset data base
+stateDir is: power_analysis_0/VDD_25C_avg_1
+
+Begin Loading State Directory in Local GUI mode
+
+
+Begin Initializing Design.
+
+No Nets are Specified, will Load All the Nets Automatically.
+Nets Number: 1.
+Icf Flow Enabled   :  0
+Loading CellIdMap Sucessfully.
+is multi-die design:  0
+start creating net:VDD  die: 
+
+Ended Initializing Design.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=3011.13MB/6032.27MB/3011.13MB)
+
+
+Begin Building Rail DB.
+
+Load instances in Voltus::Netlist::Net for Net: VDD
+load parasitics in mThreadPool for net: VDD
+
+11237 Nodes Loaded for VDD.
+11425 Elements Loaded for VDD.
+
+
+Total Nodes Number: 11237.
+Total Elements Number: 11425.
+
+
+Ended Building Rail DB.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=3043.46MB/6032.27MB/3043.46MB)
+
+
+Begin Building Instance DB
+
+Loading Instances from PGDB.
+
+7017 Instances Loaded for VDD.
+
+
+Total Instances Number: 7017.
+
+Loading Instances from FEDB.
+
+Total Instances Number: 7017.
+
+Begin Building Pin Map.
+
+Pin Name List: 4 Pins Loaded.
+
+
+End Building Pin Map.
+
+Ended Building Instance DB: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=3049.52MB/6032.27MB/3049.52MB)
+
+
+Begin Loading Plots in Multi-Thread Mode
+
+Begin Initializing ir Plot
+Ended Initializing ir Plot: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=3049.87MB/6032.27MB/3049.87MB)
+Ended Initializing ir Plot: (cpu=00:00:00:000, real=00:00:00:000, pid=68139, tid=77810)
+
+Begin Initializing rc Plot
+Ended Initializing rc Plot: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=3049.87MB/6032.27MB/3049.87MB)
+Ended Initializing rc Plot: (cpu=00:00:00:000, real=00:00:00:000, pid=68139, tid=77810)
+
+Begin Initializing tc Plot
+Ended Initializing tc Plot: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=3049.87MB/6032.27MB/3049.87MB)
+Ended Initializing tc Plot: (cpu=00:00:00:000, real=00:00:00:000, pid=68139, tid=77810)
+
+Begin Initializing cap Plot
+Ended Initializing cap Plot: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=3049.87MB/6032.27MB/3049.87MB)
+Ended Initializing cap Plot: (cpu=00:00:00:000, real=00:00:00:000, pid=68139, tid=77810)
+
+Begin Initializing Voltage Source Vu and Vc Plots
+Ended Initializing Voltage Source Vu and Vc Plots: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=3049.87MB/6032.27MB/3049.87MB)
+Ended Initializing Voltage Source Vu and Vc Plots: (cpu=00:00:00:000, real=00:00:00:000, pid=68139, tid=77810)
+
+Begin Initializing unc Plot
+Ended Initializing unc Plot: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=3049.87MB/6032.27MB/3049.87MB)
+Ended Initializing unc Plot: (cpu=00:00:00:000, real=00:00:00:000, pid=68139, tid=77810)
+
+Begin Initializing ivdn Plot.
+
+Begin Initializing ivdd Plot.
+
+Begin Initializing ipc Plot.
+
+Begin Initializing ipceiv Plot.
+
+Begin Initializing thermal Plot.
+
+Begin Loading ir Plot for VDD.
+11237 Nodes of ir Loaded for VDD
+Ended Loading ir Plot for VDD.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=3049.87MB/6032.27MB/3049.87MB)Ended Loading ir Plot for VDD.: (cpu=00:00:00:000, real=00:00:00:000, pid=68139, tid=77810)
+
+Begin Loading rc Plot for VDD.
+0 Elements of rc Loaded for VDD
+Ended Loading rc Plot for VDD.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=3049.92MB/6032.27MB/3049.92MB)Ended Loading rc Plot for VDD.: (cpu=00:00:00:000, real=00:00:00:000, pid=68139, tid=77810)
+
+Begin Loading tc Plot for VDD.
+6828 Nodes of tc Loaded for VDD
+Ended Loading tc Plot for VDD.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=3049.92MB/6032.27MB/3049.92MB)Ended Loading tc Plot for VDD.: (cpu=00:00:00:000, real=00:00:00:000, pid=68139, tid=77810)
+
+Begin Loading cap Plot for VDD.
+11237 Nodes of cap Loaded for VDD
+Ended Loading cap Plot for VDD.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=3049.92MB/6032.27MB/3049.92MB)Ended Loading cap Plot for VDD.: (cpu=00:00:00:000, real=00:00:00:000, pid=68139, tid=77810)
+
+Begin Loading Voltage Source, Vu and Vc for All Nets.
+1 Nodes of vsrcs Loaded for VDD
+1 Nodes of vc Loaded for VDD
+Ended Loading Voltage Source, Vu and Vc for All Nets.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=3049.92MB/6032.27MB/3049.92MB)
+Ended Loading Voltage Source, Vu and Vc for All Nets.: (cpu=00:00:00:000, real=00:00:00:000, pid=68139, tid=77810)
+
+Begin Loading unc for All Nets.
+0 Nodes of unc Loaded for VDD
+Ended Loading unc for All Nets.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=3049.92MB/6032.27MB/3049.92MB)
+
+Ended Loading unc for All Nets.: (cpu=00:00:00:000, real=00:00:00:000, pid=68139, tid=77810)
+
+
+Begin Initializing InstPeak DB.
+
+0 Instances Loaded by Names without CellIDMap for Instance Peak Current.
+
+Ended Initializing InstPeak DB.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=3050.36MB/6032.27MB/3050.36MB)
+
+Ended Initializing InstPeak DB.: (cpu=00:00:00:000, real=00:00:00:000, pid=68139, tid=77810)
+
+Begin Initializing IVDN DB.
+
+0 Instances Loaded by Names without CellIDMap for IVDN.
+
+Ended Initializing IVDN DB.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=3049.92MB/6032.27MB/3049.92MB)
+
+Ended Initializing IVDN DB.: (cpu=00:00:00:000, real=00:00:00:000, pid=68139, tid=77810)
+7017 Instance Based Instances Voltage Net Loaded for VDD (Worst, timing)
+7017 Instance Based Instances Voltage Net Loaded for VDD (Avg, timing)
+7017 Instance Based Instances Voltage Net Loaded for VDD (Worst, whole)
+7017 Instance Based Instances Voltage Net Loaded for VDD (Avg, whole)
+
+
+
+
+Begin Initializing IVDD DB.
+
+0 Instances Loaded by Names without CellIDMap for IVDD.
+
+Ended Initializing IVDD DB.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=3050.36MB/6032.27MB/3050.36MB)
+
+Ended Initializing IVDD DB.: (cpu=00:00:00:000, real=00:00:00:000, pid=68139, tid=77810)
+Ended Loading ivdd and ivdn for All Nets.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=3050.36MB/6032.27MB/3050.36MB)
+Ended Loading ivdd and ivdn for All Nets.: (cpu=00:00:00:001, real=00:00:00:001, pid=68139, tid=77810)
+
+[Warning] Can not get instance peak current and instance switch data under path: power_analysis_0/VDD_25C_avg_1/Reports/ResultDB/info.json
+[Error] No IVDD Nets Pairs for creating Mcyc.
+Begin Loading EIV Window instance switch and peak current for All Nets.
+Begin Initializing McycDB.
+
+
+
+
+Ended Loading EIV Window instance switch and peak current for All Nets.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=3050.36MB/6032.27MB/3050.36MB)
+Ended Loading EIV Window instance switch and peak current for All Nets.: (cpu=00:00:00:000, real=00:00:00:000, pid=68139, tid=77810)
+
+Thermal file not found, so no thermal data
+Ended Loading ir Plot percentage data.: (cpu=00:00:00:000, real=00:00:00:000, pid=68139, tid=77810)
+
+
+Ended Loading Plots in Multi-Thread Mode: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=3050.36MB/6032.27MB/3050.36MB)
+
+
+Begin Loading power.db in main thread.
+
+
+Begin Power Analysis
+
+             0V	    VSS
+           0.9V	    VDD
+Begin Restoring Power Databases
+Begin Restoring Binary Database : power_analysis_0/power.db
+** INFO:  (VOLTUS_POWR-3042): Load clock data from database: total of '1' clocks
+
+PCLK(100MHz) ** INFO:  (VOLTUS_POWR-3043): Load rail data from database: total of '1' rails
+
+** INFO:  (VOLTUS_POWR-3044): Load net data from database: total of '4348' nets
+
+** INFO:  (VOLTUS_POWR-3045): Load instance data from database: total of '4240' instances
+
+Ended Restoring Binary Database : power_analysis_0/power.db: (cpu=0:00:00,
+real=0:00:00, mem(process/total/peak)=3314.53MB/unknown/unknown)
+
+** WARN:  (VOLTUS_POWR-3212): The 'set_power_analysis_mode -leakage_power_view |-dynamic_power_view|-analysis_view' will be obsolete in 18.20 release. Use 'set_analysis_view -leakage <> | -dynamic <>' to set leakage and dynamic power views.
+
+** INFO:  (VOLTUS_POWR-3229): Using user defined default frequency 100MHz for power calculation.
+
+'set_default_switching_activity' finished successfully.
+** WARN:  (VOLTUS_POWR-3212): The 'set_power_analysis_mode -leakage_power_view |-dynamic_power_view|-analysis_view' will be obsolete in 18.20 release. Use 'set_analysis_view -leakage <> | -dynamic <>' to set leakage and dynamic power views.
+
+
+Ended Loading power.db in main thread.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=3314.53MB/7315.48MB/3314.53MB)
+
+
+Begin Loading power plots in Multi-Thread mode.
+
+[Warning] Cannot get decap instances successfully.
+Ended Loading ip Plot.: (cpu=00:00:00:001, real=00:00:00:001, pid=68139, tid=77810)
+
+Ended Loading ip_i Plot.: (cpu=00:00:00:000, real=00:00:00:000, pid=68139, tid=77810)
+
+Ended Loading ip_s Plot.: (cpu=00:00:00:000, real=00:00:00:000, pid=68139, tid=77810)
+
+Ended Loading ip_l Plot.: (cpu=00:00:00:000, real=00:00:00:000, pid=68139, tid=77810)
+
+Ended Loading ipd Plot.: (cpu=00:00:00:001, real=00:00:00:001, pid=68139, tid=77810)
+
+Ended Loading ipd_i Plot.: (cpu=00:00:00:000, real=00:00:00:000, pid=68139, tid=77810)
+
+Ended Loading ipd_s Plot.: (cpu=00:00:00:000, real=00:00:00:000, pid=68139, tid=77810)
+
+Ended Loading ipd_l Plot.: (cpu=00:00:00:000, real=00:00:00:000, pid=68139, tid=77810)
+
+Ended Loading freq Plot.: (cpu=00:00:00:000, real=00:00:00:000, pid=68139, tid=77810)
+
+Ended Loading slack Plot.: (cpu=00:00:00:002, real=00:00:00:002, pid=68139, tid=77810)
+
+Ended Loading td Plot.: (cpu=00:00:00:002, real=00:00:00:002, pid=68139, tid=77810)
+
+Ended Loading load Plot.: (cpu=00:00:00:002, real=00:00:00:002, pid=68139, tid=77810)
+
+Ended Loading ip_clk Plot.: (cpu=00:00:00:000, real=00:00:00:000, pid=68139, tid=77810)
+
+Ended Loading ip_tr Plot.: (cpu=00:00:00:001, real=00:00:00:001, pid=68139, tid=77810)
+
+Ended Loading activity Plot.: (cpu=00:00:00:001, real=00:00:00:001, pid=68139, tid=68139)
+
+
+Ended Loading power plots in Multi-Thread mode.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=3314.90MB/7315.48MB/3314.90MB)
+
+
+Begin reading tpd data from DB
+
+
+Ended reading tpd data from DB: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=3315.02MB/7315.48MB/3315.02MB)
+
+calculate sorted Tile based Power Density for reporting
+
+Begin Building query for Plots in Multi-Thread Mode
+
+
+Begin Initializing Node Based Data Query
+
+
+Ended Initializing Node Based Data Query: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=3315.32MB/7315.48MB/3315.32MB)
+
+
+Begin Build Node Based Data Query
+
+
+Ended Build Node Based Data Query: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=3315.32MB/7315.48MB/3315.32MB)
+
+
+Begin Set Query for ir
+
+
+Ended Set Query for ir: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=3315.32MB/7315.48MB/3315.32MB)
+
+
+Begin Initializing Element Based Data Query
+
+
+Ended Initializing Element Based Data Query: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=3315.32MB/7315.48MB/3315.32MB)
+
+
+Begin Build Element Based Data Query
+
+
+Ended Build Element Based Data Query: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=3315.32MB/7315.48MB/3315.32MB)
+
+
+Begin Set Query for rc
+
+
+Ended Set Query for rc: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=3315.32MB/7315.48MB/3315.32MB)
+
+
+Begin Initializing Sparse Node Based Data Query
+
+
+Begin Set Query for vc
+
+
+Ended Set Query for vc: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=3315.32MB/7315.48MB/3315.32MB)
+
+
+Begin Set Query for tc
+
+
+Ended Set Query for tc: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=3315.32MB/7315.48MB/3315.32MB)
+
+
+Begin Set Query for unc
+
+
+Ended Set Query for unc: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=3315.32MB/7315.48MB/3315.32MB)
+
+
+Begin Set Query for cap
+
+
+Ended Set Query for cap: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=3315.32MB/7315.48MB/3315.32MB)
+
+
+Ended Building query for Plots in Multi-Thread Mode: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=3315.32MB/7315.48MB/3315.32MB)
+
+
+Begin Preparing Data for Renders
+
+Instances Number: 7017.
+Update data range
+min: 2.23691e-08max: 0.00175007
+Update data range
+min: 9.99975e-11max: 0.000580584
+Update data range
+min: 5.05915e-13max: 0.00146754
+Update data range
+min: 1.06098e-08max: 2.87857e-07
+Update data range
+min: 2.19167e-08max: 0.000577846
+Update data range
+min: 1.46195e-10max: 0.000158144
+Update data range
+min: 2.70247e-13max: 0.000535932
+Update data range
+min: 1.01434e-08max: 6.47451e-08
+Update data range
+min: 1e+08max: 1e+08
+Update data range
+min: 1.05e-16max: 1.05e-16
+Update data range
+min: 1.17026max: 2e+08
+Update data range
+min: 0.000916886max: 0.00138336
+Update data range
+min: 1.17026e-08max: 2
+Update data range
+min: 1.17026e-08max: 2
+Update data range
+min: 2.21515e-16max: 5.85406e-14
+
+Begin Generating Image cache for plots
+
+
+Ended Generating Image cache for plots: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=3322.67MB/7323.48MB/3322.67MB)
+
+
+Ended Preparing Data for Renders: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=3322.67MB/7323.48MB/3322.67MB)
+
+
+Ended Loading State Directory in Local GUI mode: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=3322.67MB/7323.48MB/3322.67MB)
+
+<CMD> setLayerPreference Metal4 -isVisible 0
+<CMD> setLayerPreference Metal4 -isVisible 1
+<CMD> setLayerPreference Metal4 -isVisible 0
+<CMD> setLayerPreference Metal4 -isVisible 1
+<CMD> setLayerPreference Metal4 -isVisible 0
+<CMD> setLayerPreference Metal4 -isVisible 1
+<CMD> set_power_rail_display -plot ir -color_scale_type linear
+<CMD> set_power_rail_display -plot ir
+<CMD> setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+<CMD> fit
+<CMD> zoomBox -30.41650 3.99800 120.69150 80.59700
+<CMD> zoomBox -68.27050 -4.85150 177.78450 119.87750
+<CMD> zoomBox -13.78750 4.20050 114.65600 69.31050
+<CMD> zoomBox 8.77350 4.58800 87.65400 44.57350
+<CMD> zoomBox 22.82500 4.93900 71.26800 29.49550
+<CMD> fit
+<CMD> setLayerPreference node_layer -isVisible 0
+<CMD> setLayerPreference node_layer -isVisible 1
+<CMD> setLayerPreference node_layer -isVisible 0
+<CMD> setLayerPreference node_layer -isVisible 1
+<CMD> setLayerPreference node_layer -isVisible 0
+<CMD> setLayerPreference node_layer -isVisible 1
+<CMD> set_power_rail_display -enable_result_browser 1
+<CMD> zoomBox 111.4 19.23 117.4 25.23
+<CMD> set_power_rail_display -enable_result_browser 0
+<CMD> fit

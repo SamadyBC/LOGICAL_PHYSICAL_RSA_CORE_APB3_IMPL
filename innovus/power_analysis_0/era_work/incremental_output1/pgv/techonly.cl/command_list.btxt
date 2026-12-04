@@ -1,0 +1,6 @@
+temperature -1
+extraction_tech_file /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gpdk045_v_6_0/qrc/rcworst/qrcTechFile
+spice_subckts_xyscaling 1000
+use_powergate_data_from_lib 0
+default_frequency 2e+08
+decap_frequency 1e+09

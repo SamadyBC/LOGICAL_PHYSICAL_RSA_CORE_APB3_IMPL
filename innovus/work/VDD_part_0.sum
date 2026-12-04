@@ -1,0 +1,10 @@
+#Layer NodeCount ResCount TotalRes TotalCap
+metal1_conn 10364 10327 4848.56 0
+metal2_conn 74 0 0 0
+metal3_conn 74 0 0 0
+metal4_conn 78 76 120.804 0
+metal5_conn 4 2 122.694 0
+Via1 0 74 44.4 0
+Via2 0 74 44.4 0
+Via3 0 74 44.4 0
+Via4 0 4 2.4 0

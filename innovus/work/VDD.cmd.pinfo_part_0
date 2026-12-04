@@ -1,0 +1,37 @@
+*** sockopt - 113
+
+Begin Preparing Data for Parasitic Extraction
+.
+Ended Preparing Data for Parasitic Extraction: (cpu=0:00:00, real=0:00:01, mem(process/total/peak)=253.58MB/unknown/unknown)
+
+Begin Parasitic Extraction
+
+Nets to Extract:
+VDD
+
+** INFO:  (VOLTUS_EXTR-1054): Extracting following DFM effects:
+ MetalFill        : n/a 
+ WEE Effects      : OFF 
+ Erosion Effects  : none 
+ T/B Enlargements : ON 
+ R(w) Effects     : n/a 
+ R(w,s) Effects   : n/a 
+ R(sw,st) Effects : n/a 
+ TC(w) Effects    : n/a 
+Some effects indicate n/a because of non-availability of relevant input
+data (or) requested to be off.
+
+   0% at 11:40:58 12/04/2026 
+
+ 100% at 11:40:58 12/04/2026 
+
+Ended Parasitic Extraction: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=255.93MB/unknown/unknown)
+*** sockopt - 113
+
+Hostname rock8
+
+Wall clock 5.281174
+
+CPU time 0.467947
+
+Peak memory (process): 337731584

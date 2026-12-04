@@ -1,0 +1,112 @@
+#######################################################
+#                                                     
+#  Innovus Command Logging File                     
+#  Created on Fri Dec  4 09:33:45 2026                
+#                                                     
+#######################################################
+
+#@(#)CDS: Innovus v22.18-s118_1 (64bit) 04/28/2025 11:32 (Linux 3.10.0-693.el7.x86_64)
+#@(#)CDS: NanoRoute 22.18-s118_1 NR250220-2048/22_18-UB (database version 18.20.629) {superthreading v2.20}
+#@(#)CDS: AAE 22.18-s011 (64bit) 04/28/2025 (Linux 3.10.0-693.el7.x86_64)
+#@(#)CDS: CTE 22.18-s039_1 () Feb 18 2025 04:04:55 ( )
+#@(#)CDS: SYNTECH 22.18-s005_1 () Nov 27 2024 22:27:27 ( )
+#@(#)CDS: CPE v22.18-s071
+#@(#)CDS: IQuantus/TQuantus 21.2.2-s369 (64bit) Tue May 7 14:30:42 PDT 2024 (Linux 3.10.0-693.el7.x86_64)
+
+set_global _enable_mmmc_by_default_flow      $CTE::mmmc_default
+suppressMessage ENCEXT-2799
+win
+set enc_check_rename_command_name 1
+restoreDesign db/L08_final_fix_optmized.enc
+restoreDesign db/L08_final_fix_optmized.enc.data rsa_apb
+restoreDesign db/L08_final_fix_optmized.enc.dat rsa_apb
+setLayerPreference powerNet -color {#0000FF #0010DE #0020BD #00319C #00417B #00525A #006239 #007318 #088300 #299400 #4AA400 #6AB400 #8BC500 #ACD500 #CDE600 #EEF600 #FFF900 #FFED00 #FFE200 #FFD600 #FFCB00 #FFBF00 #FFB400 #FFA800 #FF9500 #FF8000 #FF6A00 #FF5500 #FF4000 #FF2A00 #FF1500 #FF0000}
+set_power_rail_display -plot none
+setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+set_power_rail_display -enable_voltage_sources 0
+set_power_rail_display -enable_percentage_range 0
+fit
+set_power_rail_display -plot none
+setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+set_power_rail_display -enable_voltage_sources 1
+set_power_rail_display -enable_voltage_sources 0
+set_power_rail_display -enable_voltage_sources 1
+set_power_rail_display -range_min 0 -range_max 5 -advance_mode false
+setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+setLayerPreference Metal5 -isVisible 0
+setLayerPreference Metal5 -isVisible 1
+setLayerPreference Metal5 -isVisible 0
+setLayerPreference Metal5 -isVisible 1
+setLayerPreference Metal4 -isVisible 0
+setLayerPreference Metal4 -isVisible 1
+setLayerPreference Metal4 -isVisible 0
+setLayerPreference Metal4 -isVisible 1
+setLayerPreference Metal1 -isVisible 0
+setLayerPreference Metal1 -isVisible 1
+zoomBox -2.75200 52.30250 63.04150 131.19850
+zoomBox -0.07150 91.13200 24.74350 120.88900
+pan -5.15400 90.92100
+zoomBox -2.73250 104.17700 8.27850 117.38100
+zoomBox -1.08650 110.09700 3.80000 115.95650
+zoomBox -0.53200 112.32600 2.01900 115.38500
+pan -0.02200 113.99750
+pan -0.04000 114.52350
+zoomBox -2.08900 112.23250 3.66200 119.12850
+zoomBox -2.71550 111.74100 4.05050 119.85450
+zoomBox -4.32450 110.46650 5.04050 121.69650
+zoomBox -6.58650 108.65950 6.37600 124.20350
+pan 4.11200 112.49900
+zoomBox -10.11450 98.69650 14.71750 128.47350
+pan 11.12700 107.89250
+zoomBox -5.42400 88.16750 35.01050 136.65450
+fit
+setLayerPreference Metal4 -isVisible 0
+setLayerPreference Metal4 -isVisible 1
+set_power_analysis_mode -method static -analysis_view AV1 -corner max -create_binary_db true -write_static_currents true -honor_negative_energy true -ignore_control_signals true
+set_power_output_dir -reset
+set_power_output_dir ./power_analysis_0
+set_default_switching_activity -reset
+set_default_switching_activity -input_activity 0.2 -period 10.0
+read_activity_file -reset
+set_power -reset
+set_powerup_analysis -reset
+set_dynamic_power_simulation -reset
+report_power -rail_analysis_format VS -outfile ./power_analysis_0/rsa_apb.rpt
+set_rail_analysis_mode -method era_static -power_switch_eco false -generate_movies false -save_voltage_waveforms false -accuracy xd -analysis_view AV1 -process_techgen_em_rules false -enable_rlrp_analysis false -extraction_tech_file ../../gpdk045_workspace/gpdk045_v_6_0/qrc/rcworst/qrcTechFile -vsrc_search_distance 50 -ignore_shorts false -enable_manufacturing_effects false -report_via_current_direction false
+set_pg_nets -net VDD -voltage 0.9 -threshold 0.885
+set_power_data -reset
+set_power_data -format current -scale 1 power_analysis_0/static_VDD.ptiavg
+set_power_pads -reset
+set_power_pads -net VDD -format xy -file ../io/rsa_apb.pp
+set_package -reset
+set_package -spice {} -mapping {}
+set_net_group -reset
+set_advanced_rail_options -reset
+analyze_rail -type net -results_directory power_analysis_0 VDD
+read_power_rail_results -power_db power_analysis_0/power.db -rail_directory power_analysis_0/VDD_25C_avg_1
+setLayerPreference Metal4 -isVisible 0
+setLayerPreference Metal4 -isVisible 1
+setLayerPreference Metal4 -isVisible 0
+setLayerPreference Metal4 -isVisible 1
+setLayerPreference Metal4 -isVisible 0
+setLayerPreference Metal4 -isVisible 1
+set_power_rail_display -plot ir -color_scale_type linear
+set_power_rail_display -plot ir
+setLayerPreference powerNet -color {#0000ff #0010de #0020bd #00319c #00417b #00525a #006239 #007318 #088300 #299400 #4aa400 #6ab400 #8bc500 #acd500 #cde600 #eef600 #fff900 #ffed00 #ffe200 #ffd600 #ffcb00 #ffbf00 #ffb400 #ffa800 #ff9500 #ff8000 #ff6a00 #ff5500 #ff4000 #ff2a00 #ff1500 #ff0000}
+fit
+zoomBox -30.41650 3.99800 120.69150 80.59700
+zoomBox -68.27050 -4.85150 177.78450 119.87750
+zoomBox -13.78750 4.20050 114.65600 69.31050
+zoomBox 8.77350 4.58800 87.65400 44.57350
+zoomBox 22.82500 4.93900 71.26800 29.49550
+fit
+setLayerPreference node_layer -isVisible 0
+setLayerPreference node_layer -isVisible 1
+setLayerPreference node_layer -isVisible 0
+setLayerPreference node_layer -isVisible 1
+setLayerPreference node_layer -isVisible 0
+setLayerPreference node_layer -isVisible 1
+set_power_rail_display -enable_result_browser 1
+zoomBox 111.4 19.23 117.4 25.23
+set_power_rail_display -enable_result_browser 0
+fit

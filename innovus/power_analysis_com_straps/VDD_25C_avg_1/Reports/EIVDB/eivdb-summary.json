@@ -1,0 +1,33 @@
+{
+    "num_nets": "1",
+    "net_info": [
+        {
+            "die": "",
+            "net": "VDD",
+            "nominal_voltage": "0.899999976",
+            "power_or_ground": "power"
+        }
+    ],
+    "instance_voltage": [
+        {
+            "analysis_mode": "Avg",
+            "measurement_mode": "elapsed",
+            "min": "0.89763021469116211",
+            "max": "0.89941143989562988",
+            "average": "0.89795167668347886",
+            "size": "7017",
+            "die": "",
+            "net": "VDD"
+        },
+        {
+            "analysis_mode": "Worst",
+            "measurement_mode": "elapsed",
+            "min": "0.89763021469116211",
+            "max": "0.89941143989562988",
+            "average": "0.89795167668347886",
+            "size": "7017",
+            "die": "",
+            "net": "VDD"
+        }
+    ]
+}

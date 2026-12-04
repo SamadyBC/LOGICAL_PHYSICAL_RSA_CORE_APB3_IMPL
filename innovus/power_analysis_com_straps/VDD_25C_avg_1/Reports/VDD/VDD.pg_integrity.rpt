@@ -1,0 +1,30 @@
+* Missing Cell Power-Grid Views
+
+Cell Name
+------------------------------------------------------------------
+
+
+* Physically Disconnected Instances
+
+
+
+* Instances with Floating Power Pins
+
+
+* Disconnected Wire Segments
+
+
+
+* Weakly Connected Metal Segments
+
+Layer      | Location (um)
+------------------------------------------------------------------
+metal5_conn | (130.88, 4.05)
+metal5_conn | (130.88, 129.33)
+
+Found 2 weakly connected metal segments
+
+
+
+* Dropped Voltage Sources
+

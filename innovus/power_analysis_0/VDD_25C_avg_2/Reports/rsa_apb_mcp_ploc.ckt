@@ -1,0 +1,21 @@
+.SUBCKT dummy
++ VDDvsrc1
+
+*Header information for model connection protocol
+*[MCP Begin]
+*[MCP Version] 1.1
+*[Structure Type] DIE
+*[MCP Source] voltus_rail64 Version v22.18-s071_1 (02/18/2025 19:47:56)
+
+*[Coordinate Unit] um
+*[Connection] rsa_apb dummy 1
+*[Connection Type] PKG
+*[REM]
+*[REM] List of pins for power nets
+*[REM]
+*[Power Nets]
+*VDDvsrc1 VDDvsrc1 VDD 3.92 66.69
+*[MCP End]
+*End of header information for model connection protocol
+
+.ENDS dummy

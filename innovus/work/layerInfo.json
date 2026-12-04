@@ -1,0 +1,388 @@
+{
+ "layers": [
+  {
+   "id": 0,
+   "type": "LAYER_REDUCED",
+   "techName": "REDUCED",
+   "defNames": [],
+   "topLayerIds": [],
+   "bottomLayerIds": []
+  },
+  {
+   "id": 1,
+   "type": "LAYER_METAL",
+   "techName": "CSUBSTRATE",
+   "defNames": [],
+   "topLayerIds": [],
+   "bottomLayerIds": []
+  },
+  {
+   "id": 2,
+   "type": "LAYER_DIFFUSION",
+   "techName": "Oxide",
+   "defNames": [],
+   "topLayerIds": [
+    4,
+    5
+   ],
+   "bottomLayerIds": []
+  },
+  {
+   "id": 3,
+   "type": "LAYER_POLY",
+   "techName": "poly_conn",
+   "defNames": [],
+   "topLayerIds": [
+    6
+   ],
+   "bottomLayerIds": []
+  },
+  {
+   "id": 4,
+   "type": "LAYER_VIA",
+   "techName": "cont_ndiff",
+   "defNames": [],
+   "topLayerIds": [
+    7
+   ],
+   "bottomLayerIds": [
+    2
+   ]
+  },
+  {
+   "id": 5,
+   "type": "LAYER_VIA",
+   "techName": "cont_pdiff",
+   "defNames": [],
+   "topLayerIds": [
+    7
+   ],
+   "bottomLayerIds": [
+    2
+   ]
+  },
+  {
+   "id": 6,
+   "type": "LAYER_VIA",
+   "techName": "cont_poly",
+   "defNames": [
+    "Cont"
+   ],
+   "topLayerIds": [
+    7
+   ],
+   "bottomLayerIds": [
+    3
+   ]
+  },
+  {
+   "id": 7,
+   "type": "LAYER_METAL",
+   "techName": "metal1_conn",
+   "defNames": [
+    "Metal1"
+   ],
+   "topLayerIds": [
+    8
+   ],
+   "bottomLayerIds": [
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "id": 8,
+   "type": "LAYER_VIA",
+   "techName": "Via1",
+   "defNames": [
+    "Via1"
+   ],
+   "topLayerIds": [
+    9
+   ],
+   "bottomLayerIds": [
+    7
+   ]
+  },
+  {
+   "id": 9,
+   "type": "LAYER_METAL",
+   "techName": "metal2_conn",
+   "defNames": [
+    "Metal2"
+   ],
+   "topLayerIds": [
+    10
+   ],
+   "bottomLayerIds": [
+    8
+   ]
+  },
+  {
+   "id": 10,
+   "type": "LAYER_VIA",
+   "techName": "Via2",
+   "defNames": [
+    "Via2"
+   ],
+   "topLayerIds": [
+    11
+   ],
+   "bottomLayerIds": [
+    9
+   ]
+  },
+  {
+   "id": 11,
+   "type": "LAYER_METAL",
+   "techName": "metal3_conn",
+   "defNames": [
+    "Metal3"
+   ],
+   "topLayerIds": [
+    12
+   ],
+   "bottomLayerIds": [
+    10
+   ]
+  },
+  {
+   "id": 12,
+   "type": "LAYER_VIA",
+   "techName": "Via3",
+   "defNames": [
+    "Via3"
+   ],
+   "topLayerIds": [
+    13
+   ],
+   "bottomLayerIds": [
+    11
+   ]
+  },
+  {
+   "id": 13,
+   "type": "LAYER_METAL",
+   "techName": "metal4_conn",
+   "defNames": [
+    "Metal4"
+   ],
+   "topLayerIds": [
+    14
+   ],
+   "bottomLayerIds": [
+    12
+   ]
+  },
+  {
+   "id": 14,
+   "type": "LAYER_VIA",
+   "techName": "Via4",
+   "defNames": [
+    "Via4"
+   ],
+   "topLayerIds": [
+    15
+   ],
+   "bottomLayerIds": [
+    13
+   ]
+  },
+  {
+   "id": 15,
+   "type": "LAYER_METAL",
+   "techName": "metal5_conn",
+   "defNames": [
+    "Metal5"
+   ],
+   "topLayerIds": [
+    16
+   ],
+   "bottomLayerIds": [
+    14
+   ]
+  },
+  {
+   "id": 16,
+   "type": "LAYER_VIA",
+   "techName": "Via5",
+   "defNames": [
+    "Via5"
+   ],
+   "topLayerIds": [
+    17
+   ],
+   "bottomLayerIds": [
+    15
+   ]
+  },
+  {
+   "id": 17,
+   "type": "LAYER_METAL",
+   "techName": "metal6_conn",
+   "defNames": [
+    "Metal6"
+   ],
+   "topLayerIds": [
+    18
+   ],
+   "bottomLayerIds": [
+    16
+   ]
+  },
+  {
+   "id": 18,
+   "type": "LAYER_VIA",
+   "techName": "Via6",
+   "defNames": [
+    "Via6"
+   ],
+   "topLayerIds": [
+    19
+   ],
+   "bottomLayerIds": [
+    17
+   ]
+  },
+  {
+   "id": 19,
+   "type": "LAYER_METAL",
+   "techName": "metal7_conn",
+   "defNames": [
+    "Metal7"
+   ],
+   "topLayerIds": [
+    20
+   ],
+   "bottomLayerIds": [
+    18
+   ]
+  },
+  {
+   "id": 20,
+   "type": "LAYER_VIA",
+   "techName": "Via7",
+   "defNames": [
+    "Via7"
+   ],
+   "topLayerIds": [
+    21
+   ],
+   "bottomLayerIds": [
+    19
+   ]
+  },
+  {
+   "id": 21,
+   "type": "LAYER_METAL",
+   "techName": "metal8_conn",
+   "defNames": [
+    "Metal8"
+   ],
+   "topLayerIds": [
+    22
+   ],
+   "bottomLayerIds": [
+    20
+   ]
+  },
+  {
+   "id": 22,
+   "type": "LAYER_VIA",
+   "techName": "Via8",
+   "defNames": [
+    "Via8"
+   ],
+   "topLayerIds": [
+    23
+   ],
+   "bottomLayerIds": [
+    21
+   ]
+  },
+  {
+   "id": 23,
+   "type": "LAYER_METAL",
+   "techName": "metal9_conn",
+   "defNames": [
+    "Metal9"
+   ],
+   "topLayerIds": [
+    24
+   ],
+   "bottomLayerIds": [
+    22
+   ]
+  },
+  {
+   "id": 24,
+   "type": "LAYER_VIA",
+   "techName": "Via9",
+   "defNames": [
+    "Via9"
+   ],
+   "topLayerIds": [
+    25
+   ],
+   "bottomLayerIds": [
+    23
+   ]
+  },
+  {
+   "id": 25,
+   "type": "LAYER_METAL",
+   "techName": "metal10_conn",
+   "defNames": [
+    "Metal10"
+   ],
+   "topLayerIds": [
+    26,
+    27
+   ],
+   "bottomLayerIds": [
+    24
+   ]
+  },
+  {
+   "id": 26,
+   "type": "LAYER_VIA",
+   "techName": "via10_cap",
+   "defNames": [
+    "Via10"
+   ],
+   "topLayerIds": [
+    28
+   ],
+   "bottomLayerIds": [
+    25
+   ]
+  },
+  {
+   "id": 27,
+   "type": "LAYER_VIA",
+   "techName": "via10_nocap",
+   "defNames": [],
+   "topLayerIds": [
+    28
+   ],
+   "bottomLayerIds": [
+    25
+   ]
+  },
+  {
+   "id": 28,
+   "type": "LAYER_METAL",
+   "techName": "metal11_conn",
+   "defNames": [
+    "Metal11"
+   ],
+   "topLayerIds": [],
+   "bottomLayerIds": [
+    26,
+    27
+   ]
+  }
+ ]
+}
+

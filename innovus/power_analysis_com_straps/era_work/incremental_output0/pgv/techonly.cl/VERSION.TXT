@@ -1,0 +1,11 @@
+* The organization, structure, and layout of this file are copyrights
+* and confidential and proprietary trade secrets of Cadence Design Systems,
+* subject to the terms and conditions of the license agreement in effect
+* between you and Cadence Design Systems, Inc.
+Library Name             : techonly
+Library Major Version    : 4
+Application Name         : voltus
+Application Version      : Voltus Version: 22.18-s118_1 voltus_libGen Version 22.10-XP-2025-03-04.gilberth (03/04/2025 16:56:30)
+Date Created             : 2026-Dec-04 11:01:56 (2026-Dec-04 14:01:56 GMT)
+Date Modified            : 2026-Dec-04 11:01:57 (2026-Dec-04 14:01:57 GMT)
+Custom Label             : 

@@ -1,0 +1,615 @@
+[11/18 17:43:48      0s] 
+[11/18 17:43:48      0s] Cadence Innovus(TM) Implementation System.
+[11/18 17:43:48      0s] Copyright 2022 Cadence Design Systems, Inc. All rights reserved worldwide.
+[11/18 17:43:48      0s] 
+[11/18 17:43:48      0s] Version:	v22.18-s118_1, built Mon Apr 28 11:32:56 PDT 2025
+[11/18 17:43:48      0s] Options:	
+[11/18 17:43:48      0s] Date:		Wed Nov 18 17:43:48 2026
+[11/18 17:43:48      0s] Host:		rock8 (x86_64 w/Linux 4.18.0-553.184.1.el8_10.x86_64) (14cores*20cpus*Intel(R) Core(TM) i5-14500 24576KB)
+[11/18 17:43:48      0s] OS:		Rocky Linux 8.10 (Green Obsidian)
+[11/18 17:43:48      0s] 
+[11/18 17:43:48      0s] License:
+[11/18 17:43:48      0s] 		[17:43:48.048090] Configured Lic search path (22.01-s003): 5280@logus.unisinos.br:27020@modelab.unisinos.br
+
+[11/18 17:43:48      0s] 		invs	Innovus Implementation System	22.1	checkout succeeded
+[11/18 17:43:48      0s] 		8 CPU jobs allowed with the current license(s). Use setMultiCpuUsage to set your required CPU count.
+[11/18 17:43:58      7s] Memory management switch to non-aggressive memory release mode.
+[11/18 17:43:58      7s] 
+[11/18 17:43:58      7s] OS Mmap count monitoring thread starts. Limit of OS Mmap count is 65530
+[11/18 17:43:58      7s] 
+[11/18 17:44:01      9s] Reset Parastics called with the command setExtractRCMode -reset@(#)CDS: Innovus v22.18-s118_1 (64bit) 04/28/2025 11:32 (Linux 3.10.0-693.el7.x86_64)
+[11/18 17:44:02     11s] @(#)CDS: NanoRoute 22.18-s118_1 NR250220-2048/22_18-UB (database version 18.20.629) {superthreading v2.20}
+[11/18 17:44:02     11s] @(#)CDS: AAE 22.18-s011 (64bit) 04/28/2025 (Linux 3.10.0-693.el7.x86_64)
+[11/18 17:44:02     11s] @(#)CDS: CTE 22.18-s039_1 () Feb 18 2025 04:04:55 ( )
+[11/18 17:44:02     11s] @(#)CDS: SYNTECH 22.18-s005_1 () Nov 27 2024 22:27:27 ( )
+[11/18 17:44:02     11s] @(#)CDS: CPE v22.18-s071
+[11/18 17:44:02     11s] @(#)CDS: IQuantus/TQuantus 21.2.2-s369 (64bit) Tue May 7 14:30:42 PDT 2024 (Linux 3.10.0-693.el7.x86_64)
+[11/18 17:44:02     11s] @(#)CDS: OA 22.60-p095 Wed Apr 17 03:30:14 2024
+[11/18 17:44:02     11s] @(#)CDS: SGN 22.20-d001 (02-Jan-2023) (64 bit executable, TkQt5.9.1)
+[11/18 17:44:02     11s] @(#)CDS: RCDB 11.15.0
+[11/18 17:44:02     11s] @(#)CDS: STYLUS 22.15-s003_1 (04/04/2024 05:58 PDT)
+[11/18 17:44:02     11s] @(#)CDS: IntegrityPlanner-22.17-15746 (22.17) (2024-07-03 11:16:10+0800)
+[11/18 17:44:02     11s] Create and set the environment variable TMPDIR to /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/innovus_temp_387196_08383dda-e8a9-4078-a0f0-13acf680c667_rock8_aluno_dRnlnU.
+
+[11/18 17:44:02     11s] Change the soft stacksize limit to 0.2%RAM (63 mbytes). Set global soft_stack_size_limit to change the value.
+[11/18 17:44:03     12s] 
+[11/18 17:44:03     12s] **INFO:  MMMC transition support version v31-84 
+[11/18 17:44:03     12s] 
+[11/18 17:44:03     12s] <CMD> set_global _enable_mmmc_by_default_flow      $CTE::mmmc_default
+[11/18 17:44:03     12s] <CMD> suppressMessage ENCEXT-2799
+[11/18 17:44:03     12s] <CMD> win
+[11/18 17:44:03     12s] <CMD> set enc_check_rename_command_name 1
+[11/18 17:44:29     13s] <CMD> restoreDesign db/L05_place.enc.dat rsa_apb
+[11/18 17:44:29     13s] #% Begin load design ... (date=11/18 17:44:29, mem=1553.3M)
+[11/18 17:44:29     13s] Set Default Input Pin Transition as 0.1 ps.
+[11/18 17:44:29     14s] Loading design 'rsa_apb' saved by 'Innovus' '22.18-s118_1' on 'Wed Nov 18 16:23:08 2026'.
+[11/18 17:44:29     14s] % Begin Load MMMC data ... (date=11/18 17:44:29, mem=1556.9M)
+[11/18 17:44:29     14s] % End Load MMMC data ... (date=11/18 17:44:29, total cpu=0:00:00.0, real=0:00:00.0, peak res=1557.9M, current mem=1557.9M)
+[11/18 17:44:29     14s] 
+[11/18 17:44:29     14s] Loading LEF file /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L05_place.enc.dat/libs/lef/gsclib045_tech.lef ...
+[11/18 17:44:29     14s] Set DBUPerIGU to M2 pitch 400.
+[11/18 17:44:29     14s] 
+[11/18 17:44:29     14s] Loading LEF file /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L05_place.enc.dat/libs/lef/gsclib045_macro.lef ...
+[11/18 17:44:29     14s] **WARN: (IMPLF-200):	Pin 'A' in macro 'ANTENNA' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[11/18 17:44:29     14s] Type 'man IMPLF-200' for more detail.
+[11/18 17:44:29     14s] 
+##  Check design process and node:  
+##  Both design process and tech node are not set.
+
+[11/18 17:44:29     14s] Loading view definition file from /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L05_place.enc.dat/viewDefinition.tcl
+[11/18 17:44:29     14s] Reading Slow1.0 timing library '/home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib' ...
+[11/18 17:44:30     14s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP9'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+[11/18 17:44:30     14s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP8'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+[11/18 17:44:30     14s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP7'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+[11/18 17:44:30     14s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP6'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+[11/18 17:44:30     14s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP5'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+[11/18 17:44:30     14s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP4'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+[11/18 17:44:30     14s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP3'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+[11/18 17:44:30     14s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP2'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+[11/18 17:44:30     14s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP10'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+[11/18 17:44:30     14s] **WARN: (TECHLIB-302):	No function defined for cell 'ANTENNA'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+[11/18 17:44:30     14s] Read 489 cells in library 'slow_vdd1v0' 
+[11/18 17:44:30     14s] Ending "PreSetAnalysisView" (total cpu=0:00:00.4, real=0:00:01.0, peak res=1624.6M, current mem=1580.2M)
+[11/18 17:44:30     14s] *** End library_loading (cpu=0.01min, real=0.02min, mem=72.5M, fe_cpu=0.24min, fe_real=0.70min, fe_mem=1629.2M) ***
+[11/18 17:44:30     14s] % Begin Load netlist data ... (date=11/18 17:44:30, mem=1579.2M)
+[11/18 17:44:30     14s] *** Begin netlist parsing (mem=1629.2M) ***
+[11/18 17:44:30     14s] Created 489 new cells from 1 timing libraries.
+[11/18 17:44:30     14s] Reading netlist ...
+[11/18 17:44:30     14s] Backslashed names will retain backslash and a trailing blank character.
+[11/18 17:44:30     14s] Reading verilogBinary netlist '/home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L05_place.enc.dat/rsa_apb.v.bin'
+[11/18 17:44:30     14s] 
+[11/18 17:44:30     14s] *** Memory Usage v#2 (Current mem = 1629.250M, initial mem = 653.535M) ***
+[11/18 17:44:30     14s] *** End netlist parsing (cpu=0:00:00.0, real=0:00:00.0, mem=1629.2M) ***
+[11/18 17:44:30     14s] % End Load netlist data ... (date=11/18 17:44:30, total cpu=0:00:00.0, real=0:00:00.0, peak res=1588.7M, current mem=1588.7M)
+[11/18 17:44:30     14s] Set top cell to rsa_apb.
+[11/18 17:44:30     14s] Hooked 489 DB cells to tlib cells.
+[11/18 17:44:30     14s] Ending "BindLib:" (total cpu=0:00:00.0, real=0:00:00.0, peak res=1597.8M, current mem=1597.8M)
+[11/18 17:44:30     14s] Starting recursive module instantiation check.
+[11/18 17:44:30     14s] No recursion found.
+[11/18 17:44:30     14s] Building hierarchical netlist for Cell rsa_apb ...
+[11/18 17:44:30     14s] ***** UseNewTieNetMode *****.
+[11/18 17:44:30     14s] *** Netlist is unique.
+[11/18 17:44:30     14s] Setting Std. cell height to 3420 DBU (smallest netlist inst).
+[11/18 17:44:30     14s] ** info: there are 584 modules.
+[11/18 17:44:30     14s] ** info: there are 3288 stdCell insts.
+[11/18 17:44:30     14s] ** info: there are 3288 stdCell insts with at least one signal pin.
+[11/18 17:44:30     14s] 
+[11/18 17:44:30     14s] *** Memory Usage v#2 (Current mem = 1658.250M, initial mem = 653.535M) ***
+[11/18 17:44:30     14s] *info: set bottom ioPad orient R0
+[11/18 17:44:30     14s] **WARN: (IMPFP-3961):	The techSite 'CornerSite' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+[11/18 17:44:30     14s] Type 'man IMPFP-3961' for more detail.
+[11/18 17:44:30     14s] **WARN: (IMPFP-3961):	The techSite 'IOSite' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+[11/18 17:44:30     14s] Type 'man IMPFP-3961' for more detail.
+[11/18 17:44:30     14s] Start create_tracks
+[11/18 17:44:30     14s] Loading preference file /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L05_place.enc.dat/gui.pref.tcl ...
+[11/18 17:44:30     14s] **WARN: (IMPOPT-3602):	The specified path group name reg2reg is not defined.
+[11/18 17:44:30     14s] Type 'man IMPOPT-3602' for more detail.
+[11/18 17:44:30     14s] Effort level <high> specified for reg2reg path_group
+[11/18 17:44:30     14s] Slack adjustment of -0 applied on reg2reg path_group
+[11/18 17:44:30     14s] Slack adjustment of -0 applied on <default> path group
+[11/18 17:44:30     14s] Change floorplan default-technical-site to 'CoreSite'.
+[11/18 17:44:30     14s] Extraction setup Delayed 
+[11/18 17:44:30     14s] *Info: initialize multi-corner CTS.
+[11/18 17:44:30     14s] Reading Fast1.0 timing library '/home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_basicCells.lib' ...
+[11/18 17:44:30     15s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP9'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_basicCells.lib)
+[11/18 17:44:30     15s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP8'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_basicCells.lib)
+[11/18 17:44:30     15s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP7'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_basicCells.lib)
+[11/18 17:44:30     15s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP6'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_basicCells.lib)
+[11/18 17:44:30     15s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP5'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_basicCells.lib)
+[11/18 17:44:30     15s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP4'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_basicCells.lib)
+[11/18 17:44:30     15s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP3'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_basicCells.lib)
+[11/18 17:44:30     15s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP2'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_basicCells.lib)
+[11/18 17:44:30     15s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP10'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_basicCells.lib)
+[11/18 17:44:30     15s] **WARN: (TECHLIB-302):	No function defined for cell 'ANTENNA'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_basicCells.lib)
+[11/18 17:44:30     15s] Read 489 cells in library 'fast_vdd1v0' 
+[11/18 17:44:30     15s] Ending "SetAnalysisView" (total cpu=0:00:00.3, real=0:00:00.0, peak res=1880.1M, current mem=1646.1M)
+[11/18 17:44:30     15s] Tech dependent Parameter, Build TLibAnalyzer for: cellAreaConsiderPadding
+[11/18 17:44:30     15s] 
+[11/18 17:44:30     15s] TimeStamp Creating Cell Server ...(0, 1, 1, 1) in restoreDesign Begin ...
+[11/18 17:44:30     15s] SBFF Setting to complicate: SMDFFHQX8 complicate code: 30.1
+[11/18 17:44:30     15s] SBFF Setting to complicate: SMDFFHQX4 complicate code: 30.1
+[11/18 17:44:30     15s] SBFF Setting to complicate: SMDFFHQX2 complicate code: 30.1
+[11/18 17:44:30     15s] SBFF Setting to complicate: SMDFFHQX1 complicate code: 30.1
+[11/18 17:44:30     15s] SBFF Setting to complicate: SEDFFTRXL complicate code: 30.05
+[11/18 17:44:30     15s] SBFF Setting to complicate: SEDFFTRX4 complicate code: 30.05
+[11/18 17:44:30     15s] SBFF Setting to complicate: SEDFFTRX2 complicate code: 30.05
+[11/18 17:44:30     15s] SBFF Setting to complicate: SEDFFTRX1 complicate code: 30.05
+[11/18 17:44:30     15s] SBFF Setting to complicate: SEDFFHQX8 complicate code: 30.05
+[11/18 17:44:30     15s] SBFF Setting to complicate: SEDFFHQX4 complicate code: 30.05
+[11/18 17:44:30     15s] SBFF Setting to complicate: SEDFFHQX2 complicate code: 30.05
+[11/18 17:44:30     15s] SBFF Setting to complicate: SEDFFHQX1 complicate code: 30.05
+[11/18 17:44:30     15s] SBFF Setting to complicate: EDFFTRXL complicate code: 30.05
+[11/18 17:44:30     15s] SBFF Setting to complicate: EDFFTRX4 complicate code: 30.05
+[11/18 17:44:30     15s] SBFF Setting to complicate: EDFFTRX2 complicate code: 30.05
+[11/18 17:44:30     15s] SBFF Setting to complicate: EDFFTRX1 complicate code: 30.05
+[11/18 17:44:30     15s] Summary for sequential cells identification: 
+[11/18 17:44:30     15s]   Identified SBFF number: 104
+[11/18 17:44:30     15s]   Identified MBFF number: 0
+[11/18 17:44:30     15s]   Identified SB Latch number: 0
+[11/18 17:44:30     15s]   Identified MB Latch number: 0
+[11/18 17:44:30     15s]   Not identified SBFF number: 16
+[11/18 17:44:30     15s]   Not identified MBFF number: 0
+[11/18 17:44:30     15s]   Not identified SB Latch number: 0
+[11/18 17:44:30     15s]   Not identified MB Latch number: 0
+[11/18 17:44:30     15s]   Number of sequential cells which are not FFs: 32
+[11/18 17:44:30     15s] Total number of combinational cells: 318
+[11/18 17:44:30     15s] Total number of sequential cells: 152
+[11/18 17:44:30     15s] Total number of tristate cells: 10
+[11/18 17:44:30     15s] Total number of level shifter cells: 0
+[11/18 17:44:30     15s] Total number of power gating cells: 0
+[11/18 17:44:30     15s] Total number of isolation cells: 0
+[11/18 17:44:30     15s] Total number of power switch cells: 0
+[11/18 17:44:30     15s] Total number of pulse generator cells: 0
+[11/18 17:44:30     15s] Total number of always on buffers: 0
+[11/18 17:44:30     15s] Total number of retention cells: 0
+[11/18 17:44:30     15s] Total number of physical cells: 9
+[11/18 17:44:30     15s] List of usable buffers: BUFX2 BUFX12 BUFX16 BUFX20 CLKBUFX2 BUFX3 BUFX4 BUFX6 BUFX8 CLKBUFX12 CLKBUFX16 CLKBUFX20 CLKBUFX3 CLKBUFX4 CLKBUFX6 CLKBUFX8
+[11/18 17:44:30     15s] Total number of usable buffers: 16
+[11/18 17:44:30     15s] List of unusable buffers:
+[11/18 17:44:30     15s] Total number of unusable buffers: 0
+[11/18 17:44:30     15s] List of usable inverters: CLKINVX1 CLKINVX2 CLKINVX12 CLKINVX16 CLKINVX20 CLKINVX4 CLKINVX3 CLKINVX6 CLKINVX8 INVX1 INVX2 INVX12 INVX16 INVX20 INVXL INVX3 INVX4 INVX6 INVX8
+[11/18 17:44:30     15s] Total number of usable inverters: 19
+[11/18 17:44:30     15s] List of unusable inverters:
+[11/18 17:44:30     15s] Total number of unusable inverters: 0
+[11/18 17:44:30     15s] List of identified usable delay cells: DLY1X1 DLY1X4 DLY2X1 DLY2X4 DLY3X1 DLY3X4 DLY4X1 DLY4X4
+[11/18 17:44:30     15s] Total number of identified usable delay cells: 8
+[11/18 17:44:30     15s] List of identified unusable delay cells:
+[11/18 17:44:30     15s] Total number of identified unusable delay cells: 0
+[11/18 17:44:30     15s] 
+[11/18 17:44:30     15s] TimeStamp Creating Cell Server ...(0, 1, 1, 1) in restoreDesign End ...
+[11/18 17:44:30     15s] 
+[11/18 17:44:30     15s] TimeStamp Deleting Cell Server Begin ...
+[11/18 17:44:30     15s] 
+[11/18 17:44:30     15s] TimeStamp Deleting Cell Server End ...
+[11/18 17:44:30     15s] Ending "Cell type marking" (total cpu=0:00:00.0, real=0:00:00.0, peak res=1907.5M, current mem=1907.5M)
+[11/18 17:44:30     15s] 
+[11/18 17:44:30     15s] TimeStamp Creating Cell Server ...(0, 0, 0, 0) in restoreDesign Begin ...
+[11/18 17:44:30     15s] SBFF Setting to complicate: SMDFFHQX8 complicate code: 30.1
+[11/18 17:44:30     15s] SBFF Setting to complicate: SMDFFHQX4 complicate code: 30.1
+[11/18 17:44:30     15s] SBFF Setting to complicate: SMDFFHQX2 complicate code: 30.1
+[11/18 17:44:30     15s] SBFF Setting to complicate: SMDFFHQX1 complicate code: 30.1
+[11/18 17:44:30     15s] SBFF Setting to complicate: SEDFFTRXL complicate code: 30.05
+[11/18 17:44:30     15s] SBFF Setting to complicate: SEDFFTRX4 complicate code: 30.05
+[11/18 17:44:30     15s] SBFF Setting to complicate: SEDFFTRX2 complicate code: 30.05
+[11/18 17:44:30     15s] SBFF Setting to complicate: SEDFFTRX1 complicate code: 30.05
+[11/18 17:44:30     15s] SBFF Setting to complicate: SEDFFHQX8 complicate code: 30.05
+[11/18 17:44:30     15s] SBFF Setting to complicate: SEDFFHQX4 complicate code: 30.05
+[11/18 17:44:30     15s] SBFF Setting to complicate: SEDFFHQX2 complicate code: 30.05
+[11/18 17:44:30     15s] SBFF Setting to complicate: SEDFFHQX1 complicate code: 30.05
+[11/18 17:44:30     15s] SBFF Setting to complicate: EDFFTRXL complicate code: 30.05
+[11/18 17:44:30     15s] SBFF Setting to complicate: EDFFTRX4 complicate code: 30.05
+[11/18 17:44:30     15s] SBFF Setting to complicate: EDFFTRX2 complicate code: 30.05
+[11/18 17:44:30     15s] SBFF Setting to complicate: EDFFTRX1 complicate code: 30.05
+[11/18 17:44:30     15s] Summary for sequential cells identification: 
+[11/18 17:44:30     15s]   Identified SBFF number: 104
+[11/18 17:44:30     15s]   Identified MBFF number: 0
+[11/18 17:44:30     15s]   Identified SB Latch number: 0
+[11/18 17:44:30     15s]   Identified MB Latch number: 0
+[11/18 17:44:30     15s]   Not identified SBFF number: 16
+[11/18 17:44:30     15s]   Not identified MBFF number: 0
+[11/18 17:44:30     15s]   Not identified SB Latch number: 0
+[11/18 17:44:30     15s]   Not identified MB Latch number: 0
+[11/18 17:44:30     15s]   Number of sequential cells which are not FFs: 32
+[11/18 17:44:30     15s]  Visiting view : AV1
+[11/18 17:44:30     15s]    : PowerDomain = none : Weighted F : unweighted  = 37.90 (1.000) with rcCorner = 0
+[11/18 17:44:30     15s]    : PowerDomain = none : Weighted F : unweighted  = 20.10 (1.000) with rcCorner = -1
+[11/18 17:44:30     15s]  Visiting view : AV2
+[11/18 17:44:30     15s]    : PowerDomain = none : Weighted F : unweighted  = 11.90 (1.000) with rcCorner = 0
+[11/18 17:44:30     15s]    : PowerDomain = none : Weighted F : unweighted  = 5.30 (1.000) with rcCorner = -1
+[11/18 17:44:30     15s]  Visiting view : AV3
+[11/18 17:44:30     15s]    : PowerDomain = none : Weighted F : unweighted  = 37.90 (1.000) with rcCorner = 0
+[11/18 17:44:30     15s]    : PowerDomain = none : Weighted F : unweighted  = 20.10 (1.000) with rcCorner = -1
+[11/18 17:44:30     15s]  Visiting view : AV4
+[11/18 17:44:30     15s]    : PowerDomain = none : Weighted F : unweighted  = 11.90 (1.000) with rcCorner = 0
+[11/18 17:44:30     15s]    : PowerDomain = none : Weighted F : unweighted  = 5.30 (1.000) with rcCorner = -1
+[11/18 17:44:30     15s]  Visiting view : AV1
+[11/18 17:44:30     15s]    : PowerDomain = none : Weighted F : unweighted  = 37.90 (1.000) with rcCorner = 0
+[11/18 17:44:30     15s]    : PowerDomain = none : Weighted F : unweighted  = 20.10 (1.000) with rcCorner = -1
+[11/18 17:44:30     15s]  Visiting view : AV2
+[11/18 17:44:30     15s]    : PowerDomain = none : Weighted F : unweighted  = 11.90 (1.000) with rcCorner = 0
+[11/18 17:44:30     15s]    : PowerDomain = none : Weighted F : unweighted  = 5.30 (1.000) with rcCorner = -1
+[11/18 17:44:30     15s]  Visiting view : AV3
+[11/18 17:44:30     15s]    : PowerDomain = none : Weighted F : unweighted  = 37.90 (1.000) with rcCorner = 0
+[11/18 17:44:30     15s]    : PowerDomain = none : Weighted F : unweighted  = 20.10 (1.000) with rcCorner = -1
+[11/18 17:44:30     15s]  Visiting view : AV4
+[11/18 17:44:30     15s]    : PowerDomain = none : Weighted F : unweighted  = 11.90 (1.000) with rcCorner = 0
+[11/18 17:44:30     15s]    : PowerDomain = none : Weighted F : unweighted  = 5.30 (1.000) with rcCorner = -1
+[11/18 17:44:30     15s] 
+[11/18 17:44:30     15s] TimeStamp Creating Cell Server ...(0, 0, 0, 0) in restoreDesign End ...
+[11/18 17:44:30     15s] 
+[11/18 17:44:30     15s] TimeStamp Deleting Cell Server Begin ...
+[11/18 17:44:30     15s] 
+[11/18 17:44:30     15s] TimeStamp Deleting Cell Server End ...
+[11/18 17:44:30     15s] Reading floorplan file - /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L05_place.enc.dat/rsa_apb.fp.gz (mem = 1924.4M).
+[11/18 17:44:30     15s] % Begin Load floorplan data ... (date=11/18 17:44:30, mem=1909.2M)
+[11/18 17:44:30     15s] *info: reset 3399 existing net BottomPreferredLayer and AvoidDetour
+[11/18 17:44:30     15s] Deleting old partition specification.
+[11/18 17:44:30     15s] Set FPlanBox to (0 0 269600 266800)
+[11/18 17:44:30     15s] **WARN: (IMPFP-3961):	The techSite 'CornerSite' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+[11/18 17:44:30     15s] Type 'man IMPFP-3961' for more detail.
+[11/18 17:44:30     15s] **WARN: (IMPFP-3961):	The techSite 'IOSite' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+[11/18 17:44:30     15s] Type 'man IMPFP-3961' for more detail.
+[11/18 17:44:30     15s] Start create_tracks
+[11/18 17:44:30     15s]  ... processed partition successfully.
+[11/18 17:44:30     15s] Reading binary special route file /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L05_place.enc.dat/rsa_apb.fp.spr.gz (Created by Innovus v22.18-s118_1 on Wed Nov 18 16:23:08 2026, version: 1)
+[11/18 17:44:30     15s] Ending "Read special route file" (total cpu=0:00:00.0, real=0:00:00.0, peak res=1910.7M, current mem=1910.7M)
+[11/18 17:44:30     15s] Extracting standard cell pins and blockage ...... 
+[11/18 17:44:30     15s] Pin and blockage extraction finished
+[11/18 17:44:30     15s] % End Load floorplan data ... (date=11/18 17:44:30, total cpu=0:00:00.0, real=0:00:00.0, peak res=1912.3M, current mem=1912.3M)
+[11/18 17:44:30     15s] Reading congestion map file /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L05_place.enc.dat/rsa_apb.route.congmap.gz ...
+[11/18 17:44:30     15s] % Begin Load SymbolTable ... (date=11/18 17:44:30, mem=1912.3M)
+[11/18 17:44:31     15s] Suppress "**WARN ..." messages.
+[11/18 17:44:31     15s] Changing maximum routing layer from 11 to 4.
+[11/18 17:44:31     15s] routingBox: (0 0) (269600 266760)
+[11/18 17:44:31     15s] coreBox:    (10000 10260) (259600 256500)
+[11/18 17:44:31     15s] Un-suppress "**WARN ..." messages.
+[11/18 17:44:31     15s] % End Load SymbolTable ... (date=11/18 17:44:31, total cpu=0:00:00.0, real=0:00:01.0, peak res=1913.9M, current mem=1913.9M)
+[11/18 17:44:31     15s] Loading place ...
+[11/18 17:44:31     15s] % Begin Load placement data ... (date=11/18 17:44:31, mem=1913.9M)
+[11/18 17:44:31     15s] Reading placement file - /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L05_place.enc.dat/rsa_apb.place.gz.
+[11/18 17:44:31     15s] ** Reading stdCellPlacement_binary (Created by Innovus v22.18-s118_1 on Wed Nov 18 16:23:08 2026, version# 2) ...
+[11/18 17:44:31     15s] Read Views for adaptive view pruning ...
+[11/18 17:44:31     15s] Read 0 views from Binary DB for adaptive view pruning
+[11/18 17:44:31     15s] *** Completed restorePlace (cpu=0:00:00.0 real=0:00:00.0 mem=1924.4M) ***
+[11/18 17:44:31     15s] Total net length = 3.167e+04 (1.527e+04 1.640e+04) (ext = 3.476e+03)
+[11/18 17:44:31     15s] % End Load placement data ... (date=11/18 17:44:31, total cpu=0:00:00.0, real=0:00:00.0, peak res=1915.4M, current mem=1915.3M)
+[11/18 17:44:31     15s] Reading PG file /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L05_place.enc.dat/rsa_apb.pg.gz, version#2, (Created by Innovus v22.18-s118_1 on       Wed Nov 18 16:23:08 2026)
+[11/18 17:44:31     15s] *** Completed restorePGFile (cpu=0:00:00.0 real=0:00:00.0 mem=1924.4M) ***
+[11/18 17:44:31     15s] % Begin Load routing data ... (date=11/18 17:44:31, mem=1915.7M)
+[11/18 17:44:31     15s] Reading routing file - /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L05_place.enc.dat/rsa_apb.route.gz.
+[11/18 17:44:31     15s] Reading Innovus routing data (Created by Innovus v22.18-s118_1 on Wed Nov 18 16:23:08 2026 Format: 20.1) ...
+[11/18 17:44:31     15s] *** Total 3398 nets are successfully restored.
+[11/18 17:44:31     15s] *** Completed restoreRoute (cpu=0:00:00.0 real=0:00:00.0 mem=1925.4M) ***
+[11/18 17:44:31     15s] % End Load routing data ... (date=11/18 17:44:31, total cpu=0:00:00.0, real=0:00:00.0, peak res=1921.8M, current mem=1920.8M)
+[11/18 17:44:31     15s] % Begin Load DEF data ... (date=11/18 17:44:31, mem=1920.8M)
+[11/18 17:44:31     15s] Reading DEF file '/home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L05_place.enc.dat/rsa_apb.scandef.gz', current time is Wed Nov 18 17:44:31 2026 ...
+[11/18 17:44:31     15s] --- DIVIDERCHAR '/'
+[11/18 17:44:31     15s] --- UnitsPerDBU = 1.0000
+[11/18 17:44:31     15s] 
+[11/18 17:44:31     15s] TimeStamp Creating Cell Server ...(0, 0, 0, 0) in restoreDesign Begin ...
+[11/18 17:44:31     15s] SBFF Setting to complicate: SMDFFHQX8 complicate code: 30.1
+[11/18 17:44:31     15s] SBFF Setting to complicate: SMDFFHQX4 complicate code: 30.1
+[11/18 17:44:31     15s] SBFF Setting to complicate: SMDFFHQX2 complicate code: 30.1
+[11/18 17:44:31     15s] SBFF Setting to complicate: SMDFFHQX1 complicate code: 30.1
+[11/18 17:44:31     15s] SBFF Setting to complicate: SEDFFTRXL complicate code: 30.05
+[11/18 17:44:31     15s] SBFF Setting to complicate: SEDFFTRX4 complicate code: 30.05
+[11/18 17:44:31     15s] SBFF Setting to complicate: SEDFFTRX2 complicate code: 30.05
+[11/18 17:44:31     15s] SBFF Setting to complicate: SEDFFTRX1 complicate code: 30.05
+[11/18 17:44:31     15s] SBFF Setting to complicate: SEDFFHQX8 complicate code: 30.05
+[11/18 17:44:31     15s] SBFF Setting to complicate: SEDFFHQX4 complicate code: 30.05
+[11/18 17:44:31     15s] SBFF Setting to complicate: SEDFFHQX2 complicate code: 30.05
+[11/18 17:44:31     15s] SBFF Setting to complicate: SEDFFHQX1 complicate code: 30.05
+[11/18 17:44:31     15s] SBFF Setting to complicate: EDFFTRXL complicate code: 30.05
+[11/18 17:44:31     15s] SBFF Setting to complicate: EDFFTRX4 complicate code: 30.05
+[11/18 17:44:31     15s] SBFF Setting to complicate: EDFFTRX2 complicate code: 30.05
+[11/18 17:44:31     15s] SBFF Setting to complicate: EDFFTRX1 complicate code: 30.05
+[11/18 17:44:31     15s] Summary for sequential cells identification: 
+[11/18 17:44:31     15s]   Identified SBFF number: 104
+[11/18 17:44:31     15s]   Identified MBFF number: 0
+[11/18 17:44:31     15s]   Identified SB Latch number: 0
+[11/18 17:44:31     15s]   Identified MB Latch number: 0
+[11/18 17:44:31     15s]   Not identified SBFF number: 16
+[11/18 17:44:31     15s]   Not identified MBFF number: 0
+[11/18 17:44:31     15s]   Not identified SB Latch number: 0
+[11/18 17:44:31     15s]   Not identified MB Latch number: 0
+[11/18 17:44:31     15s]   Number of sequential cells which are not FFs: 32
+[11/18 17:44:31     15s]  Visiting view : AV1
+[11/18 17:44:31     15s]    : PowerDomain = none : Weighted F : unweighted  = 37.90 (1.000) with rcCorner = 0
+[11/18 17:44:31     15s]    : PowerDomain = none : Weighted F : unweighted  = 20.10 (1.000) with rcCorner = -1
+[11/18 17:44:31     15s]  Visiting view : AV2
+[11/18 17:44:31     15s]    : PowerDomain = none : Weighted F : unweighted  = 11.90 (1.000) with rcCorner = 0
+[11/18 17:44:31     15s]    : PowerDomain = none : Weighted F : unweighted  = 5.30 (1.000) with rcCorner = -1
+[11/18 17:44:31     15s]  Visiting view : AV3
+[11/18 17:44:31     15s]    : PowerDomain = none : Weighted F : unweighted  = 37.90 (1.000) with rcCorner = 0
+[11/18 17:44:31     15s]    : PowerDomain = none : Weighted F : unweighted  = 20.10 (1.000) with rcCorner = -1
+[11/18 17:44:31     15s]  Visiting view : AV4
+[11/18 17:44:31     15s]    : PowerDomain = none : Weighted F : unweighted  = 11.90 (1.000) with rcCorner = 0
+[11/18 17:44:31     15s]    : PowerDomain = none : Weighted F : unweighted  = 5.30 (1.000) with rcCorner = -1
+[11/18 17:44:31     15s]  Visiting view : AV1
+[11/18 17:44:31     15s]    : PowerDomain = none : Weighted F : unweighted  = 37.90 (1.000) with rcCorner = 0
+[11/18 17:44:31     15s]    : PowerDomain = none : Weighted F : unweighted  = 20.10 (1.000) with rcCorner = -1
+[11/18 17:44:31     15s]  Visiting view : AV2
+[11/18 17:44:31     15s]    : PowerDomain = none : Weighted F : unweighted  = 11.90 (1.000) with rcCorner = 0
+[11/18 17:44:31     15s]    : PowerDomain = none : Weighted F : unweighted  = 5.30 (1.000) with rcCorner = -1
+[11/18 17:44:31     15s]  Visiting view : AV3
+[11/18 17:44:31     15s]    : PowerDomain = none : Weighted F : unweighted  = 37.90 (1.000) with rcCorner = 0
+[11/18 17:44:31     15s]    : PowerDomain = none : Weighted F : unweighted  = 20.10 (1.000) with rcCorner = -1
+[11/18 17:44:31     15s]  Visiting view : AV4
+[11/18 17:44:31     15s]    : PowerDomain = none : Weighted F : unweighted  = 11.90 (1.000) with rcCorner = 0
+[11/18 17:44:31     15s]    : PowerDomain = none : Weighted F : unweighted  = 5.30 (1.000) with rcCorner = -1
+[11/18 17:44:31     15s] 
+[11/18 17:44:31     15s] TimeStamp Creating Cell Server ...(0, 0, 0, 0) in restoreDesign End ...
+[11/18 17:44:31     15s] DEF file '/home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L05_place.enc.dat/rsa_apb.scandef.gz' is parsed, current time is Wed Nov 18 17:44:31 2026.
+[11/18 17:44:31     15s] % End Load DEF data ... (date=11/18 17:44:31, total cpu=0:00:00.0, real=0:00:00.0, peak res=1922.3M, current mem=1922.3M)
+[11/18 17:44:31     15s] TAT_INFO: restoreCongMap REAL = 1 : CPU = 0 : MEM = 0.
+[11/18 17:44:31     15s] Reading property file /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L05_place.enc.dat/rsa_apb.prop
+[11/18 17:44:31     15s] *** Completed restoreProperty (cpu=0:00:00.0 real=0:00:00.0 mem=1932.4M) ***
+[11/18 17:44:31     15s] Set Default Input Pin Transition as 0.1 ps.
+[11/18 17:44:31     15s] Loading preRoute extraction data from directory '/home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L05_place.enc.dat/extraction/' ...
+[11/18 17:44:31     15s] eee: Design meta data check started
+[11/18 17:44:31     15s] eee: Design meta data check completed
+[11/18 17:44:31     15s] Extraction setup Started 
+[11/18 17:44:31     15s] Initializing multi-corner RC extraction with 1 active RC Corners ...
+[11/18 17:44:31     15s] Captable file(s) not specified in multi-corner setup. PreRoute extraction will use technology file. For postRoute extraction, default value for effort level would be 'medium' and effort level 'low' would not be allowed.
+[11/18 17:44:31     15s] eee: __QRC_SADV_USE_LE__ is set 0
+[11/18 17:44:31     16s] Generating auto layer map file.
+[11/18 17:44:31     16s] eee: cut Layer Id 33 mapped to tech Id 4 of Layer cont 
+[11/18 17:44:31     16s] eee:  LayerId	    Name	QrcTechId	QrcTechName	Type
+[11/18 17:44:31     16s] eee:       33	        	        4	       cont	Via            
+[11/18 17:44:31     16s] eee:        1	  Metal1	        5	    metal_1	Metal          
+[11/18 17:44:31     16s] eee:       34	        	        6	      via_1	Via            
+[11/18 17:44:31     16s] eee:        2	  Metal2	        7	    metal_2	Metal          
+[11/18 17:44:31     16s] eee:       35	        	        8	      via_2	Via            
+[11/18 17:44:31     16s] eee:        3	  Metal3	        9	    metal_3	Metal          
+[11/18 17:44:31     16s] eee:       36	        	       10	      via_3	Via            
+[11/18 17:44:31     16s] eee:        4	  Metal4	       11	    metal_4	Metal          
+[11/18 17:44:31     16s] eee:       37	        	       12	      via_4	Via            
+[11/18 17:44:31     16s] eee:        5	  Metal5	       13	    metal_5	Metal          
+[11/18 17:44:31     16s] eee:       38	        	       14	      via_5	Via            
+[11/18 17:44:31     16s] eee:        6	  Metal6	       15	    metal_6	Metal          
+[11/18 17:44:31     16s] eee:       39	        	       16	      via_6	Via            
+[11/18 17:44:31     16s] eee:        7	  Metal7	       17	    metal_7	Metal          
+[11/18 17:44:31     16s] eee:       40	        	       18	      via_7	Via            
+[11/18 17:44:31     16s] eee:        8	  Metal8	       19	    metal_8	Metal          
+[11/18 17:44:31     16s] eee:       41	        	       20	      via_8	Via            
+[11/18 17:44:31     16s] eee:        9	  Metal9	       21	    metal_9	Metal          
+[11/18 17:44:31     16s] eee:       42	        	       22	      via_9	Via            
+[11/18 17:44:31     16s] eee:       10	 Metal10	       23	   metal_10	Metal          
+[11/18 17:44:31     16s] eee:       43	        	       24	     via_10	Via            
+[11/18 17:44:31     16s] eee:       11	 Metal11	       25	   metal_11	Metal          
+[11/18 17:44:31     16s] eee: TechFile: /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L05_place.enc.dat/libs/mmmc/QX/gpdk045.tch
+[11/18 17:44:31     16s] eee: HoWee  : 0 0 0 0 0 0 0 0 0 0 0 
+[11/18 17:44:31     16s] eee: Erosn  : 0 0 0 0 0 0 0 0 0 0 0 
+[11/18 17:44:31     16s] eee: nrColor: 0 0 0 0 0 0 0 0 0 0 0 
+[11/18 17:44:31     16s] eee: Save / Restore of RC patterns enabled 
+[11/18 17:44:31     16s] eee: Pattern meta data check started
+[11/18 17:44:31     16s] eee: Pattern meta data check completed
+[11/18 17:44:31     16s] eee: Pattern data restore started
+[11/18 17:44:31     16s] Loading preRoute extracted patterns from file '/home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L05_place.enc.dat/rsa_apb.techData.gz' ...
+[11/18 17:44:31     16s] eee: Pattern data restore completed
+[11/18 17:44:31     16s] Completed (cpu: 0:00:00.3 real: 0:00:00.0)
+[11/18 17:44:31     16s] Set Shrink Factor to 1.00000
+[11/18 17:44:31     16s] Summary of Active RC-Corners : 
+[11/18 17:44:31     16s]  
+[11/18 17:44:31     16s]  Analysis View: AV1
+[11/18 17:44:31     16s]     RC-Corner Name        : QX
+[11/18 17:44:31     16s]     RC-Corner Index       : 0
+[11/18 17:44:31     16s]     RC-Corner Temperature : 25 Celsius
+[11/18 17:44:31     16s]     RC-Corner Cap Table   : ''
+[11/18 17:44:31     16s]     RC-Corner PreRoute Res Factor         : 1
+[11/18 17:44:31     16s]     RC-Corner PreRoute Cap Factor         : 1
+[11/18 17:44:31     16s]     RC-Corner PostRoute Res Factor        : 1 {1 1 1}
+[11/18 17:44:31     16s]     RC-Corner PostRoute Cap Factor        : 1 {1 1 1}
+[11/18 17:44:31     16s]     RC-Corner PostRoute XCap Factor       : 1 {1 1 1}
+[11/18 17:44:31     16s]     RC-Corner PreRoute Clock Res Factor   : 1	[Derived from postRoute_res (effortLevel low)]
+[11/18 17:44:31     16s]     RC-Corner PreRoute Clock Cap Factor   : 1	[Derived from postRoute_cap (effortLevel low)]
+[11/18 17:44:31     16s]     RC-Corner PostRoute Clock Cap Factor  : 1 {1 1 1} 
+[11/18 17:44:31     16s]     RC-Corner PostRoute Clock Res Factor  : 1 {1 1 1} 
+[11/18 17:44:31     16s]     RC-Corner PostRoute Clock coupling capacitance Factor : 1 {1 1 1} 
+[11/18 17:44:31     16s]     RC-Corner Technology file: '/home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L05_place.enc.dat/libs/mmmc/QX/gpdk045.tch'
+[11/18 17:44:31     16s]  
+[11/18 17:44:31     16s]  Analysis View: AV2
+[11/18 17:44:31     16s]     RC-Corner Name        : QX
+[11/18 17:44:31     16s]     RC-Corner Index       : 0
+[11/18 17:44:31     16s]     RC-Corner Temperature : 25 Celsius
+[11/18 17:44:31     16s]     RC-Corner Cap Table   : ''
+[11/18 17:44:31     16s]     RC-Corner PreRoute Res Factor         : 1
+[11/18 17:44:31     16s]     RC-Corner PreRoute Cap Factor         : 1
+[11/18 17:44:31     16s]     RC-Corner PostRoute Res Factor        : 1 {1 1 1}
+[11/18 17:44:31     16s]     RC-Corner PostRoute Cap Factor        : 1 {1 1 1}
+[11/18 17:44:31     16s]     RC-Corner PostRoute XCap Factor       : 1 {1 1 1}
+[11/18 17:44:31     16s]     RC-Corner PreRoute Clock Res Factor   : 1	[Derived from postRoute_res (effortLevel low)]
+[11/18 17:44:31     16s]     RC-Corner PreRoute Clock Cap Factor   : 1	[Derived from postRoute_cap (effortLevel low)]
+[11/18 17:44:31     16s]     RC-Corner PostRoute Clock Cap Factor  : 1 {1 1 1} 
+[11/18 17:44:31     16s]     RC-Corner PostRoute Clock Res Factor  : 1 {1 1 1} 
+[11/18 17:44:31     16s]     RC-Corner PostRoute Clock coupling capacitance Factor : 1 {1 1 1} 
+[11/18 17:44:31     16s]     RC-Corner Technology file: '/home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L05_place.enc.dat/libs/mmmc/QX/gpdk045.tch'
+[11/18 17:44:31     16s]  
+[11/18 17:44:31     16s]  Analysis View: AV3
+[11/18 17:44:31     16s]     RC-Corner Name        : QX
+[11/18 17:44:31     16s]     RC-Corner Index       : 0
+[11/18 17:44:31     16s]     RC-Corner Temperature : 25 Celsius
+[11/18 17:44:31     16s]     RC-Corner Cap Table   : ''
+[11/18 17:44:31     16s]     RC-Corner PreRoute Res Factor         : 1
+[11/18 17:44:31     16s]     RC-Corner PreRoute Cap Factor         : 1
+[11/18 17:44:31     16s]     RC-Corner PostRoute Res Factor        : 1 {1 1 1}
+[11/18 17:44:31     16s]     RC-Corner PostRoute Cap Factor        : 1 {1 1 1}
+[11/18 17:44:31     16s]     RC-Corner PostRoute XCap Factor       : 1 {1 1 1}
+[11/18 17:44:31     16s]     RC-Corner PreRoute Clock Res Factor   : 1	[Derived from postRoute_res (effortLevel low)]
+[11/18 17:44:31     16s]     RC-Corner PreRoute Clock Cap Factor   : 1	[Derived from postRoute_cap (effortLevel low)]
+[11/18 17:44:31     16s]     RC-Corner PostRoute Clock Cap Factor  : 1 {1 1 1} 
+[11/18 17:44:31     16s]     RC-Corner PostRoute Clock Res Factor  : 1 {1 1 1} 
+[11/18 17:44:31     16s]     RC-Corner PostRoute Clock coupling capacitance Factor : 1 {1 1 1} 
+[11/18 17:44:31     16s]     RC-Corner Technology file: '/home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L05_place.enc.dat/libs/mmmc/QX/gpdk045.tch'
+[11/18 17:44:31     16s]  
+[11/18 17:44:31     16s]  Analysis View: AV4
+[11/18 17:44:31     16s]     RC-Corner Name        : QX
+[11/18 17:44:31     16s]     RC-Corner Index       : 0
+[11/18 17:44:31     16s]     RC-Corner Temperature : 25 Celsius
+[11/18 17:44:31     16s]     RC-Corner Cap Table   : ''
+[11/18 17:44:31     16s]     RC-Corner PreRoute Res Factor         : 1
+[11/18 17:44:31     16s]     RC-Corner PreRoute Cap Factor         : 1
+[11/18 17:44:31     16s]     RC-Corner PostRoute Res Factor        : 1 {1 1 1}
+[11/18 17:44:31     16s]     RC-Corner PostRoute Cap Factor        : 1 {1 1 1}
+[11/18 17:44:31     16s]     RC-Corner PostRoute XCap Factor       : 1 {1 1 1}
+[11/18 17:44:31     16s]     RC-Corner PreRoute Clock Res Factor   : 1	[Derived from postRoute_res (effortLevel low)]
+[11/18 17:44:31     16s]     RC-Corner PreRoute Clock Cap Factor   : 1	[Derived from postRoute_cap (effortLevel low)]
+[11/18 17:44:31     16s]     RC-Corner PostRoute Clock Cap Factor  : 1 {1 1 1} 
+[11/18 17:44:31     16s]     RC-Corner PostRoute Clock Res Factor  : 1 {1 1 1} 
+[11/18 17:44:31     16s]     RC-Corner PostRoute Clock coupling capacitance Factor : 1 {1 1 1} 
+[11/18 17:44:31     16s]     RC-Corner Technology file: '/home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L05_place.enc.dat/libs/mmmc/QX/gpdk045.tch'
+[11/18 17:44:31     16s] eee: RC Grid memory allocated = 10692 (9 X 9 X 11 X 12b)
+[11/18 17:44:31     16s] eee: Grid density data restore started
+[11/18 17:44:31     16s] eee: Grid density data restore completed
+[11/18 17:44:31     16s] Restored Grid density data
+[11/18 17:44:31     16s] eee: pegSigSF=1.070000
+[11/18 17:44:31     16s] Initializing multi-corner resistance tables ...
+[11/18 17:44:31     16s] eee: Blockage data restore started... completed.
+[11/18 17:44:31     16s] eee: Grid unit RC data restore started
+[11/18 17:44:31     16s] eee:     Restore started for corner QX
+[11/18 17:44:31     16s] eee:         Current session: QX Tech: /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L05_place.enc.dat/libs/mmmc/QX/gpdk045.tch 25.000000 1.000000 1.000000 
+[11/18 17:44:31     16s] eee:         Saved   session: QX Tech: /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L04_power.enc.dat/libs/mmmc/QX/gpdk045.tch 25.000000 1.000000 1.000000 
+[11/18 17:44:31     16s] eee:     Restore completed for corner QX
+[11/18 17:44:31     16s] eee: Grid unit RC data restore completed
+[11/18 17:44:31     16s] eee: l=1 avDens=0.168957 usedTrk=973.190439 availTrk=5760.000000 sigTrk=973.190439
+[11/18 17:44:31     16s] eee: l=2 avDens=0.216989 usedTrk=1187.362978 availTrk=5472.000000 sigTrk=1187.362978
+[11/18 17:44:31     16s] eee: l=3 avDens=0.163134 usedTrk=939.649471 availTrk=5760.000000 sigTrk=939.649471
+[11/18 17:44:31     16s] eee: l=4 avDens=0.041793 usedTrk=217.972690 availTrk=5215.500000 sigTrk=217.972690
+[11/18 17:44:31     16s] eee: l=5 avDens=0.022796 usedTrk=32.826024 availTrk=1440.000000 sigTrk=32.826024
+[11/18 17:44:31     16s] eee: l=6 avDens=0.000000 usedTrk=0.000000 availTrk=0.000000 sigTrk=0.000000
+[11/18 17:44:31     16s] eee: l=7 avDens=0.000000 usedTrk=0.000000 availTrk=0.000000 sigTrk=0.000000
+[11/18 17:44:31     16s] eee: l=8 avDens=0.000000 usedTrk=0.000000 availTrk=0.000000 sigTrk=0.000000
+[11/18 17:44:31     16s] eee: l=9 avDens=0.000000 usedTrk=0.000000 availTrk=0.000000 sigTrk=0.000000
+[11/18 17:44:31     16s] eee: l=10 avDens=0.000000 usedTrk=0.000000 availTrk=0.000000 sigTrk=0.000000
+[11/18 17:44:31     16s] eee: l=11 avDens=0.000000 usedTrk=0.000000 availTrk=0.000000 sigTrk=0.000000
+[11/18 17:44:31     16s] {RT QX 0 4 4 0}
+[11/18 17:44:31     16s] eee: LAM-FP: thresh=1 ; dimX=709.473684 ; dimY=702.105263 ; multX=1.000000 ; multY=1.000000 ; minP=380 ; fpMult=1.000000 ;
+[11/18 17:44:31     16s] eee: LAM: n=40 LLS=2-3 HLS=3-5 rDens=0.000000 uaWl=1.000000 uaWlH=0.048800 aWlH=0.000000 lMod=0 pMax=0.825700 pMod=82 pModAss=50 wcR=0.327600 crit=0.000000 siPrev=0 newSi=0.001600 wHLS=1.000000 viaL=0.000000 shortMod=0.000000 fModUnas=0.000000 fModAs=0.000000 pDens=0.500000 
+[11/18 17:44:31     16s] eee: dbu = 2000, Design = [ll(0.000000, 0.000000) ur(134.800000, 133.400000)], Layers = [f(11) b(0)], Grid size = 17.100000 um, Grid Dim = (8 X 8)
+[11/18 17:44:31     16s] eee: Metal Layers Info:
+[11/18 17:44:31     16s] eee: +----------+-----+---------+---------+---------+--------+--------+---+---+----+
+[11/18 17:44:31     16s] eee: |   Layer  |  Id |    W    |    S    |    P    |   uC   |   uR   | D | T | wS |
+[11/18 17:44:31     16s] eee: +----------+-----+---------+---------+---------+--------+--------+---+---+----+
+[11/18 17:44:31     16s] eee: |   Metal1 |   1 |   0.060 |   0.060 |   0.190 |  0.121 |   1.23 | H | 0 |  1 |
+[11/18 17:44:31     16s] eee: |   Metal2 |   2 |   0.080 |   0.070 |   0.200 |  0.116 |   0.75 | V | 0 |  1 |
+[11/18 17:44:31     16s] eee: |   Metal3 |   3 |   0.080 |   0.070 |   0.190 |  0.124 |   0.75 | H | 0 |  1 |
+[11/18 17:44:31     16s] eee: |   Metal4 |   4 |   0.080 |   0.070 |   0.200 |  0.118 |   0.75 | V | 0 |  1 |
+[11/18 17:44:31     16s] eee: |   Metal5 |   5 |   0.080 |   0.070 |   0.190 |  0.125 |   0.75 | H | 0 |  1 |
+[11/18 17:44:31     16s] eee: |   Metal6 |   6 |   0.080 |   0.070 |   0.200 |  0.119 |   0.75 | V | 0 |  1 |
+[11/18 17:44:31     16s] eee: |   Metal7 |   7 |   0.080 |   0.070 |   0.190 |  0.127 |   0.75 | H | 0 |  1 |
+[11/18 17:44:31     16s] eee: |   Metal8 |   8 |   0.080 |   0.070 |   0.200 |  0.121 |   0.27 | V | 0 |  1 |
+[11/18 17:44:31     16s] eee: |   Metal9 |   9 |   0.080 |   0.070 |   0.190 |  0.773 |   0.27 | H | 0 |  1 |
+[11/18 17:44:31     16s] eee: |  Metal10 |  10 |   0.220 |   0.200 |   0.500 |  0.388 |   0.10 | V | 0 |  1 |
+[11/18 17:44:31     16s] eee: |  Metal11 |  11 |   0.220 |   0.200 |   0.475 |  0.535 |   0.10 | H | 0 |  1 |
+[11/18 17:44:31     16s] eee: +----------+-----+---------+---------+---------+--------+--------+---+---+----+
+[11/18 17:44:31     16s] eee: uC/uR for corner QX, min-width/min-spacing, 30 perc over/under densities.
+[11/18 17:44:31     16s] eee: +-----------------------NDR Info-----------------------+
+[11/18 17:44:31     16s] eee: Number of NDR:: 2,  Number of Fake NDR:: 0
+[11/18 17:44:31     16s] eee: +----------------------------------------------------+
+[11/18 17:44:31     16s] eee: | NDR Name:: LEFSpecialRouteSpec  | Id:: 1  | isHard:: 0 
+[11/18 17:44:31     16s] eee: +----------------------------------------------------+
+[11/18 17:44:31     16s] eee: +----------------------------------------------------+
+[11/18 17:44:31     16s] eee: | NDR Name:: VLMDefaultSetup  | Id:: 2  | isHard:: 0 
+[11/18 17:44:31     16s] eee: +----------------------------------------------------+
+[11/18 17:44:31     16s] Default value for postRoute extraction mode's effortLevel (-effortLevel option of setExtractRCMode) changed to 'medium'.
+[11/18 17:44:31     16s] Restore PreRoute all RC Grid data successful.Start generating vias ..
+[11/18 17:44:31     16s] ### import design signature (1): route=1 fixed_route=1 flt_obj=0 vio=1905142130 swire=1 shield_wire=1 net_attr=1 dirty_area=0 del_dirty_area=0 cell=0 placement=0 pin_access=1 inst_pattern=1 inst_orient=1 via=610195162 routing_via=1 timing=1 sns=1 ppa_info=1
+[11/18 17:44:31     16s] #Skip building auto via since it is not turned on.
+[11/18 17:44:31     16s] Extracting standard cell pins and blockage ...... 
+[11/18 17:44:31     16s] Pin and blockage extraction finished
+[11/18 17:44:31     16s] Via generation completed.
+[11/18 17:44:31     16s] % Begin Load power constraints ... (date=11/18 17:44:31, mem=1969.3M)
+[11/18 17:44:31     16s] % End Load power constraints ... (date=11/18 17:44:31, total cpu=0:00:00.0, real=0:00:00.0, peak res=1969.3M, current mem=1969.3M)
+[11/18 17:44:31     16s] % Begin load AAE data ... (date=11/18 17:44:31, mem=1998.8M)
+[11/18 17:44:32     16s] **WARN: (IMPESI-3505):	setDelayCalMode -eng_enablePrePlacedFlow false (default=false) will be obsoleted along with its sgs2set equivalent.  This parameter will continue to be supported in the current release, but will be removed in the next major release of the software.
+[11/18 17:44:32     16s] AAE DB initialization (MEM=2041.12 CPU=0:00:00.0 REAL=0:00:00.0) 
+[11/18 17:44:32     16s] % End load AAE data ... (date=11/18 17:44:32, total cpu=0:00:00.4, real=0:00:01.0, peak res=2010.2M, current mem=2010.2M)
+[11/18 17:44:32     16s] 
+[11/18 17:44:32     16s] TimeStamp Deleting Cell Server Begin ...
+[11/18 17:44:32     16s] 
+[11/18 17:44:32     16s] TimeStamp Deleting Cell Server End ...
+[11/18 17:44:32     16s] 
+[11/18 17:44:32     16s] TimeStamp Creating Cell Server ...(0, 1, 1, 1) in restoreDesign Begin ...
+[11/18 17:44:32     16s] SBFF Setting to complicate: SMDFFHQX8 complicate code: 30.1
+[11/18 17:44:32     16s] SBFF Setting to complicate: SMDFFHQX4 complicate code: 30.1
+[11/18 17:44:32     16s] SBFF Setting to complicate: SMDFFHQX2 complicate code: 30.1
+[11/18 17:44:32     16s] SBFF Setting to complicate: SMDFFHQX1 complicate code: 30.1
+[11/18 17:44:32     16s] SBFF Setting to complicate: SEDFFTRXL complicate code: 30.05
+[11/18 17:44:32     16s] SBFF Setting to complicate: SEDFFTRX4 complicate code: 30.05
+[11/18 17:44:32     16s] SBFF Setting to complicate: SEDFFTRX2 complicate code: 30.05
+[11/18 17:44:32     16s] SBFF Setting to complicate: SEDFFTRX1 complicate code: 30.05
+[11/18 17:44:32     16s] SBFF Setting to complicate: SEDFFHQX8 complicate code: 30.05
+[11/18 17:44:32     16s] SBFF Setting to complicate: SEDFFHQX4 complicate code: 30.05
+[11/18 17:44:32     16s] SBFF Setting to complicate: SEDFFHQX2 complicate code: 30.05
+[11/18 17:44:32     16s] SBFF Setting to complicate: SEDFFHQX1 complicate code: 30.05
+[11/18 17:44:32     16s] SBFF Setting to complicate: EDFFTRXL complicate code: 30.05
+[11/18 17:44:32     16s] SBFF Setting to complicate: EDFFTRX4 complicate code: 30.05
+[11/18 17:44:32     16s] SBFF Setting to complicate: EDFFTRX2 complicate code: 30.05
+[11/18 17:44:32     16s] SBFF Setting to complicate: EDFFTRX1 complicate code: 30.05
+[11/18 17:44:32     16s] Summary for sequential cells identification: 
+[11/18 17:44:32     16s]   Identified SBFF number: 104
+[11/18 17:44:32     16s]   Identified MBFF number: 0
+[11/18 17:44:32     16s]   Identified SB Latch number: 0
+[11/18 17:44:32     16s]   Identified MB Latch number: 0
+[11/18 17:44:32     16s]   Not identified SBFF number: 16
+[11/18 17:44:32     16s]   Not identified MBFF number: 0
+[11/18 17:44:32     16s]   Not identified SB Latch number: 0
+[11/18 17:44:32     16s]   Not identified MB Latch number: 0
+[11/18 17:44:32     16s]   Number of sequential cells which are not FFs: 32
+[11/18 17:44:32     16s] Total number of combinational cells: 318
+[11/18 17:44:32     16s] Total number of sequential cells: 152
+[11/18 17:44:32     16s] Total number of tristate cells: 10
+[11/18 17:44:32     16s] Total number of level shifter cells: 0
+[11/18 17:44:32     16s] Total number of power gating cells: 0
+[11/18 17:44:32     16s] Total number of isolation cells: 0
+[11/18 17:44:32     16s] Total number of power switch cells: 0
+[11/18 17:44:32     16s] Total number of pulse generator cells: 0
+[11/18 17:44:32     16s] Total number of always on buffers: 0
+[11/18 17:44:32     16s] Total number of retention cells: 0
+[11/18 17:44:32     16s] Total number of physical cells: 9
+[11/18 17:44:32     16s] List of usable buffers: BUFX2 BUFX12 BUFX16 BUFX20 CLKBUFX2 BUFX3 BUFX4 BUFX6 BUFX8 CLKBUFX12 CLKBUFX16 CLKBUFX20 CLKBUFX3 CLKBUFX4 CLKBUFX6 CLKBUFX8
+[11/18 17:44:32     16s] Total number of usable buffers: 16
+[11/18 17:44:32     16s] List of unusable buffers:
+[11/18 17:44:32     16s] Total number of unusable buffers: 0
+[11/18 17:44:32     16s] List of usable inverters: CLKINVX1 CLKINVX2 CLKINVX12 CLKINVX16 CLKINVX20 CLKINVX4 CLKINVX3 CLKINVX6 CLKINVX8 INVX1 INVX2 INVX12 INVX16 INVX20 INVXL INVX3 INVX4 INVX6 INVX8
+[11/18 17:44:32     16s] Total number of usable inverters: 19
+[11/18 17:44:32     16s] List of unusable inverters:
+[11/18 17:44:32     16s] Total number of unusable inverters: 0
+[11/18 17:44:32     16s] List of identified usable delay cells: DLY1X1 DLY1X4 DLY2X1 DLY2X4 DLY3X1 DLY3X4 DLY4X1 DLY4X4
+[11/18 17:44:32     16s] Total number of identified usable delay cells: 8
+[11/18 17:44:32     16s] List of identified unusable delay cells:
+[11/18 17:44:32     16s] Total number of identified unusable delay cells: 0
+[11/18 17:44:32     16s] 
+[11/18 17:44:32     16s] TimeStamp Creating Cell Server ...(0, 1, 1, 1) in restoreDesign End ...
+[11/18 17:44:32     16s] 
+[11/18 17:44:32     16s] TimeStamp Deleting Cell Server Begin ...
+[11/18 17:44:32     16s] 
+[11/18 17:44:32     16s] TimeStamp Deleting Cell Server End ...
+[11/18 17:44:32     16s] **WARN: (IMPCTE-107):	The following globals have been obsoleted since version (null). They will be removed in the next release. 
+[11/18 17:44:32     16s] timing_enable_separate_device_slew_effect_sensitivities
+[11/18 17:44:32     16s] #% End load design ... (date=11/18 17:44:32, total cpu=0:00:02.7, real=0:00:03.0, peak res=2028.9M, current mem=2010.7M)
+[11/18 17:44:32     16s] 
+[11/18 17:44:32     16s] *** Summary of all messages that are not suppressed in this session:
+[11/18 17:44:32     16s] Severity  ID               Count  Summary                                  
+[11/18 17:44:32     16s] WARNING   IMPLF-200            1  Pin '%s' in macro '%s' has no ANTENNAGAT...
+[11/18 17:44:32     16s] WARNING   IMPFP-3961           4  The techSite '%s' has no related standar...
+[11/18 17:44:32     16s] WARNING   IMPESI-3505          1  setDelayCalMode -eng_%s (default=%s) wil...
+[11/18 17:44:32     16s] WARNING   IMPOPT-3602          1  The specified path group name %s is not ...
+[11/18 17:44:32     16s] WARNING   IMPCTE-107           1  The following globals have been obsolete...
+[11/18 17:44:32     16s] WARNING   TECHLIB-302         20  No function defined for cell '%s'. The c...
+[11/18 17:44:32     16s] *** Message Summary: 28 warning(s), 0 error(s)
+[11/18 17:44:32     16s] 
+[11/18 17:45:14     19s] 
+[11/18 17:45:14     19s] *** Memory Usage v#2 (Current mem = 2344.062M, initial mem = 653.535M) ***
+[11/18 17:45:14     19s] 
+[11/18 17:45:14     19s] *** Summary of all messages that are not suppressed in this session:
+[11/18 17:45:14     19s] Severity  ID               Count  Summary                                  
+[11/18 17:45:14     19s] WARNING   IMPLF-200            1  Pin '%s' in macro '%s' has no ANTENNAGAT...
+[11/18 17:45:14     19s] WARNING   IMPFP-3961           4  The techSite '%s' has no related standar...
+[11/18 17:45:14     19s] WARNING   IMPESI-3505          1  setDelayCalMode -eng_%s (default=%s) wil...
+[11/18 17:45:14     19s] WARNING   IMPOPT-3602          1  The specified path group name %s is not ...
+[11/18 17:45:14     19s] WARNING   IMPCTE-107           1  The following globals have been obsolete...
+[11/18 17:45:14     19s] WARNING   TECHLIB-302         20  No function defined for cell '%s'. The c...
+[11/18 17:45:14     19s] *** Message Summary: 28 warning(s), 0 error(s)
+[11/18 17:45:14     19s] 
+[11/18 17:45:14     19s] --- Ending "Innovus" (totcpu=0:00:19.6, real=0:01:26, mem=2344.1M) ---

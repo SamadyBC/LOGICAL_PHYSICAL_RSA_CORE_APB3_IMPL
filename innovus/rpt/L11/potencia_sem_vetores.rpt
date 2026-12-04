@@ -1,0 +1,97 @@
+*----------------------------------------------------------------------------------------
+*	Innovus 22.18-s118_1 (64bit) 04/28/2025 11:32 (Linux 3.10.0-693.el7.x86_64)
+*	
+*
+* 	Date & Time:	2026-Dec-01 13:50:25 (2026-Dec-01 16:50:25 GMT)
+*
+*----------------------------------------------------------------------------------------
+*
+*	Design: rsa_apb
+*
+*	Liberty Libraries used: 
+*	        AV1: /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L08_final_fix_optmized.enc.dat/libs/mmmc/slow_vdd1v0_basicCells.lib
+*
+*	Power Domain used: 
+*              Rail:        VDD      Voltage:        0.9 
+*
+*       Power View : AV1
+*
+*       User-Defined Activity : N.A.
+*
+*       Activity File: N.A.
+*
+*       Hierarchical Global Activity: N.A.
+*
+*       Global Activity: N.A.
+*
+*       Sequential Element Activity: N.A.
+*
+*       Primary Input Activity: 0.200000
+*
+*       Default icg ratio: N.A.
+*
+*       Global Comb ClockGate Ratio: N.A.
+*
+*	Power Units = 1mW
+*
+*	Time Units = 1e-09 secs 
+*
+*       report_power -outfile rpt/L11/potencia_sem_vetores.rpt
+*
+-----------------------------------------------------------------------------------------
+
+
+Total Power 
+-----------------------------------------------------------------------------------------
+Total Internal Power:        0.48405904 	   73.0133%
+Total Switching Power:       0.17864022 	   26.9453%
+Total Leakage Power:         0.00027441 	    0.0414%
+Total Power:                 0.66297367 
+-----------------------------------------------------------------------------------------
+
+
+Group                           Internal   Switching     Leakage       Total  Percentage 
+                                Power      Power         Power         Power  (%)        
+-----------------------------------------------------------------------------------------
+Sequential                        0.2849     0.05424   9.165e-05      0.3393       51.17 
+Macro                                  0           0           0           0           0 
+IO                                     0           0           0           0           0 
+Combinational                     0.1863     0.09548   0.0001789       0.282       42.54 
+Clock (Combinational)            0.01279     0.02892   3.874e-06     0.04172       6.293 
+Clock (Sequential)                     0           0           0           0           0 
+-----------------------------------------------------------------------------------------
+Total                             0.4841      0.1786   0.0002744       0.663         100 
+-----------------------------------------------------------------------------------------
+
+
+Rail                  Voltage   Internal   Switching     Leakage       Total  Percentage 
+                                Power      Power         Power         Power  (%)        
+-----------------------------------------------------------------------------------------
+VDD                       0.9     0.4841      0.1786   0.0002744       0.663         100 
+
+
+Clock                           Internal   Switching     Leakage       Total  Percentage 
+                                Power      Power         Power         Power  (%)        
+-----------------------------------------------------------------------------------------
+PCLK                             0.01279     0.02892   3.874e-06     0.04172       6.293 
+-----------------------------------------------------------------------------------------
+Total (excluding duplicates)     0.01279     0.02892   3.874e-06     0.04172       6.293 
+-----------------------------------------------------------------------------------------
+Clock: PCLK
+Clock Period: 0.010000 usec 
+Clock Toggle Rate:   200.0000 Mhz 
+Clock Static Probability:  0.5000
+
+
+
+-----------------------------------------------------------------------------------------
+*	Power Distribution Summary: 
+*                Highest Average Power:              g15555__6131 (OR2X8):          0.00175 
+*                Highest Leakage Power:              g15391__2398 (OR2X8):        2.879e-07 
+*          Total Cap:      9.28302e-12 F
+*          Total instances in design:  4240
+*          Total instances in design with no power:     0
+*          Total instances in design with no activity:     0
+*          Total Fillers and Decap:     0
+-----------------------------------------------------------------------------------------
+

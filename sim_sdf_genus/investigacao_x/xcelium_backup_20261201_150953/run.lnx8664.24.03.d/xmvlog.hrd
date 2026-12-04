@@ -1,0 +1,9 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
+-sv
+-DEFINE
+INICIA_SCAN
+-DEFINE
+USE_NETLIST

@@ -1,0 +1,1470 @@
+
+Cadence Innovus(TM) Implementation System.
+Copyright 2022 Cadence Design Systems, Inc. All rights reserved worldwide.
+
+Version:	v22.18-s118_1, built Mon Apr 28 11:32:56 PDT 2025
+Options:	
+Date:		Mon Nov 30 16:56:11 2026
+Host:		rock8 (x86_64 w/Linux 4.18.0-553.189.1.el8_10.x86_64) (14cores*20cpus*Intel(R) Core(TM) i5-14500 24576KB)
+OS:		Rocky Linux 8.10 (Green Obsidian)
+
+License:
+		[16:56:11.048034] Configured Lic search path (22.01-s003): 5280@logus.unisinos.br:27020@modelab.unisinos.br
+
+		invs	Innovus Implementation System	22.1	checkout succeeded
+		8 CPU jobs allowed with the current license(s). Use setMultiCpuUsage to set your required CPU count.
+Change the soft stacksize limit to 0.2%RAM (63 mbytes). Set global soft_stack_size_limit to change the value.
+
+**INFO:  MMMC transition support version v31-84 
+
+<CMD> set_global _enable_mmmc_by_default_flow      $CTE::mmmc_default
+<CMD> suppressMessage ENCEXT-2799
+<CMD> win
+<CMD> set enc_check_rename_command_name 1
+<CMD> restoreDesign db/L07_route_optmized.enc.dat rsa_apb
+#% Begin load design ... (date=11/30 16:57:14, mem=1558.1M)
+Set Default Input Pin Transition as 0.1 ps.
+Loading design 'rsa_apb' saved by 'Innovus' '22.18-s118_1' on 'Mon Nov 30 16:55:10 2026'.
+% Begin Load MMMC data ... (date=11/30 16:57:14, mem=1561.4M)
+% End Load MMMC data ... (date=11/30 16:57:14, total cpu=0:00:00.0, real=0:00:00.0, peak res=1561.4M, current mem=1561.4M)
+QX
+
+Loading LEF file /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L07_route_optmized.enc.dat/libs/lef/gsclib045_tech.lef ...
+Set DBUPerIGU to M2 pitch 400.
+
+Loading LEF file /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L07_route_optmized.enc.dat/libs/lef/gsclib045_macro.lef ...
+**WARN: (IMPLF-200):	Pin 'A' in macro 'ANTENNA' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+
+##  Check design process and node:  
+##  Both design process and tech node are not set.
+
+Loading view definition file from /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L07_route_optmized.enc.dat/viewDefinition.tcl
+Reading Slow1.0 timing library '/home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib' ...
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP9'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP8'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP7'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP6'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP5'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP4'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP3'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP2'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP10'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'ANTENNA'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+Read 489 cells in library 'slow_vdd1v0' 
+*** End library_loading (cpu=0.01min, real=0.00min, mem=72.5M, fe_cpu=0.27min, fe_real=1.07min, fe_mem=1630.3M) ***
+% Begin Load netlist data ... (date=11/30 16:57:15, mem=1583.6M)
+*** Begin netlist parsing (mem=1630.3M) ***
+Created 489 new cells from 1 timing libraries.
+Reading netlist ...
+Backslashed names will retain backslash and a trailing blank character.
+Reading verilogBinary netlist '/home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L07_route_optmized.enc.dat/rsa_apb.v.bin'
+
+*** Memory Usage v#2 (Current mem = 1630.258M, initial mem = 653.535M) ***
+*** End netlist parsing (cpu=0:00:00.0, real=0:00:00.0, mem=1630.3M) ***
+% End Load netlist data ... (date=11/30 16:57:15, total cpu=0:00:00.0, real=0:00:00.0, peak res=1593.2M, current mem=1593.2M)
+Set top cell to rsa_apb.
+Hooked 489 DB cells to tlib cells.
+Starting recursive module instantiation check.
+No recursion found.
+Building hierarchical netlist for Cell rsa_apb ...
+***** UseNewTieNetMode *****.
+*** Netlist is unique.
+** info: there are 584 modules.
+** info: there are 4240 stdCell insts.
+** info: there are 4240 stdCell insts with at least one signal pin.
+
+*** Memory Usage v#2 (Current mem = 1657.758M, initial mem = 653.535M) ***
+*info: set bottom ioPad orient R0
+**WARN: (IMPFP-3961):	The techSite 'CornerSite' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+Type 'man IMPFP-3961' for more detail.
+**WARN: (IMPFP-3961):	The techSite 'IOSite' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+Type 'man IMPFP-3961' for more detail.
+Start create_tracks
+Loading preference file /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L07_route_optmized.enc.dat/gui.pref.tcl ...
+**WARN: (IMPOPT-3602):	The specified path group name reg2reg is not defined.
+Type 'man IMPOPT-3602' for more detail.
+Effort level <high> specified for reg2reg path_group
+Slack adjustment of -0 applied on reg2reg path_group
+Slack adjustment of -0 applied on <default> path group
+**WARN: (IMPTCM-77):	Option "-drouteStartIteration" for command setNanoRouteMode is obsolete and will be removed in a future release. The obsolete option still works in this release but to avoid this warning and to ensure compatibility with future releases, remove the obsolete option from your script.
+AAE_INFO: switching -siAware from false to true ...
+AAE_INFO: The setting is changed from false to true in setDelayCalMode -SIAware
+Change floorplan default-technical-site to 'CoreSite'.
+*Info: initialize multi-corner CTS.
+Reading Fast1.0 timing library '/home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_basicCells.lib' ...
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP9'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP8'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP7'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP6'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP5'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP4'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP3'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP2'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP10'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'ANTENNA'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_basicCells.lib)
+Read 489 cells in library 'fast_vdd1v0' 
+Total number of combinational cells: 318
+Total number of sequential cells: 152
+Total number of tristate cells: 10
+Total number of level shifter cells: 0
+Total number of power gating cells: 0
+Total number of isolation cells: 0
+Total number of power switch cells: 0
+Total number of pulse generator cells: 0
+Total number of always on buffers: 0
+Total number of retention cells: 0
+Total number of physical cells: 9
+List of usable buffers: BUFX2 BUFX12 BUFX16 BUFX20 CLKBUFX2 BUFX3 BUFX4 BUFX6 BUFX8 CLKBUFX12 CLKBUFX16 CLKBUFX20 CLKBUFX3 CLKBUFX4 CLKBUFX6 CLKBUFX8
+Total number of usable buffers: 16
+List of unusable buffers:
+Total number of unusable buffers: 0
+List of usable inverters: CLKINVX1 CLKINVX2 CLKINVX12 CLKINVX16 CLKINVX20 CLKINVX4 CLKINVX3 CLKINVX6 CLKINVX8 INVX1 INVX2 INVX12 INVX16 INVX20 INVXL INVX3 INVX4 INVX6 INVX8
+Total number of usable inverters: 19
+List of unusable inverters:
+Total number of unusable inverters: 0
+List of identified usable delay cells: DLY1X1 DLY1X4 DLY2X1 DLY2X4 DLY3X1 DLY3X4 DLY4X1 DLY4X4
+Total number of identified usable delay cells: 8
+List of identified unusable delay cells:
+Total number of identified unusable delay cells: 0
+% Begin Load MMMC data post ... (date=11/30 16:57:16, mem=1920.0M)
+% End Load MMMC data post ... (date=11/30 16:57:16, total cpu=0:00:00.0, real=0:00:00.0, peak res=1920.0M, current mem=1918.5M)
+Reading floorplan file - /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L07_route_optmized.enc.dat/rsa_apb.fp.gz (mem = 1928.7M).
+% Begin Load floorplan data ... (date=11/30 16:57:16, mem=1919.2M)
+*info: reset 4351 existing net BottomPreferredLayer and AvoidDetour
+Deleting old partition specification.
+Set FPlanBox to (0 0 269600 266800)
+**WARN: (IMPFP-3961):	The techSite 'CornerSite' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+Type 'man IMPFP-3961' for more detail.
+**WARN: (IMPFP-3961):	The techSite 'IOSite' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+Type 'man IMPFP-3961' for more detail.
+Start create_tracks
+ ... processed partition successfully.
+Reading binary special route file /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L07_route_optmized.enc.dat/rsa_apb.fp.spr.gz (Created by Innovus v22.18-s118_1 on Mon Nov 30 16:55:09 2026, version: 1)
+Ending "Read special route file" (total cpu=0:00:00.0, real=0:00:00.0, peak res=1919.2M, current mem=1919.2M)
+There are 35 nets with weight being set
+There are 35 nets with bottomPreferredRoutingLayer being set
+There are 35 nets with avoidDetour being set
+Extracting standard cell pins and blockage ...... 
+Pin and blockage extraction finished
+% End Load floorplan data ... (date=11/30 16:57:16, total cpu=0:00:00.0, real=0:00:00.0, peak res=1922.0M, current mem=1922.0M)
+Reading congestion map file /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L07_route_optmized.enc.dat/rsa_apb.route.congmap.gz ...
+% Begin Load SymbolTable ... (date=11/30 16:57:16, mem=1922.2M)
+Suppress "**WARN ..." messages.
+Un-suppress "**WARN ..." messages.
+% End Load SymbolTable ... (date=11/30 16:57:16, total cpu=0:00:00.0, real=0:00:00.0, peak res=1923.9M, current mem=1923.9M)
+Loading place ...
+% Begin Load placement data ... (date=11/30 16:57:16, mem=1923.9M)
+Reading placement file - /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L07_route_optmized.enc.dat/rsa_apb.place.gz.
+** Reading stdCellPlacement_binary (Created by Innovus v22.18-s118_1 on Mon Nov 30 16:55:09 2026, version# 2) ...
+Read Views for adaptive view pruning ...
+Read 0 views from Binary DB for adaptive view pruning
+*** Completed restorePlace (cpu=0:00:00.0 real=0:00:00.0 mem=1928.7M) ***
+Total net length = 4.243e+04 (2.115e+04 2.128e+04) (ext = 1.076e+03)
+% End Load placement data ... (date=11/30 16:57:16, total cpu=0:00:00.0, real=0:00:00.0, peak res=1925.2M, current mem=1925.1M)
+Reading PG file /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L07_route_optmized.enc.dat/rsa_apb.pg.gz, version#2, (Created by Innovus v22.18-s118_1 on       Mon Nov 30 16:55:09 2026)
+*** Completed restorePGFile (cpu=0:00:00.0 real=0:00:00.0 mem=1928.7M) ***
+% Begin Load routing data ... (date=11/30 16:57:16, mem=1925.5M)
+Reading routing file - /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L07_route_optmized.enc.dat/rsa_apb.route.gz.
+Reading Innovus routing data (Created by Innovus v22.18-s118_1 on Mon Nov 30 16:55:10 2026 Format: 20.1) ...
+*** Total 4350 nets are successfully restored.
+*** Completed restoreRoute (cpu=0:00:00.0 real=0:00:00.0 mem=1928.7M) ***
+% End Load routing data ... (date=11/30 16:57:16, total cpu=0:00:00.0, real=0:00:00.0, peak res=1932.4M, current mem=1931.6M)
+% Begin Load DEF data ... (date=11/30 16:57:16, mem=1931.6M)
+Reading DEF file '/home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L07_route_optmized.enc.dat/rsa_apb.scandef.gz', current time is Mon Nov 30 16:57:16 2026 ...
+--- DIVIDERCHAR '/'
+--- UnitsPerDBU = 1.0000
+DEF file '/home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L07_route_optmized.enc.dat/rsa_apb.scandef.gz' is parsed, current time is Mon Nov 30 16:57:16 2026.
+% End Load DEF data ... (date=11/30 16:57:16, total cpu=0:00:00.0, real=0:00:00.0, peak res=1933.5M, current mem=1933.4M)
+TAT_INFO: restoreCongMap REAL = 0 : CPU = 0 : MEM = 0.
+Reading property file /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L07_route_optmized.enc.dat/rsa_apb.prop
+*** Completed restoreProperty (cpu=0:00:00.0 real=0:00:00.0 mem=1933.7M) ***
+Reading dirtyarea snapshot file /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L07_route_optmized.enc.dat/rsa_apb.db.da.gz (Create by Innovus v22.18-s118_1 on Mon Nov 30 16:55:10 2026, version: 7).
+Set Default Input Pin Transition as 0.1 ps.
+Loading preRoute extraction data from directory '/home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L07_route_optmized.enc.dat/extraction/' ...
+Extraction setup Started 
+Initializing multi-corner RC extraction with 1 active RC Corners ...
+Captable file(s) not specified in multi-corner setup. PreRoute extraction will use technology file. For postRoute extraction, default value for effort level would be 'medium' and effort level 'low' would not be allowed.
+Generating auto layer map file.
+Loading preRoute extracted patterns from file '/home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L07_route_optmized.enc.dat/rsa_apb.techData.gz' ...
+Completed (cpu: 0:00:00.3 real: 0:00:01.0)
+Set Shrink Factor to 1.00000
+Summary of Active RC-Corners : 
+ 
+ Analysis View: AV1
+    RC-Corner Name        : QX
+    RC-Corner Index       : 0
+    RC-Corner Temperature : 25 Celsius
+    RC-Corner Cap Table   : ''
+    RC-Corner PreRoute Res Factor         : 1
+    RC-Corner PreRoute Cap Factor         : 1
+    RC-Corner PostRoute Res Factor        : 1 {1 1 1}
+    RC-Corner PostRoute Cap Factor        : 1 {1 1 1}
+    RC-Corner PostRoute XCap Factor       : 1 {1 1 1}
+    RC-Corner PreRoute Clock Res Factor   : 1	[Derived from postRoute_res (effortLevel low)]
+    RC-Corner PreRoute Clock Cap Factor   : 1	[Derived from postRoute_cap (effortLevel low)]
+    RC-Corner PostRoute Clock Cap Factor  : 1 {1 1 1} 
+    RC-Corner PostRoute Clock Res Factor  : 1 {1 1 1} 
+    RC-Corner PostRoute Clock coupling capacitance Factor : 1 {1 1 1} 
+    RC-Corner Technology file: '/home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L07_route_optmized.enc.dat/libs/mmmc/QX/gpdk045.tch'
+ 
+ Analysis View: AV2
+    RC-Corner Name        : QX
+    RC-Corner Index       : 0
+    RC-Corner Temperature : 25 Celsius
+    RC-Corner Cap Table   : ''
+    RC-Corner PreRoute Res Factor         : 1
+    RC-Corner PreRoute Cap Factor         : 1
+    RC-Corner PostRoute Res Factor        : 1 {1 1 1}
+    RC-Corner PostRoute Cap Factor        : 1 {1 1 1}
+    RC-Corner PostRoute XCap Factor       : 1 {1 1 1}
+    RC-Corner PreRoute Clock Res Factor   : 1	[Derived from postRoute_res (effortLevel low)]
+    RC-Corner PreRoute Clock Cap Factor   : 1	[Derived from postRoute_cap (effortLevel low)]
+    RC-Corner PostRoute Clock Cap Factor  : 1 {1 1 1} 
+    RC-Corner PostRoute Clock Res Factor  : 1 {1 1 1} 
+    RC-Corner PostRoute Clock coupling capacitance Factor : 1 {1 1 1} 
+    RC-Corner Technology file: '/home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L07_route_optmized.enc.dat/libs/mmmc/QX/gpdk045.tch'
+ 
+ Analysis View: AV3
+    RC-Corner Name        : QX
+    RC-Corner Index       : 0
+    RC-Corner Temperature : 25 Celsius
+    RC-Corner Cap Table   : ''
+    RC-Corner PreRoute Res Factor         : 1
+    RC-Corner PreRoute Cap Factor         : 1
+    RC-Corner PostRoute Res Factor        : 1 {1 1 1}
+    RC-Corner PostRoute Cap Factor        : 1 {1 1 1}
+    RC-Corner PostRoute XCap Factor       : 1 {1 1 1}
+    RC-Corner PreRoute Clock Res Factor   : 1	[Derived from postRoute_res (effortLevel low)]
+    RC-Corner PreRoute Clock Cap Factor   : 1	[Derived from postRoute_cap (effortLevel low)]
+    RC-Corner PostRoute Clock Cap Factor  : 1 {1 1 1} 
+    RC-Corner PostRoute Clock Res Factor  : 1 {1 1 1} 
+    RC-Corner PostRoute Clock coupling capacitance Factor : 1 {1 1 1} 
+    RC-Corner Technology file: '/home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L07_route_optmized.enc.dat/libs/mmmc/QX/gpdk045.tch'
+ 
+ Analysis View: AV4
+    RC-Corner Name        : QX
+    RC-Corner Index       : 0
+    RC-Corner Temperature : 25 Celsius
+    RC-Corner Cap Table   : ''
+    RC-Corner PreRoute Res Factor         : 1
+    RC-Corner PreRoute Cap Factor         : 1
+    RC-Corner PostRoute Res Factor        : 1 {1 1 1}
+    RC-Corner PostRoute Cap Factor        : 1 {1 1 1}
+    RC-Corner PostRoute XCap Factor       : 1 {1 1 1}
+    RC-Corner PreRoute Clock Res Factor   : 1	[Derived from postRoute_res (effortLevel low)]
+    RC-Corner PreRoute Clock Cap Factor   : 1	[Derived from postRoute_cap (effortLevel low)]
+    RC-Corner PostRoute Clock Cap Factor  : 1 {1 1 1} 
+    RC-Corner PostRoute Clock Res Factor  : 1 {1 1 1} 
+    RC-Corner PostRoute Clock coupling capacitance Factor : 1 {1 1 1} 
+    RC-Corner Technology file: '/home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L07_route_optmized.enc.dat/libs/mmmc/QX/gpdk045.tch'
+Initializing multi-corner resistance tables ...
+Default value for postRoute extraction mode's effortLevel (-effortLevel option of setExtractRCMode) changed to 'medium'.
+Start generating vias ..
+#Skip building auto via since it is not turned on.
+Extracting standard cell pins and blockage ...... 
+Pin and blockage extraction finished
+Via generation completed.
+% Begin Load power constraints ... (date=11/30 16:57:17, mem=1983.6M)
+'set_default_switching_activity' finished successfully.
+% End Load power constraints ... (date=11/30 16:57:17, total cpu=0:00:00.0, real=0:00:00.0, peak res=1989.8M, current mem=1989.8M)
+Corner1 Corner2
+% Begin load AAE data ... (date=11/30 16:57:17, mem=2013.7M)
+**WARN: (IMPESI-3505):	setDelayCalMode -eng_enablePrePlacedFlow false (default=false) will be obsoleted along with its sgs2set equivalent.  This parameter will continue to be supported in the current release, but will be removed in the next major release of the software.
+AAE DB initialization (MEM=2046.88 CPU=0:00:00.0 REAL=0:00:00.0) 
+% End load AAE data ... (date=11/30 16:57:17, total cpu=0:00:00.4, real=0:00:00.0, peak res=2021.0M, current mem=2021.0M)
+Restoring CCOpt config...
+  Extracting original clock gating for PCLK...
+    clock_tree PCLK contains 708 sinks and 0 clock gates.
+  Extracting original clock gating for PCLK done.
+  The skew group PCLK/Functional was created. It contains 708 sinks and 1 sources.
+  The skew group PCLK/Redu_clock was created. It contains 708 sinks and 1 sources.
+  The skew group PCLK/Functional was created. It contains 708 sinks and 1 sources.
+Restoring CCOpt config done.
+Total number of combinational cells: 318
+Total number of sequential cells: 152
+Total number of tristate cells: 10
+Total number of level shifter cells: 0
+Total number of power gating cells: 0
+Total number of isolation cells: 0
+Total number of power switch cells: 0
+Total number of pulse generator cells: 0
+Total number of always on buffers: 0
+Total number of retention cells: 0
+Total number of physical cells: 9
+List of usable buffers: BUFX2 BUFX12 BUFX16 BUFX20 CLKBUFX2 BUFX3 BUFX4 BUFX6 BUFX8 CLKBUFX12 CLKBUFX16 CLKBUFX20 CLKBUFX3 CLKBUFX4 CLKBUFX6 CLKBUFX8
+Total number of usable buffers: 16
+List of unusable buffers:
+Total number of unusable buffers: 0
+List of usable inverters: CLKINVX1 CLKINVX2 CLKINVX12 CLKINVX16 CLKINVX20 CLKINVX4 CLKINVX3 CLKINVX6 CLKINVX8 INVX1 INVX2 INVX12 INVX16 INVX20 INVXL INVX3 INVX4 INVX6 INVX8
+Total number of usable inverters: 19
+List of unusable inverters:
+Total number of unusable inverters: 0
+List of identified usable delay cells: DLY1X1 DLY1X4 DLY2X1 DLY2X4 DLY3X1 DLY3X4 DLY4X1 DLY4X4
+Total number of identified usable delay cells: 8
+List of identified unusable delay cells:
+Total number of identified unusable delay cells: 0
+**WARN: (IMPCTE-107):	The following globals have been obsoleted since version (null). They will be removed in the next release. 
+timing_enable_separate_device_slew_effect_sensitivities
+#% End load design ... (date=11/30 16:57:17, total cpu=0:00:02.8, real=0:00:03.0, peak res=2044.2M, current mem=2026.1M)
+
+*** Summary of all messages that are not suppressed in this session:
+Severity  ID               Count  Summary                                  
+WARNING   IMPLF-200            1  Pin '%s' in macro '%s' has no ANTENNAGAT...
+WARNING   IMPFP-3961           4  The techSite '%s' has no related standar...
+WARNING   IMPESI-3505          1  setDelayCalMode -eng_%s (default=%s) wil...
+WARNING   IMPOPT-3602          1  The specified path group name %s is not ...
+WARNING   IMPCTE-107           1  The following globals have been obsolete...
+WARNING   IMPTCM-77            1  Option "%s" for command %s is obsolete a...
+WARNING   TECHLIB-302         20  No function defined for cell '%s'. The c...
+*** Message Summary: 29 warning(s), 0 error(s)
+
+<CMD> addFiller -cell { FILL1 FILL2 FILL4 FILL8 FILL16 FILL32 FILL64 } -prefix FILL
+**WARN: (IMPSP-5217):	addFiller command is running on a postRoute database. It is recommended to be followed by ecoRoute -target command to make the DRC clean.
+Type 'man IMPSP-5217' for more detail.
+**Info: (IMPSP-2055): Transparent Filler Flow is OFF !
+
+INFO: No filler could be restored
+Estimated cell power/ground rail width = 0.160 um
+*INFO: Adding fillers to top-module.
+*INFO:   Added 2 filler insts (cell FILL64 / prefix FILL).
+*INFO:   Added 20 filler insts (cell FILL32 / prefix FILL).
+*INFO:   Added 72 filler insts (cell FILL16 / prefix FILL).
+*INFO:   Added 119 filler insts (cell FILL8 / prefix FILL).
+*INFO:   Added 539 filler insts (cell FILL4 / prefix FILL).
+*INFO:   Added 1017 filler insts (cell FILL2 / prefix FILL).
+*INFO:   Added 1008 filler insts (cell FILL1 / prefix FILL).
+*INFO: Total 2777 filler insts added - prefix FILL (CPU: 0:00:00.1).
+For 2777 new insts, <CMD> ecoRoute -target
+**INFO: User settings:
+setNanoRouteMode -route_detail_antenna_factor                                             1
+setNanoRouteMode -route_detail_post_route_spread_wire                                     auto
+setNanoRouteMode -drouteStartIteration                                                    0
+setNanoRouteMode -route_detail_use_lef_pin_taper_rule                                     true
+setNanoRouteMode -extract_design_signature                                                117459443
+setNanoRouteMode -extract_rc_model_file                                                   /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L07_route_optmized.enc.dat/libs/misc/rc_model.bin
+setNanoRouteMode -route_extract_third_party_compatible                                    false
+setNanoRouteMode -route_global_exp_timing_driven_std_delay                                41.7
+setNanoRouteMode -route_global_exp_timing_driven_use_tif_timing_engine_for_import_design  false
+setNanoRouteMode -route_exp_design_mode_bottom_routing_layer                              1
+setNanoRouteMode -route_exp_design_mode_top_routing_layer                                 4
+setNanoRouteMode -route_with_si_post_route_fix                                            false
+setNanoRouteMode -timingEngine                                                            .timing_file_1316826.tif.gz
+setDesignMode -bottomRoutingLayer                                                         1
+setDesignMode -topRoutingLayer                                                            4
+
+#% Begin globalDetailRoute (date=11/30 16:57:30, mem=2123.9M)
+
+globalDetailRoute -target
+
+#Start globalDetailRoute on Mon Nov 30 16:57:30 2026
+#
+#NanoRoute Version 22.18-s118_1 NR250220-2048/22_18-UB
+#Skip comparing routing design signature in db-snapshot flow
+#WARNING (NRDB-942) Reset route_exp_with_eco_for_shielding to false because there is no existing shielding wire.
+#Total number of trivial nets (e.g. < 2 pins) = 6 (skipped).
+#Total number of routable nets = 4345.
+#Total number of nets in the design = 4351.
+#4345 routable nets have routed wires.
+#35 detail routed (routable) nets have been constrained (e.g. have preferred extra spacing, require shielding etc.)
+#No nets have been global routed.
+#Start routing data preparation on Mon Nov 30 16:57:31 2026
+#
+#Restoring pin access data from file /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L07_route_optmized.enc.dat/rsa_apb.apa ...
+#Done restoring pin access data
+#Initial pin access analysis.
+#Detail pin access analysis.
+# Metal1       H   Track-Pitch = 0.19000    Line-2-Via Pitch = 0.13000
+# Metal2       V   Track-Pitch = 0.20000    Line-2-Via Pitch = 0.15000
+# Metal3       H   Track-Pitch = 0.19000    Line-2-Via Pitch = 0.15000
+# Metal4       V   Track-Pitch = 0.20000    Line-2-Via Pitch = 0.15000
+# Metal5       H   Track-Pitch = 0.19000    Line-2-Via Pitch = 0.15000
+# Metal6       V   Track-Pitch = 0.20000    Line-2-Via Pitch = 0.15000
+# Metal7       H   Track-Pitch = 0.19000    Line-2-Via Pitch = 0.15000
+# Metal8       V   Track-Pitch = 0.20000    Line-2-Via Pitch = 0.15000
+# Metal9       H   Track-Pitch = 0.19000    Line-2-Via Pitch = 0.15000
+# Metal10      V   Track-Pitch = 0.50000    Line-2-Via Pitch = 0.42000
+# Metal11      H   Track-Pitch = 0.47500    Line-2-Via Pitch = 0.43000
+#Bottom routing layer index=1(Metal1), bottom routing layer for shielding=1(Metal1), bottom shield layer=1(Metal1)
+#shield_bottom_stripe_layer=1(Metal1), shield_top_stripe_layer=4(Metal4)
+#pin_access_rlayer=2(Metal2)
+#shield_top_dpt_rlayer=-1 top_rlayer=4 top_trim_metal_rlayer=-1 rlayer_lowest=1 bottom_rlayer=1
+#enable_trim_layer_shield=F enable_dpt_layer_shield=F has_line_end_grid=F
+#enable_dpt_layer_shield=F
+#has_line_end_grid=F
+#Processed 2777/0 dirty instances, 0/0 dirty terms, 0/0 dirty fterms, 0/0 dirty pgterms, 0/0 misc dirty regions(2777 insts marked dirty, reset pre-exisiting dirty flag on 0 insts, 0 nets marked need extraction)
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 2178.95 (MB), peak = 2181.58 (MB)
+#Regenerating Ggrids automatically.
+#Auto generating G-grids with size=15 tracks, using layer Metal2's pitch = 0.20000.
+#Using automatically generated G-grids.
+#Done routing data preparation.
+#cpu time = 00:00:00, elapsed time = 00:00:01, memory = 2228.73 (MB), peak = 2228.73 (MB)
+#
+#Finished routing data preparation on Mon Nov 30 16:57:31 2026
+#
+#Cpu time = 00:00:01
+#Elapsed time = 00:00:01
+#Increased memory = 68.81 (MB)
+#Total memory = 2228.73 (MB)
+#Peak memory = 2228.73 (MB)
+#
+#
+#Start global routing on Mon Nov 30 16:57:31 2026
+#
+#
+#Start global routing initialization on Mon Nov 30 16:57:31 2026
+#
+#WARNING (NRGR-22) Design is already detail routed.
+#Routing data preparation, pin analysis, global routing and track assignment statistics:
+#Cpu time = 00:00:01
+#Elapsed time = 00:00:01
+#Increased memory = 68.81 (MB)
+#Total memory = 2228.73 (MB)
+#Peak memory = 2228.73 (MB)
+#
+#Start Detail Routing..
+#start initial detail routing ...
+# ECO: 100.00% of the total area was rechecked for DRC, and 0.00% required routing.
+#   number of violations = 0
+#2777 out of 7017 instances (39.6%) need to be verified(marked ipoed), dirty area = 16.4%.
+#0.00% of the total area is being checked for drcs
+#0.0% of the total area was checked
+#   number of violations = 0
+#cpu time = 00:00:01, elapsed time = 00:00:01, memory = 2241.30 (MB), peak = 2278.63 (MB)
+#Complete Detail Routing.
+#Total number of nets with non-default rule or having extra spacing = 35
+#Total wire length = 54406 um.
+#Total half perimeter of net bounding box = 45945 um.
+#Total wire length on LAYER Metal1 = 636 um.
+#Total wire length on LAYER Metal2 = 20503 um.
+#Total wire length on LAYER Metal3 = 24895 um.
+#Total wire length on LAYER Metal4 = 8371 um.
+#Total wire length on LAYER Metal5 = 0 um.
+#Total wire length on LAYER Metal6 = 0 um.
+#Total wire length on LAYER Metal7 = 0 um.
+#Total wire length on LAYER Metal8 = 0 um.
+#Total wire length on LAYER Metal9 = 0 um.
+#Total wire length on LAYER Metal10 = 0 um.
+#Total wire length on LAYER Metal11 = 0 um.
+#Total number of vias = 29837
+#Up-Via Summary (total 29837):
+#           
+#-----------------------
+# Metal1          15285
+# Metal2          12241
+# Metal3           2311
+#-----------------------
+#                 29837 
+#
+#Total number of DRC violations = 0
+#Total number of process antenna violations = 0
+#Total number of net violated process antenna rule = 0
+#Cpu time = 00:00:02
+#Elapsed time = 00:00:02
+#Increased memory = 13.59 (MB)
+#Total memory = 2242.32 (MB)
+#Peak memory = 2278.63 (MB)
+#detailRoute Statistics:
+#Cpu time = 00:00:02
+#Elapsed time = 00:00:02
+#Increased memory = 13.59 (MB)
+#Total memory = 2242.32 (MB)
+#Peak memory = 2278.63 (MB)
+#
+#globalDetailRoute statistics:
+#Cpu time = 00:00:02
+#Elapsed time = 00:00:02
+#Increased memory = 94.16 (MB)
+#Total memory = 2218.04 (MB)
+#Peak memory = 2278.63 (MB)
+#Number of warnings = 2
+#Total number of warnings = 2
+#Number of fails = 0
+#Total number of fails = 0
+#Complete globalDetailRoute on Mon Nov 30 16:57:33 2026
+#
+#% End globalDetailRoute (date=11/30 16:57:33, total cpu=0:00:02.5, real=0:00:03.0, peak res=2278.6M, current mem=2215.4M)
+<CMD> verifyConnectivity -type regular -geomConnect -error 1000 -warning 50
+VERIFY_CONNECTIVITY use new engine.
+
+******** Start: VERIFY CONNECTIVITY ********
+Start Time: Mon Nov 30 16:58:59 2026
+
+Design Name: rsa_apb
+Database Units: 2000
+Design Boundary: (0.0000, 0.0000) (134.8000, 133.4000)
+Error Limit = 1000; Warning Limit = 50
+Check specified nets
+
+Begin Summary 
+  Found no problems or warnings.
+End Summary
+
+End Time: Mon Nov 30 16:59:00 2026
+Time Elapsed: 0:00:01.0
+
+******** End: VERIFY CONNECTIVITY ********
+  Verification Complete : 0 Viols.  0 Wrngs.
+  (CPU Time: 0:00:00.1  MEM: 0.000M)
+
+<CMD> verifyConnectivity -nets {VDD VSS} -type all -error 1000 -warning 50
+VERIFY_CONNECTIVITY use new engine.
+
+******** Start: VERIFY CONNECTIVITY ********
+Start Time: Mon Nov 30 16:59:09 2026
+
+Design Name: rsa_apb
+Database Units: 2000
+Design Boundary: (0.0000, 0.0000) (134.8000, 133.4000)
+Error Limit = 1000; Warning Limit = 50
+Check specified nets
+*** Checking Net VDD
+*** Checking Net VSS
+
+Begin Summary 
+  Found no problems or warnings.
+End Summary
+
+End Time: Mon Nov 30 16:59:09 2026
+Time Elapsed: 0:00:00.0
+
+******** End: VERIFY CONNECTIVITY ********
+  Verification Complete : 0 Viols.  0 Wrngs.
+  (CPU Time: 0:00:00.1  MEM: 0.000M)
+
+ *** Starting Verify Geometry (MEM: 2532.8) ***
+
+**WARN: (IMPVFG-257):	setVerifyGeometryMode/verifyGeometry command is obsolete and should not be used any more. It still works in this release but will be removed in future release. You should change to use set_verify_drc_mode/verify_drc which is the replacement tool for verifyGeometry.
+  VERIFY GEOMETRY ...... Starting Verification
+  VERIFY GEOMETRY ...... Initializing
+  VERIFY GEOMETRY ...... Deleting Existing Violations
+  VERIFY GEOMETRY ...... Creating Sub-Areas
+                  ...... bin size: 1920
+VG: elapsed time: 1.00
+Begin Summary ...
+  Cells       : 0
+  SameNet     : 0
+  Wiring      : 6
+  Antenna     : 0
+  Short       : 0
+  Overlap     : 0
+End Summary
+
+  Verification Complete : 6 Viols.  0 Wrngs.
+
+**********End: VERIFY GEOMETRY**********
+ *** verify geometry (CPU: 0:00:01.1  MEM: 518.6M)
+
+<CMD> verify_drc
+#-check_same_via_cell true               # bool, default=false, user setting
+ *** Starting Verify DRC (MEM: 3051.4) ***
+
+  VERIFY DRC ...... Starting Verification
+  VERIFY DRC ...... Initializing
+  VERIFY DRC ...... Deleting Existing Violations
+  VERIFY DRC ...... Creating Sub-Areas
+  VERIFY DRC ...... Using new threading
+
+  Verification Complete : 0 Viols.
+
+ *** End Verify DRC (CPU TIME: 0:00:00.6  ELAPSED TIME: 0:00:00.0  MEM: 0.0M) ***
+
+<CMD> setLayerPreference violation -isVisible 1
+<CMD> violationBrowser -all -no_display_false -displayByLayer
+ *** Starting Verify Geometry (MEM: 3051.4) ***
+
+**WARN: (IMPVFG-257):	setVerifyGeometryMode/verifyGeometry command is obsolete and should not be used any more. It still works in this release but will be removed in future release. You should change to use set_verify_drc_mode/verify_drc which is the replacement tool for verifyGeometry.
+  VERIFY GEOMETRY ...... Starting Verification
+  VERIFY GEOMETRY ...... Initializing
+  VERIFY GEOMETRY ...... Deleting Existing Violations
+  VERIFY GEOMETRY ...... Creating Sub-Areas
+                  ...... bin size: 1920
+VG: elapsed time: 1.00
+Begin Summary ...
+  Cells       : 0
+  SameNet     : 0
+  Wiring      : 6
+  Antenna     : 0
+  Short       : 0
+  Overlap     : 0
+End Summary
+
+  Verification Complete : 6 Viols.  0 Wrngs.
+
+**********End: VERIFY GEOMETRY**********
+ *** verify geometry (CPU: 0:00:01.0  MEM: 45.9M)
+
+<CMD> violationBrowser -all -no_display_false -displayByLayer
+<CMD> zoomBox 12.07 116.72 13.075 117.785
+<CMD> zoomBox 11.91 116.645 12.975 117.72
+<CMD> zoomBox 125.67 96.2 126.675 97.265
+<CMD> zoomBox 103.27 89.36 104.275 90.425
+<CMD> zoomBox 125.67 96.2 126.675 97.265
+<CMD> zoomBox 125.67 96.2 126.675 97.265
+<CMD> zoomBox 125.67 96.2 126.675 97.265
+<CMD> editDelete -net {u_rsa_core_rsa_core_mod_blk_t_reg[58]}
+<CMD> zoomBox 103.27 89.36 104.275 90.425
+<CMD> zoomBox 103.27 89.36 104.275 90.425
+<CMD> zoomBox 103.27 89.36 104.275 90.425
+<CMD> selectMarker 103.6100 89.7850 103.6750 89.8600 1 1 105
+<CMD> deselectAll
+<CMD> select_obj {u_rsa_core_rsa_core_mult_blk_p_reg[54]}
+<CMD> select_obj FE_PHC122_u_rsa_core_rsa_core_mult_blk_p_reg_54
+<CMD> zoomBox 103.27 89.36 104.275 90.425
+<CMD> editDelete -net FE_PHC122_u_rsa_core_rsa_core_mult_blk_p_reg_54
+<CMD> deselectAll
+<CMD> selectInst FE_PHC122_u_rsa_core_rsa_core_mult_blk_p_reg_54
+<CMD> deselectAll
+<CMD> select_obj FE_PHN209_result_2
+<CMD> select_obj FE_PHC721_result_2
+<CMD> zoomBox 11.91 116.645 12.975 117.72
+<CMD> editDelete -net FE_PHC721_result_2
+<CMD> ecoRoute
+**INFO: User settings:
+setNanoRouteMode -route_detail_antenna_factor                                             1
+setNanoRouteMode -route_detail_post_route_spread_wire                                     auto
+setNanoRouteMode -drouteStartIteration                                                    0
+setNanoRouteMode -route_detail_use_lef_pin_taper_rule                                     true
+setNanoRouteMode -route_detail_use_min_spacing_for_blockage                               auto
+setNanoRouteMode -extract_design_signature                                                117459443
+setNanoRouteMode -extract_rc_model_file                                                   /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L07_route_optmized.enc.dat/libs/misc/rc_model.bin
+setNanoRouteMode -route_extract_third_party_compatible                                    false
+setNanoRouteMode -route_global_exp_timing_driven_std_delay                                41.7
+setNanoRouteMode -route_global_exp_timing_driven_use_tif_timing_engine_for_import_design  false
+setNanoRouteMode -route_exp_design_mode_bottom_routing_layer                              1
+setNanoRouteMode -route_exp_design_mode_top_routing_layer                                 4
+setNanoRouteMode -route_strict_honor_route_rule                                           false
+setNanoRouteMode -route_with_si_post_route_fix                                            false
+setNanoRouteMode -timingEngine                                                            .timing_file_1316826.tif.gz
+setDesignMode -bottomRoutingLayer                                                         1
+setDesignMode -topRoutingLayer                                                            4
+
+#% Begin globalDetailRoute (date=11/30 17:06:18, mem=2342.8M)
+
+globalDetailRoute
+
+#Start globalDetailRoute on Mon Nov 30 17:06:18 2026
+#
+#NanoRoute Version 22.18-s118_1 NR250220-2048/22_18-UB
+#Skip comparing routing design signature in db-snapshot flow
+#Total number of trivial nets (e.g. < 2 pins) = 6 (skipped).
+#Total number of routable nets = 4345.
+#Total number of nets in the design = 4351.
+#1 routable net do not has any wires.
+#4344 routable nets have routed wires.
+#1 net will be global routed.
+#35 detail routed (routable) nets have been constrained (e.g. have preferred extra spacing, require shielding etc.)
+#Start routing data preparation on Mon Nov 30 17:06:18 2026
+#
+#Initial pin access analysis.
+#Detail pin access analysis.
+# Metal1       H   Track-Pitch = 0.19000    Line-2-Via Pitch = 0.13000
+# Metal2       V   Track-Pitch = 0.20000    Line-2-Via Pitch = 0.15000
+# Metal3       H   Track-Pitch = 0.19000    Line-2-Via Pitch = 0.15000
+# Metal4       V   Track-Pitch = 0.20000    Line-2-Via Pitch = 0.15000
+# Metal5       H   Track-Pitch = 0.19000    Line-2-Via Pitch = 0.15000
+# Metal6       V   Track-Pitch = 0.20000    Line-2-Via Pitch = 0.15000
+# Metal7       H   Track-Pitch = 0.19000    Line-2-Via Pitch = 0.15000
+# Metal8       V   Track-Pitch = 0.20000    Line-2-Via Pitch = 0.15000
+# Metal9       H   Track-Pitch = 0.19000    Line-2-Via Pitch = 0.15000
+# Metal10      V   Track-Pitch = 0.50000    Line-2-Via Pitch = 0.42000
+# Metal11      H   Track-Pitch = 0.47500    Line-2-Via Pitch = 0.43000
+#Bottom routing layer index=1(Metal1), bottom routing layer for shielding=1(Metal1), bottom shield layer=1(Metal1)
+#shield_bottom_stripe_layer=1(Metal1), shield_top_stripe_layer=4(Metal4)
+#pin_access_rlayer=2(Metal2)
+#shield_top_dpt_rlayer=-1 top_rlayer=4 top_trim_metal_rlayer=-1 rlayer_lowest=1 bottom_rlayer=1
+#enable_trim_layer_shield=F enable_dpt_layer_shield=F has_line_end_grid=F
+#enable_dpt_layer_shield=F
+#has_line_end_grid=F
+#Processed 0/0 dirty instances, 0/0 dirty terms, 0/0 dirty fterms, 0/0 dirty pgterms, 0/0 misc dirty regions(0 insts marked dirty, reset pre-exisiting dirty flag on 0 insts, 0 nets marked need extraction)
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 2347.47 (MB), peak = 2583.60 (MB)
+#Regenerating Ggrids automatically.
+#Auto generating G-grids with size=15 tracks, using layer Metal2's pitch = 0.20000.
+#Using automatically generated G-grids.
+#Done routing data preparation.
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 2371.96 (MB), peak = 2583.60 (MB)
+#
+#Finished routing data preparation on Mon Nov 30 17:06:18 2026
+#
+#Cpu time = 00:00:00
+#Elapsed time = 00:00:00
+#Increased memory = 28.65 (MB)
+#Total memory = 2371.96 (MB)
+#Peak memory = 2583.60 (MB)
+#
+#
+#Start global routing on Mon Nov 30 17:06:18 2026
+#
+#
+#Start global routing initialization on Mon Nov 30 17:06:18 2026
+#
+#Number of eco nets is 0
+#
+#Start global routing data preparation on Mon Nov 30 17:06:18 2026
+#
+#Start routing resource analysis on Mon Nov 30 17:06:18 2026
+#
+#Routing resource analysis is done on Mon Nov 30 17:06:18 2026
+#
+#  Resource Analysis:
+#
+#               Routing  #Avail      #Track     #Total     %Gcell
+#  Layer      Direction   Track     Blocked      Gcell    Blocked
+#  --------------------------------------------------------------
+#  Metal1         H         110         592        1980    77.78%
+#  Metal2         V         226         448        1980     0.00%
+#  Metal3         H         347         355        1980     0.00%
+#  Metal4         V         528         146        1980     0.00%
+#  --------------------------------------------------------------
+#  Total                   1212      55.72%        7920    19.44%
+#
+#  34 nets (0.78%) with 1 preferred extra spacing.
+#
+#
+#
+#Global routing data preparation is done on Mon Nov 30 17:06:18 2026
+#
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 2372.27 (MB), peak = 2583.60 (MB)
+#
+#
+#Global routing initialization is done on Mon Nov 30 17:06:18 2026
+#
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 2372.27 (MB), peak = 2583.60 (MB)
+#
+#start global routing iteration 1...
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 2381.68 (MB), peak = 2583.60 (MB)
+#
+#start global routing iteration 2...
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 2381.68 (MB), peak = 2583.60 (MB)
+#
+#
+#Total number of trivial nets (e.g. < 2 pins) = 6 (skipped).
+#Total number of routable nets = 4345.
+#Total number of nets in the design = 4351.
+#
+#4345 routable nets have routed wires.
+#35 detail routed (routable) nets have been constrained (e.g. have preferred extra spacing, require shielding etc.)
+#
+#Routed net constraints summary:
+#-----------------------------
+#        Rules   Unconstrained  
+#-----------------------------
+#      Default               1  
+#     CTS_2W1S               0  
+#-----------------------------
+#        Total               1  
+#-----------------------------
+#
+#Routing constraints summary of the whole design:
+#----------------------------------------------------------------------------
+#        Rules   Pref Extra Space   Pref Layer   Avoid Detour   Unconstrained  
+#----------------------------------------------------------------------------
+#      Default                 34            0              0            4310  
+#     CTS_2W1S                  0            1              1               0  
+#----------------------------------------------------------------------------
+#        Total                 34            1              1            4310  
+#----------------------------------------------------------------------------
+#
+#
+#  Congestion Analysis: (blocked Gcells are excluded)
+#
+#                 OverCon          
+#                  #Gcell    %Gcell
+#     Layer           (1)   OverCon
+#  --------------------------------
+#  Metal1        0(0.00%)   (0.00%)
+#  Metal2        0(0.00%)   (0.00%)
+#  Metal3        0(0.00%)   (0.00%)
+#  Metal4        0(0.00%)   (0.00%)
+#  --------------------------------
+#     Total      0(0.00%)   (0.00%)
+#
+#  The worst congested Gcell overcon (routing demand over resource in number of tracks) = 1
+#  Overflow after GR: 0.00% H + 0.00% V
+#
+#Complete Global Routing.
+#Total number of nets with non-default rule or having extra spacing = 35
+#Total wire length = 54405 um.
+#Total half perimeter of net bounding box = 45945 um.
+#Total wire length on LAYER Metal1 = 636 um.
+#Total wire length on LAYER Metal2 = 20501 um.
+#Total wire length on LAYER Metal3 = 24897 um.
+#Total wire length on LAYER Metal4 = 8371 um.
+#Total wire length on LAYER Metal5 = 0 um.
+#Total wire length on LAYER Metal6 = 0 um.
+#Total wire length on LAYER Metal7 = 0 um.
+#Total wire length on LAYER Metal8 = 0 um.
+#Total wire length on LAYER Metal9 = 0 um.
+#Total wire length on LAYER Metal10 = 0 um.
+#Total wire length on LAYER Metal11 = 0 um.
+#Total number of vias = 29832
+#Up-Via Summary (total 29832):
+#           
+#-----------------------
+# Metal1          15285
+# Metal2          12236
+# Metal3           2311
+#-----------------------
+#                 29832 
+#
+#Max overcon = 0 track.
+#Total overcon = 0.00%.
+#Worst layer Gcell overcon rate = 0.00%.
+#
+#Global routing statistics:
+#Cpu time = 00:00:00
+#Elapsed time = 00:00:00
+#Increased memory = 9.04 (MB)
+#Total memory = 2381.00 (MB)
+#Peak memory = 2583.60 (MB)
+#
+#Finished global routing on Mon Nov 30 17:06:19 2026
+#
+#
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 2381.00 (MB), peak = 2583.60 (MB)
+#Start Track Assignment.
+#Done with 2 horizontal wires in 2 hboxes and 2 vertical wires in 2 hboxes.
+#Done with 0 horizontal wires in 2 hboxes and 0 vertical wires in 2 hboxes.
+#Complete Track Assignment.
+#Total number of nets with non-default rule or having extra spacing = 35
+#Total wire length = 54400 um.
+#Total half perimeter of net bounding box = 45945 um.
+#Total wire length on LAYER Metal1 = 636 um.
+#Total wire length on LAYER Metal2 = 20500 um.
+#Total wire length on LAYER Metal3 = 24895 um.
+#Total wire length on LAYER Metal4 = 8370 um.
+#Total wire length on LAYER Metal5 = 0 um.
+#Total wire length on LAYER Metal6 = 0 um.
+#Total wire length on LAYER Metal7 = 0 um.
+#Total wire length on LAYER Metal8 = 0 um.
+#Total wire length on LAYER Metal9 = 0 um.
+#Total wire length on LAYER Metal10 = 0 um.
+#Total wire length on LAYER Metal11 = 0 um.
+#Total number of vias = 29832
+#Up-Via Summary (total 29832):
+#           
+#-----------------------
+# Metal1          15285
+# Metal2          12236
+# Metal3           2311
+#-----------------------
+#                 29832 
+#
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 2380.07 (MB), peak = 2583.60 (MB)
+#
+#number of short segments in preferred routing layers
+#	
+#	
+#
+#Routing data preparation, pin analysis, global routing and track assignment statistics:
+#Cpu time = 00:00:01
+#Elapsed time = 00:00:01
+#Increased memory = 36.76 (MB)
+#Total memory = 2380.07 (MB)
+#Peak memory = 2583.60 (MB)
+#
+#Start Detail Routing..
+#start initial detail routing ...
+# ECO: 0.00% of the total area was rechecked for DRC, and 2.04% required routing.
+#   number of violations = 4
+#
+#    By Layer and Type :
+#	          SpacV   Totals
+#	Metal1        4        4
+#	Totals        4        4
+#0 out of 7017 instances (0.0%) need to be verified(marked ipoed), dirty area = 0.0%.
+#0.00% of the total area is being checked for drcs
+#0.0% of the total area was checked
+#   number of violations = 4
+#
+#    By Layer and Type :
+#	          SpacV   Totals
+#	Metal1        4        4
+#	Totals        4        4
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 2381.07 (MB), peak = 2583.60 (MB)
+#start 1st optimization iteration ...
+#   number of violations = 0
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 2381.40 (MB), peak = 2583.60 (MB)
+#Complete Detail Routing.
+#Total number of nets with non-default rule or having extra spacing = 35
+#Total wire length = 54404 um.
+#Total half perimeter of net bounding box = 45945 um.
+#Total wire length on LAYER Metal1 = 636 um.
+#Total wire length on LAYER Metal2 = 20502 um.
+#Total wire length on LAYER Metal3 = 24897 um.
+#Total wire length on LAYER Metal4 = 8369 um.
+#Total wire length on LAYER Metal5 = 0 um.
+#Total wire length on LAYER Metal6 = 0 um.
+#Total wire length on LAYER Metal7 = 0 um.
+#Total wire length on LAYER Metal8 = 0 um.
+#Total wire length on LAYER Metal9 = 0 um.
+#Total wire length on LAYER Metal10 = 0 um.
+#Total wire length on LAYER Metal11 = 0 um.
+#Total number of vias = 29836
+#Up-Via Summary (total 29836):
+#           
+#-----------------------
+# Metal1          15285
+# Metal2          12240
+# Metal3           2311
+#-----------------------
+#                 29836 
+#
+#Total number of DRC violations = 0
+#Total number of process antenna violations = 0
+#Total number of net violated process antenna rule = 0
+#Cpu time = 00:00:00
+#Elapsed time = 00:00:00
+#Increased memory = 1.33 (MB)
+#Total memory = 2381.40 (MB)
+#Peak memory = 2583.60 (MB)
+#
+#start routing for process antenna violation fix ...
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 2381.40 (MB), peak = 2583.60 (MB)
+#
+#Total number of nets with non-default rule or having extra spacing = 35
+#Total wire length = 54404 um.
+#Total half perimeter of net bounding box = 45945 um.
+#Total wire length on LAYER Metal1 = 636 um.
+#Total wire length on LAYER Metal2 = 20502 um.
+#Total wire length on LAYER Metal3 = 24897 um.
+#Total wire length on LAYER Metal4 = 8369 um.
+#Total wire length on LAYER Metal5 = 0 um.
+#Total wire length on LAYER Metal6 = 0 um.
+#Total wire length on LAYER Metal7 = 0 um.
+#Total wire length on LAYER Metal8 = 0 um.
+#Total wire length on LAYER Metal9 = 0 um.
+#Total wire length on LAYER Metal10 = 0 um.
+#Total wire length on LAYER Metal11 = 0 um.
+#Total number of vias = 29836
+#Up-Via Summary (total 29836):
+#           
+#-----------------------
+# Metal1          15285
+# Metal2          12240
+# Metal3           2311
+#-----------------------
+#                 29836 
+#
+#Total number of DRC violations = 0
+#Total number of process antenna violations = 0
+#Total number of net violated process antenna rule = 0
+#
+#
+#Total number of nets with non-default rule or having extra spacing = 35
+#Total wire length = 54404 um.
+#Total half perimeter of net bounding box = 45945 um.
+#Total wire length on LAYER Metal1 = 636 um.
+#Total wire length on LAYER Metal2 = 20502 um.
+#Total wire length on LAYER Metal3 = 24897 um.
+#Total wire length on LAYER Metal4 = 8369 um.
+#Total wire length on LAYER Metal5 = 0 um.
+#Total wire length on LAYER Metal6 = 0 um.
+#Total wire length on LAYER Metal7 = 0 um.
+#Total wire length on LAYER Metal8 = 0 um.
+#Total wire length on LAYER Metal9 = 0 um.
+#Total wire length on LAYER Metal10 = 0 um.
+#Total wire length on LAYER Metal11 = 0 um.
+#Total number of vias = 29836
+#Up-Via Summary (total 29836):
+#           
+#-----------------------
+# Metal1          15285
+# Metal2          12240
+# Metal3           2311
+#-----------------------
+#                 29836 
+#
+#Total number of DRC violations = 0
+#Total number of process antenna violations = 0
+#Total number of net violated process antenna rule = 0
+#
+#detailRoute Statistics:
+#Cpu time = 00:00:01
+#Elapsed time = 00:00:01
+#Increased memory = 1.33 (MB)
+#Total memory = 2381.40 (MB)
+#Peak memory = 2583.60 (MB)
+#
+#globalDetailRoute statistics:
+#Cpu time = 00:00:02
+#Elapsed time = 00:00:02
+#Increased memory = -41.65 (MB)
+#Total memory = 2301.14 (MB)
+#Peak memory = 2583.60 (MB)
+#Number of warnings = 0
+#Total number of warnings = 2
+#Number of fails = 0
+#Total number of fails = 0
+#Complete globalDetailRoute on Mon Nov 30 17:06:20 2026
+#
+#% End globalDetailRoute (date=11/30 17:06:20, total cpu=0:00:01.6, real=0:00:02.0, peak res=2342.8M, current mem=2301.4M)
+ *** Starting Verify Geometry (MEM: 4167.3) ***
+
+**WARN: (IMPVFG-257):	setVerifyGeometryMode/verifyGeometry command is obsolete and should not be used any more. It still works in this release but will be removed in future release. You should change to use set_verify_drc_mode/verify_drc which is the replacement tool for verifyGeometry.
+  VERIFY GEOMETRY ...... Starting Verification
+  VERIFY GEOMETRY ...... Initializing
+  VERIFY GEOMETRY ...... Deleting Existing Violations
+  VERIFY GEOMETRY ...... Creating Sub-Areas
+                  ...... bin size: 1920
+VG: elapsed time: 1.00
+Begin Summary ...
+  Cells       : 0
+  SameNet     : 0
+  Wiring      : 0
+  Antenna     : 0
+  Short       : 0
+  Overlap     : 0
+End Summary
+
+  Verification Complete : 0 Viols.  0 Wrngs.
+
+**********End: VERIFY GEOMETRY**********
+ *** verify geometry (CPU: 0:00:01.0  MEM: 0.0M)
+
+<CMD> violationBrowser -all -no_display_false -displayByLayer
+**WARN: (IMPVPA-120):	verifyProcessAntenna command is obsolete and should not be used any more. It still works in this release but will be removed in future release. You should change to use verify_antena which is the replacement tool for verifyProcessAntenna.
+
+******* START VERIFY ANTENNA ********
+Report File: rsa_apb.antenna.rpt
+LEF Macro File: rsa_apb.antenna.lef
+Verification Complete: 0 Violations
+******* DONE VERIFY ANTENNA ********
+(CPU Time: 0:00:00.1  MEM: 0.000M)
+
+<CMD> violationBrowser -all -no_display_false -displayByLayer
+<CMD> saveDesign db/L08_final_fix_optmized.enc
+#% Begin save design ... (date=11/30 17:08:21, mem=2359.3M)
+% Begin Save ccopt configuration ... (date=11/30 17:08:21, mem=2359.3M)
+% End Save ccopt configuration ... (date=11/30 17:08:21, total cpu=0:00:00.0, real=0:00:01.0, peak res=2361.0M, current mem=2361.0M)
+% Begin Save netlist data ... (date=11/30 17:08:22, mem=2378.4M)
+Writing Binary DB to db/L08_final_fix_optmized.enc.dat/rsa_apb.v.bin in single-threaded mode...
+% End Save netlist data ... (date=11/30 17:08:22, total cpu=0:00:00.0, real=0:00:00.0, peak res=2378.5M, current mem=2378.5M)
+Saving symbol-table file ...
+Saving congestion map file db/L08_final_fix_optmized.enc.dat/rsa_apb.route.congmap.gz ...
+% Begin Save AAE data ... (date=11/30 17:08:22, mem=2378.8M)
+Saving AAE Data ...
+% End Save AAE data ... (date=11/30 17:08:22, total cpu=0:00:00.0, real=0:00:00.0, peak res=2379.9M, current mem=2379.9M)
+Saving preference file db/L08_final_fix_optmized.enc.dat/gui.pref.tcl ...
+Saving mode setting ...
+Saving global file ...
+% Begin Save floorplan data ... (date=11/30 17:08:22, mem=2384.8M)
+Saving floorplan file ...
+Convert 0 swires and 0 svias from compressed groups
+% End Save floorplan data ... (date=11/30 17:08:22, total cpu=0:00:00.0, real=0:00:00.0, peak res=2385.3M, current mem=2385.3M)
+Saving PG file db/L08_final_fix_optmized.enc.dat/rsa_apb.pg.gz, version#2, (Created by Innovus v22.18-s118_1 on Mon Nov 30 17:08:22 2026)
+*** Completed savePGFile (cpu=0:00:00.0 real=0:00:00.0 mem=4159.3M) ***
+Saving Drc markers ...
+... No Drc file written since there is no markers found.
+% Begin Save placement data ... (date=11/30 17:08:22, mem=2385.3M)
+** Saving stdCellPlacement_binary (version# 2) ...
+Save Adaptive View Pruning View Names to Binary file
+% End Save placement data ... (date=11/30 17:08:22, total cpu=0:00:00.0, real=0:00:00.0, peak res=2386.0M, current mem=2386.0M)
+% Begin Save routing data ... (date=11/30 17:08:22, mem=2386.0M)
+Saving route file ...
+*** Completed saveRoute (cpu=0:00:00.0 real=0:00:00.0 mem=4159.3M) ***
+% End Save routing data ... (date=11/30 17:08:22, total cpu=0:00:00.0, real=0:00:00.0, peak res=2386.1M, current mem=2386.1M)
+Saving SCANDEF file ...
+*** Scan Trace Summary (runtime: cpu: 0:00:00.0 , real: 0:00:00.0): 
+Successfully traced 1 scan chain  (total 708 scan bits).
+Start applying DEF ordered sections ...
+Successfully applied all DEF ordered sections.
+*** Scan Sanity Check Summary:
+*** 1 scan chain  passed sanity check.
+Saving property file db/L08_final_fix_optmized.enc.dat/rsa_apb.prop
+*** Completed saveProperty (cpu=0:00:00.0 real=0:00:00.0 mem=4159.3M) ***
+#Saving pin access data to file db/L08_final_fix_optmized.enc.dat/rsa_apb.apa ...
+#
+Saving preRoute extracted patterns in file 'db/L08_final_fix_optmized.enc.dat/rsa_apb.techData.gz' ...
+% Begin Save power constraints data ... (date=11/30 17:08:22, mem=2387.5M)
+% End Save power constraints data ... (date=11/30 17:08:22, total cpu=0:00:00.0, real=0:00:00.0, peak res=2387.5M, current mem=2387.5M)
+QX
+QX
+QX
+Generated self-contained design L08_final_fix_optmized.enc.dat
+Slow1.0 Fast1.0
+QX
+Functional Redu_clock
+/home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L07_route_optmized.enc.dat/mmmc/modes/Functional/Functional.sdc.gz
+/home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L07_route_optmized.enc.dat/mmmc/modes/Redu_clock/Redu_clock.sdc.gz
+#% End save design ... (date=11/30 17:08:22, total cpu=0:00:00.6, real=0:00:01.0, peak res=2390.3M, current mem=2390.3M)
+*** Message Summary: 0 warning(s), 0 error(s)
+
+can't read "TOPO": no such variable
+<CMD> saveDesign outputs/innovus_db/rsa_apb_placed.tcl
+#% Begin save design ... (date=11/30 17:10:46, mem=2390.3M)
+% Begin Save ccopt configuration ... (date=11/30 17:10:46, mem=2390.3M)
+% End Save ccopt configuration ... (date=11/30 17:10:46, total cpu=0:00:00.0, real=0:00:00.0, peak res=2390.3M, current mem=2390.3M)
+% Begin Save netlist data ... (date=11/30 17:10:46, mem=2390.3M)
+Writing Binary DB to outputs/innovus_db/rsa_apb_placed.tcl.dat.tmp/rsa_apb.v.bin in single-threaded mode...
+% End Save netlist data ... (date=11/30 17:10:46, total cpu=0:00:00.0, real=0:00:00.0, peak res=2390.3M, current mem=2390.3M)
+Saving symbol-table file ...
+Saving congestion map file outputs/innovus_db/rsa_apb_placed.tcl.dat.tmp/rsa_apb.route.congmap.gz ...
+% Begin Save AAE data ... (date=11/30 17:10:46, mem=2390.3M)
+Saving AAE Data ...
+% End Save AAE data ... (date=11/30 17:10:46, total cpu=0:00:00.0, real=0:00:00.0, peak res=2390.3M, current mem=2390.3M)
+Saving preference file outputs/innovus_db/rsa_apb_placed.tcl.dat.tmp/gui.pref.tcl ...
+Saving mode setting ...
+Saving global file ...
+% Begin Save floorplan data ... (date=11/30 17:10:46, mem=2390.3M)
+Saving floorplan file ...
+Convert 0 swires and 0 svias from compressed groups
+% End Save floorplan data ... (date=11/30 17:10:46, total cpu=0:00:00.0, real=0:00:00.0, peak res=2390.3M, current mem=2390.3M)
+Saving PG file outputs/innovus_db/rsa_apb_placed.tcl.dat.tmp/rsa_apb.pg.gz, version#2, (Created by Innovus v22.18-s118_1 on Mon Nov 30 17:10:46 2026)
+*** Completed savePGFile (cpu=0:00:00.0 real=0:00:00.0 mem=4159.3M) ***
+Saving Drc markers ...
+... No Drc file written since there is no markers found.
+% Begin Save placement data ... (date=11/30 17:10:46, mem=2390.3M)
+** Saving stdCellPlacement_binary (version# 2) ...
+Save Adaptive View Pruning View Names to Binary file
+% End Save placement data ... (date=11/30 17:10:46, total cpu=0:00:00.0, real=0:00:00.0, peak res=2390.3M, current mem=2390.3M)
+% Begin Save routing data ... (date=11/30 17:10:46, mem=2390.3M)
+Saving route file ...
+*** Completed saveRoute (cpu=0:00:00.0 real=0:00:00.0 mem=4159.3M) ***
+% End Save routing data ... (date=11/30 17:10:46, total cpu=0:00:00.0, real=0:00:00.0, peak res=2390.3M, current mem=2390.3M)
+Saving SCANDEF file ...
+*** Scan Trace Summary (runtime: cpu: 0:00:00.0 , real: 0:00:00.0): 
+Successfully traced 1 scan chain  (total 708 scan bits).
+Start applying DEF ordered sections ...
+Successfully applied all DEF ordered sections.
+*** Scan Sanity Check Summary:
+*** 1 scan chain  passed sanity check.
+Saving property file outputs/innovus_db/rsa_apb_placed.tcl.dat.tmp/rsa_apb.prop
+*** Completed saveProperty (cpu=0:00:00.0 real=0:00:00.0 mem=4159.3M) ***
+#Saving pin access data to file outputs/innovus_db/rsa_apb_placed.tcl.dat.tmp/rsa_apb.apa ...
+#
+Saving preRoute extracted patterns in file 'outputs/innovus_db/rsa_apb_placed.tcl.dat.tmp/rsa_apb.techData.gz' ...
+% Begin Save power constraints data ... (date=11/30 17:10:46, mem=2390.3M)
+% End Save power constraints data ... (date=11/30 17:10:46, total cpu=0:00:00.0, real=0:00:00.0, peak res=2390.3M, current mem=2390.3M)
+QX
+QX
+QX
+Generated self-contained design rsa_apb_placed.tcl.dat.tmp
+Slow1.0 Fast1.0
+QX
+Functional Redu_clock
+/home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L07_route_optmized.enc.dat/mmmc/modes/Functional/Functional.sdc.gz
+/home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L07_route_optmized.enc.dat/mmmc/modes/Redu_clock/Redu_clock.sdc.gz
+#% End save design ... (date=11/30 17:10:46, total cpu=0:00:00.6, real=0:00:01.0, peak res=2390.6M, current mem=2390.6M)
+*** Message Summary: 0 warning(s), 0 error(s)
+
+<CMD> defOut outputs/def/rsa_apb.def
+Writing DEF file 'outputs/def/rsa_apb.def', current time is Mon Nov 30 17:10:47 2026 ...
+unitPerMicron=2000, dbgMicronPerDBU=0.000500, unitPerDBU=1.000000
+DEF file 'outputs/def/rsa_apb.def' is written, current time is Mon Nov 30 17:10:47 2026 ...
+<CMD> saveNetlist outputs/rsa_apb_postroute.v
+Writing Netlist "outputs/rsa_apb_postroute.v" ...
+<CMD> write_sdf -view AV1 outputs/${TOPO}_postroute_AV1.sdf
+**WARN: (SDF-808):	The software is currently operating in a high performance mode which optimizes the handling of multiple timing arcs between input and output pin pairs. With the current settings, the SDF file generated will contain the same delay information for all of these arcs. To have the SDF recalculated with explicit pin pair data, you should use the option '-recompute_delay_calc'. This setting is recommended for generating SDF for functional  simulation applications.
+AAE_INFO: opIsDesignInPostRouteState() is 1
+AAE_INFO: resetNetProps viewIdx 0 
+AAE_INFO: resetNetProps viewIdx 1 
+AAE_INFO: resetNetProps viewIdx 2 
+AAE_INFO: resetNetProps viewIdx 3 
+Starting SI iteration 1 using Infinite Timing Windows
+#################################################################################
+# Design Stage: PostRoute
+# Design Name: rsa_apb
+# Design Mode: 90nm
+# Analysis Mode: MMMC OCV 
+# Parasitics Mode: No SPEF/RCDB 
+# Signoff Settings: SI On 
+#################################################################################
+#Extract in post route mode
+#Finish check_net_pin_list step Enter extract_rc_in_nr_cmd
+#Fast data preparation for tQuantus.
+#Start routing data preparation on Mon Nov 30 17:10:47 2026
+#
+# Metal1       H   Track-Pitch = 0.19000    Line-2-Via Pitch = 0.13000
+# Metal2       V   Track-Pitch = 0.20000    Line-2-Via Pitch = 0.15000
+# Metal3       H   Track-Pitch = 0.19000    Line-2-Via Pitch = 0.15000
+# Metal4       V   Track-Pitch = 0.20000    Line-2-Via Pitch = 0.15000
+# Metal5       H   Track-Pitch = 0.19000    Line-2-Via Pitch = 0.15000
+# Metal6       V   Track-Pitch = 0.20000    Line-2-Via Pitch = 0.15000
+# Metal7       H   Track-Pitch = 0.19000    Line-2-Via Pitch = 0.15000
+# Metal8       V   Track-Pitch = 0.20000    Line-2-Via Pitch = 0.15000
+# Metal9       H   Track-Pitch = 0.19000    Line-2-Via Pitch = 0.15000
+# Metal10      V   Track-Pitch = 0.50000    Line-2-Via Pitch = 0.42000
+# Metal11      H   Track-Pitch = 0.47500    Line-2-Via Pitch = 0.43000
+#Regenerating Ggrids automatically.
+#Auto generating G-grids with size=15 tracks, using layer Metal2's pitch = 0.20000.
+#Using automatically generated G-grids.
+#Done routing data preparation.
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 2382.73 (MB), peak = 2583.60 (MB)
+#Start routing data preparation on Mon Nov 30 17:10:47 2026
+#
+#Bottom routing layer index=1(Metal1), bottom routing layer for shielding=1(Metal1), bottom shield layer=1(Metal1)
+#shield_bottom_stripe_layer=1(Metal1), shield_top_stripe_layer=4(Metal4)
+#pin_access_rlayer=2(Metal2)
+#shield_top_dpt_rlayer=-1 top_rlayer=4 top_trim_metal_rlayer=-1 rlayer_lowest=1 bottom_rlayer=1
+#enable_trim_layer_shield=F enable_dpt_layer_shield=F has_line_end_grid=F
+#enable_dpt_layer_shield=F
+#has_line_end_grid=F
+#Regenerating Ggrids automatically.
+#Auto generating G-grids with size=15 tracks, using layer Metal2's pitch = 0.20000.
+#Using automatically generated G-grids.
+#Done routing data preparation.
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 2411.24 (MB), peak = 2583.60 (MB)
+#
+#Start tQuantus RC extraction...
+#Start building rc corner(s)...
+#Number of RC Corner = 1
+#Corner QX /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045_tech/qrc/qx/gpdk045.tch 25.000000 (real) 
+#(i=11, n=11 2000)
+#METAL_1 -> Metal1 (1)
+#METAL_2 -> Metal2 (2)
+#METAL_3 -> Metal3 (3)
+#METAL_4 -> Metal4 (4)
+#METAL_5 -> Metal5 (5)
+#METAL_6 -> Metal6 (6)
+#METAL_7 -> Metal7 (7)
+#METAL_8 -> Metal8 (8)
+#METAL_9 -> Metal9 (9)
+#METAL_10 -> Metal10 (10)
+#METAL_11 -> Metal11 (11)
+#SADV-On
+# Corner(s) : 
+#QX [25.00]
+# Corner id: 0
+# Layout Scale: 1.000000
+# Has Metal Fill model: yes
+# Temperature was set
+# Temperature : 25.000000
+# Ref. Temp   : 25.000000
+#SADV-Off
+#total pattern=286 [11, 792]
+#Reading previously stored rc_model file ( /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L07_route_optmized.enc.dat/libs/misc/rc_model.bin ) ...
+#found CAPMODEL /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045_tech/qrc/qx/gpdk045.tch
+#found RESMODEL /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045_tech/qrc/qx/gpdk045.tch 25.000000 
+#number model r/c [1,1] [11,792] read
+#0 rcmodel(s) requires rebuild
+#Build RC corners: cpu time = 00:00:00, elapsed time = 00:00:00, memory = 2414.14 (MB), peak = 2583.60 (MB)
+#Finish check_net_pin_list step Enter extract
+#Start init net ripin tree building
+#Finish init net ripin tree building
+#Cpu time = 00:00:00
+#Elapsed time = 00:00:00
+#Increased memory = 0.00 (MB)
+#Total memory = 2414.14 (MB)
+#Peak memory = 2583.60 (MB)
+#begin processing metal fill model file
+#end processing metal fill model file
+#Length limit = 200 pitches
+#opt mode = 2
+#Finish check_net_pin_list step Fix net pin list
+#Start generate extraction boxes.
+#
+#Extract using 30 x 30 Hboxes
+#3x3 initial hboxes
+#Use area based hbox pruning.
+#0/0 hboxes pruned.
+#Complete generating extraction boxes.
+#Extract 4 hboxes with single thread on machine with  Core_i5 2.60GHz 24576KB Cache 20CPU...
+#Process 0 special clock nets for rc extraction
+#Total 4345 nets were built. 6 nodes added to break long wires. 0 net(s) have incomplete routes.
+#Run Statistics for Extraction:
+#   Cpu time = 00:00:01, elapsed time = 00:00:01 .
+#   Increased memory =    19.92 (MB), total memory =  2434.57 (MB), peak memory =  2583.60 (MB)
+#Register nets and terms for rcdb /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/innovus_temp_98390_6b497649-fc5b-4f7e-adbb-7deb34393265_rock8_aluno_rXd2dI/nr98390_zmUHIC.rcdb.d
+#Finish registering nets and terms for rcdb.
+#Simplify RC tree: cpu time = 00:00:00, elapsed time = 00:00:00, memory = 2420.50 (MB), peak = 2583.60 (MB)
+#RC Statistics: 22840 Res, 11788 Ground Cap, 765 XCap (Edge to Edge)
+#RC V/H edge ratio: 0.32, Avg V/H Edge Length: 2235.43 (10683), Avg L-Edge Length: 7627.47 (6707)
+#Nets and terms are pre-registered for rcdb /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/innovus_temp_98390_6b497649-fc5b-4f7e-adbb-7deb34393265_rock8_aluno_rXd2dI/nr98390_zmUHIC.rcdb.d.
+#Start writing RC data.
+#Finish writing RC data
+#Finish writing rcdb with 27249 nodes, 22904 edges, and 1564 xcaps
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 2417.06 (MB), peak = 2583.60 (MB)
+Restoring parasitic data from file '/home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/innovus_temp_98390_6b497649-fc5b-4f7e-adbb-7deb34393265_rock8_aluno_rXd2dI/nr98390_zmUHIC.rcdb.d' ...
+Reading RCDB with compressed RC data.
+Reading RCDB with compressed RC data.
+Begin read_parasitics... (cpu: 0:00:00.0 real: 0:00:00.0 mem: 4191.289M)
+Following multi-corner parasitics specified:
+	/home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/innovus_temp_98390_6b497649-fc5b-4f7e-adbb-7deb34393265_rock8_aluno_rXd2dI/nr98390_zmUHIC.rcdb.d (rcdb)
+Reading RCDB with compressed RC data.
+		Cell rsa_apb has rcdb /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/innovus_temp_98390_6b497649-fc5b-4f7e-adbb-7deb34393265_rock8_aluno_rXd2dI/nr98390_zmUHIC.rcdb.d specified
+Cell rsa_apb, hinst 
+Reading RCDB with compressed RC data.
+Done read_parasitics... (cpu: 0:00:00.0 real: 0:00:00.0 mem: 4191.289M)
+#
+#Restore RCDB.
+#
+#Complete tQuantus RC extraction.
+#Cpu time = 00:00:01
+#Elapsed time = 00:00:01
+#Increased memory = 6.68 (MB)
+#Total memory = 2417.91 (MB)
+#Peak memory = 2583.60 (MB)
+#
+#6 inserted nodes are removed
+#Restored 0 tie nets, 0 tie snets, 0 partial nets
+#Start Inst Signature in MT(0)
+#Start Net Signature in MT(64956500)
+#Calculate SNet Signature in MT (116138244)
+#Run time and memory report for RC extraction:
+#RC extraction running on  Core_i5 2.60GHz 24576KB Cache 20CPU.
+#Run Statistics for snet signature:
+#   Cpu time = 00:00:00, elapsed time = 00:00:00 .
+#   Increased memory =     0.00 (MB), total memory =  2367.13 (MB), peak memory =  2583.60 (MB)
+#Run Statistics for Net Final Signature:
+#   Cpu time = 00:00:00, elapsed time = 00:00:00 .
+#   Increased memory =     0.00 (MB), total memory =  2367.13 (MB), peak memory =  2583.60 (MB)
+#Run Statistics for Net launch:
+#   Cpu time = 00:00:00, elapsed time = 00:00:00 .
+#   Increased memory =     0.00 (MB), total memory =  2367.13 (MB), peak memory =  2583.60 (MB)
+#Run Statistics for Net init_dbsNet_slist:
+#   Cpu time = 00:00:00, elapsed time = 00:00:00 .
+#   Increased memory =     0.00 (MB), total memory =  2367.13 (MB), peak memory =  2583.60 (MB)
+#Run Statistics for net signature:
+#   Cpu time = 00:00:00, elapsed time = 00:00:00 .
+#   Increased memory =     0.00 (MB), total memory =  2367.13 (MB), peak memory =  2583.60 (MB)
+#Run Statistics for inst signature:
+#   Cpu time = 00:00:00, elapsed time = 00:00:00 .
+#   Increased memory =    -0.49 (MB), total memory =  2367.13 (MB), peak memory =  2583.60 (MB)
+AAE_INFO: 1 threads acquired from CTE.
+Start delay calculation (fullDC) (1 T). (MEM=4150.9)
+Initializing multi-corner resistance tables ...
+Reading RCDB with compressed RC data.
+Total number of fetched objects 4345
+AAE_INFO-618: Total number of nets in the design is 4351,  100.0 percent of the nets selected for SI analysis
+Total number of fetched objects 4345
+AAE_INFO-618: Total number of nets in the design is 4351,  100.0 percent of the nets selected for SI analysis
+End delay calculation. (MEM=4427.9 CPU=0:00:00.8 REAL=0:00:01.0)
+End delay calculation (fullDC). (MEM=4427.9 CPU=0:00:01.0 REAL=0:00:01.0)
+Loading CTE timing window with TwFlowType 0...(CPU = 0:00:00.0, REAL = 0:00:00.0, MEM = 4419.9M)
+Add other clocks and setupCteToAAEClockMapping during iter 1
+Loading CTE timing window is completed (CPU = 0:00:00.0, REAL = 0:00:00.0, MEM = 4419.9M)
+Starting SI iteration 2
+Start delay calculation (fullDC) (1 T). (MEM=4419.9)
+Glitch Analysis: View AV1 -- Total Number of Nets Skipped = 0. 
+Glitch Analysis: View AV1 -- Total Number of Nets Analyzed = 0. 
+Glitch Analysis: View AV3 -- Total Number of Nets Skipped = 0. 
+Glitch Analysis: View AV3 -- Total Number of Nets Analyzed = 0. 
+Total number of fetched objects 4345
+AAE_INFO-618: Total number of nets in the design is 4351,  0.8 percent of the nets selected for SI analysis
+Glitch Analysis: View AV2 -- Total Number of Nets Skipped = 0. 
+Glitch Analysis: View AV2 -- Total Number of Nets Analyzed = 4345. 
+Glitch Analysis: View AV4 -- Total Number of Nets Skipped = 0. 
+Glitch Analysis: View AV4 -- Total Number of Nets Analyzed = 34. 
+Total number of fetched objects 4345
+AAE_INFO-618: Total number of nets in the design is 4351,  33.3 percent of the nets selected for SI analysis
+End delay calculation. (MEM=4419.9 CPU=0:00:00.1 REAL=0:00:00.0)
+End delay calculation (fullDC). (MEM=4419.9 CPU=0:00:00.1 REAL=0:00:00.0)
+<CMD> saveNetlist -includePowerGround -excludeLeafCell outputs/rsa_apb_lvs.v
+Writing Netlist "outputs/rsa_apb_lvs.v" ...
+Warning (Quiet mode): There are 1 terms not connected to  global special net.
+**WARN: (IMPVL-504):	Tie-hi/low terms are not connected to global pg nets.
+Pwr name (VDD).
+Gnd name (VSS).
+1 Pwr names and 1 Gnd names.
+<CMD> streamOut outputs/gds/rsa_apb.gds -mapFile ../map/innovus2gds.layerMap -libName DesignLib -units 2000 -mode ALL -merge ../../gpdk045_workspace/gsclib045_all_v4.4/gsclib045/gds/gsclib045.gds
+Merge file: ../../gpdk045_workspace/gsclib045_all_v4.4/gsclib045/gds/gsclib045.gds has version number: 5
+Parse flat map file '../map/innovus2gds.layerMap'
+Writing GDSII file ...
+	****** db unit per micron = 2000 ******
+	****** output gds2 file unit per micron = 2000 ******
+	****** unit scaling factor = 1 ******
+Output for instance
+Output for bump
+Output for physical terminals
+Output for logical terminals
+Output for regular nets
+Output for special nets and metal fills
+Convert 0 swires and 0 svias from compressed groups
+Output for via structure generation total number 21
+Statistics for GDS generated (version 5)
+----------------------------------------
+Stream Out Layer Mapping Information:
+GDS Layer Number          GDS Layer Name
+----------------------------------------
+    162                          Metal11
+    161                            Via10
+    152                          Metal10
+    151                             Via9
+    42                            Metal9
+    41                              Via8
+    40                            Metal8
+    39                              Via7
+    38                            Metal7
+    37                              Via6
+    35                            Metal6
+    11                            Metal3
+    10                              Via2
+    9                             Metal2
+    33                            Metal5
+    34                              Via5
+    7                             Metal1
+    32                              Via4
+    30                              Via3
+    6                               Cont
+    8                               Via1
+    31                            Metal4
+
+
+Stream Out Information Processed for GDS version 5:
+Units: 2000 DBU
+
+Object                             Count
+----------------------------------------
+Instances                           7017
+
+Ports/Pins                            87
+    metal layer Metal2                 2
+    metal layer Metal3                84
+    metal layer Metal4                 1
+
+Nets                               44902
+    metal layer Metal1              1422
+    metal layer Metal2             24915
+    metal layer Metal3             15625
+    metal layer Metal4              2940
+
+    Via Instances                  29836
+
+Special Nets                         235
+    metal layer Metal1               219
+    metal layer Metal4                12
+    metal layer Metal5                 4
+
+    Via Instances                   1338
+
+Metal Fills                            0
+
+    Via Instances                      0
+
+Metal FillOPCs                         0
+
+    Via Instances                      0
+
+Metal FillDRCs                         0
+
+    Via Instances                      0
+
+Text                                  89
+    metal layer Metal2                 2
+    metal layer Metal3                84
+    metal layer Metal4                 1
+    metal layer Metal5                 2
+
+
+Blockages                              0
+
+
+Custom Text                            0
+
+
+Custom Box                             0
+
+Trim Metal                             0
+
+Scanning GDS file ../../gpdk045_workspace/gsclib045_all_v4.4/gsclib045/gds/gsclib045.gds to register cell name ......
+Merging GDS file ../../gpdk045_workspace/gsclib045_all_v4.4/gsclib045/gds/gsclib045.gds ......
+	****** Merge file: ../../gpdk045_workspace/gsclib045_all_v4.4/gsclib045/gds/gsclib045.gds has version number: 5.
+	****** Merge file: ../../gpdk045_workspace/gsclib045_all_v4.4/gsclib045/gds/gsclib045.gds has units: 2000 per micron.
+	****** unit scaling factor = 1 ******
+######Streamout is finished!
+
+*** Memory Usage v#2 (Current mem = 4419.129M, initial mem = 653.535M) ***
+*** Message Summary: 38 warning(s), 0 error(s)
+
+--- Ending "Innovus" (totcpu=0:01:37, real=0:17:28, mem=4419.1M) ---

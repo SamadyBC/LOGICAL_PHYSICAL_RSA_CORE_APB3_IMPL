@@ -1,0 +1,6 @@
+//
+// File created by:  xrun
+// Do not modify this file
+
+s1::(01Dec2026:15:10:16):( xrun -sv -timescale 1ns/1ps -top top_apb_rsa_tb -access +r -nocopyright -define USE_NETLIST -maxdelays -sdf_cmd_file ../scripts/sdf_rsa_genus.cmd ../../gpdk045_workspace/gsclib045_all_v4.4/gsclib045/verilog/slow_vdd1v0_basicCells.v ../genus/outputs/rsa_apb_netlist.v ../tb/top_apb_rsa_tb.sv )&&(./xcelium.d/env.d/env.history.01Dec2026_15_10_16)
+s2::(01Dec2026:15:32:29):( xrun -sv -timescale 1ns/1ps -top top_apb_rsa_tb -access +r -nocopyright investigacao_x/monitor_x.sv -define USE_NETLIST -maxdelays -sdf_cmd_file ../scripts/sdf_rsa_genus.cmd ../../gpdk045_workspace/gsclib045_all_v4.4/gsclib045/verilog/slow_vdd1v0_basicCells.v ../genus/outputs/rsa_apb_netlist.v ../tb/top_apb_rsa_tb.sv )&&(./xcelium.d/env.d/env.history.01Dec2026_15_32_29)

@@ -1,0 +1,227 @@
+TOOL:	xrun(64)	24.03-s013: Started on Dec 01, 2026 at 13:10:07 -03
+xrun
+	-sv
+	-timescale 1ns/1ps
+	-top top_apb_rsa_tb
+	-access +r
+	-nocopyright
+	-define INICIA_SCAN
+	-define USE_NETLIST
+	-maxdelays
+	-sdf_cmd_file ../scripts/sdf_rsa_genus.cmd
+	../../gpdk045_workspace/gsclib045_all_v4.4/gsclib045/verilog/slow_vdd1v0_basicCells.v
+	../genus/outputs/rsa_apb_netlist.v
+	../tb/top_apb_rsa_tb.sv
+file: ../tb/top_apb_rsa_tb.sv
+	module worklib.top_apb_rsa_tb:sv
+		errors: 0, warnings: 0
+	Elaborating the design hierarchy:
+		Caching library 'worklib' ....... Done
+	Top level design units:
+		top_apb_rsa_tb
+	Reading SDF file from location "../genus/outputs/delays_AV1.sdf"
+	Annotating SDF timing data:
+		Compiled SDF file:     delays_AV1.sdf.X
+		Log file:              sdf_genus.log
+		Backannotation scope:  top_apb_rsa_tb.uut
+		Configuration file:    
+		MTM control:           MAXIMUM
+		Scale factors:         1:1:1
+		Scale type:            FROM_MAXIMUM
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.u_reset_ctrl_core_ready_reg of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 108>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_reset_ctrl_rst_sync_reg[0]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 139>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.082)) of instance top_apb_rsa_tb.uut.\u_reset_ctrl_rst_sync_reg[1]  of module SDFFRXL <../genus/outputs/delays_AV1.sdf, line 168>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_reset_ctrl_srst_q_reg[0]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 199>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_reset_ctrl_srst_q_reg[1]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 230>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.u_sequencer_core_error_q_reg of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 261>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.u_regs_done_q_reg of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 2684>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.u_regs_error_q_reg of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 2715>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_exp_q_reg[0]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 2746>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_exp_q_reg[1]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 2777>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_exp_q_reg[2]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 2808>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_exp_q_reg[3]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 2839>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_exp_q_reg[4]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 2870>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_exp_q_reg[5]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 2901>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_exp_q_reg[6]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 2932>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_exp_q_reg[7]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 2963>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_exp_q_reg[8]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 2994>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_exp_q_reg[9]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 3025>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_exp_q_reg[10]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 3056>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_exp_q_reg[11]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 3087>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_exp_q_reg[12]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 3118>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_exp_q_reg[13]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 3149>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_exp_q_reg[14]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 3180>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_exp_q_reg[15]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 3211>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_exp_q_reg[16]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 3242>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_exp_q_reg[17]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 3273>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_exp_q_reg[18]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 3304>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_exp_q_reg[19]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 3335>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_exp_q_reg[20]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 3366>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_exp_q_reg[21]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 3397>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_exp_q_reg[22]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 3428>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_exp_q_reg[23]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 3459>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_exp_q_reg[24]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 3490>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_exp_q_reg[25]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 3521>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_exp_q_reg[26]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 3552>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_exp_q_reg[27]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 3583>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_exp_q_reg[28]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 3614>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_exp_q_reg[29]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 3645>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_exp_q_reg[30]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 3676>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_exp_q_reg[31]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 3707>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_ier_q_reg[0]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 3738>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_ier_q_reg[1]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 3769>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_mod_q_reg[0]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 3800>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_mod_q_reg[1]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 3831>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_mod_q_reg[2]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 3862>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_mod_q_reg[3]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 3893>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_mod_q_reg[4]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 3924>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_mod_q_reg[5]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 3955>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_mod_q_reg[6]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 3986>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_mod_q_reg[7]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 4017>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_mod_q_reg[8]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 4048>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_mod_q_reg[9]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 4079>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_mod_q_reg[10]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 4110>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_mod_q_reg[11]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 4141>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_mod_q_reg[12]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 4172>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_mod_q_reg[13]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 4203>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_mod_q_reg[14]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 4234>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_mod_q_reg[15]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 4265>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_mod_q_reg[16]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 4296>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_mod_q_reg[17]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 4327>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_mod_q_reg[18]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 4358>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_mod_q_reg[19]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 4389>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_mod_q_reg[20]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 4420>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_mod_q_reg[21]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 4451>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_mod_q_reg[22]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 4482>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_mod_q_reg[23]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 4513>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_mod_q_reg[24]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 4544>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_mod_q_reg[25]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 4575>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_mod_q_reg[26]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 4606>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_mod_q_reg[27]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 4637>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_mod_q_reg[28]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 4668>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_mod_q_reg[29]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 4699>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_mod_q_reg[30]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 4730>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_mod_q_reg[31]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 4761>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_msg_q_reg[0]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 4792>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_msg_q_reg[1]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 4823>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_msg_q_reg[2]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 4854>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_msg_q_reg[3]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 4885>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_msg_q_reg[4]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 4916>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_msg_q_reg[5]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 4947>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_msg_q_reg[6]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 4978>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_msg_q_reg[7]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 5009>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_msg_q_reg[8]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 5040>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_msg_q_reg[9]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 5071>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_msg_q_reg[10]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 5102>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_msg_q_reg[11]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 5133>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_msg_q_reg[12]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 5164>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_msg_q_reg[13]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 5195>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_msg_q_reg[14]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 5226>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_msg_q_reg[15]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 5257>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_msg_q_reg[16]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 5288>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_msg_q_reg[17]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 5319>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_msg_q_reg[18]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 5350>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_msg_q_reg[19]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 5381>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_msg_q_reg[20]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 5412>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_msg_q_reg[21]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 5443>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_msg_q_reg[22]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 5474>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_msg_q_reg[23]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 5505>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_msg_q_reg[24]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 5536>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_msg_q_reg[25]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 5567>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_msg_q_reg[26]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 5598>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_msg_q_reg[27]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 5629>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_msg_q_reg[28]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 5660>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_msg_q_reg[29]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 5691>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_msg_q_reg[30]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 5722>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_msg_q_reg[31]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 5753>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_result_q_reg[0]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 5784>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_result_q_reg[1]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 5815>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_result_q_reg[2]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 5846>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_result_q_reg[3]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 5877>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_result_q_reg[4]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 5908>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_result_q_reg[5]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 5939>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_result_q_reg[6]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 5970>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_result_q_reg[7]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 6001>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_result_q_reg[8]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 6032>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_result_q_reg[9]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 6063>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_result_q_reg[10]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 6094>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_result_q_reg[11]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 6125>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_result_q_reg[12]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 6156>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_result_q_reg[13]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 6187>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_result_q_reg[14]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 6218>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_result_q_reg[15]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 6249>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_result_q_reg[16]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 6280>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_result_q_reg[17]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 6311>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_result_q_reg[18]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 6342>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_result_q_reg[19]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 6373>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_result_q_reg[20]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 6404>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_result_q_reg[21]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 6435>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_result_q_reg[22]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 6466>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_result_q_reg[23]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 6497>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_result_q_reg[24]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 6528>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_result_q_reg[25]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 6559>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_result_q_reg[26]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 6590>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_result_q_reg[27]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 6621>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_result_q_reg[28]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 6652>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_result_q_reg[29]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 6683>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_result_q_reg[30]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 6714>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_regs_result_q_reg[31]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 6745>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_sequencer_load_idx_reg[0]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 22064>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_sequencer_load_idx_reg[1]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 22095>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_sequencer_state_reg[0]  of module SDFFRHQX1 <../genus/outputs/delays_AV1.sdf, line 22126>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge CK) (0.091)) of instance top_apb_rsa_tb.uut.\u_sequencer_state_reg[1]  of module SDFFRHQX2 <../genus/outputs/delays_AV1.sdf, line 22157>.
+	Annotation completed with 0 Errors and 142 Warnings
+	SDF statistics: 
+		 No. of Pathdelays = 9119    	 No. of Disabled Pathdelays = 0        Annotated = 100.00% (9119/9119) 
+		 No. of Tchecks    = 6092    	 No. of Disabled Tchecks    = 0        Annotated = 72.06% (4390/6092) 
+				        Total(T) 	   Disabled(D) 	    Annotated(A)	  Percentage(A/(T-D))
+		 Path Delays	          9119	             0	              9119	                100.00
+		       $hold	           142	             0	                 0	                  0.00
+		      $width	          1558	             0	                 0	                  0.00
+		   $recovery	           142	             0	               142	                100.00
+		  $setuphold	          4250	             0	              4248	                 99.95
+	Building instance overlay tables: 
+        $display("       M=%h e=%h n=%h -> C=%h  (%0d ciclos)", m, e, n, res, ($time - t0) / CLK_PERIOD);
+                                                                                           |
+xmelab: *W,REALCV (../tb/top_apb_rsa_tb.sv,96|91): Real argument converted to integer for (%d).
+.................... Done
+	Generating native compiled code:
+		worklib.top_apb_rsa_tb:sv <0x376f3b9c>
+			streams:  17, words: 58711
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                      Instances  Unique
+		Modules:                  3,344      87
+		UDPs:                     1,416       4
+		Primitives:              11,136       5
+		Timing outputs:           3,398      19
+		Registers:                  747      50
+		Scalar wires:             4,121       -
+		Expanded wires:              76       3
+		Initial blocks:               7       7
+		Cont. assignments:            1       1
+		Pseudo assignments:           5       -
+		Timing checks:           10,342   1,414
+		Interconnect:            10,185       -
+		Delayed tcheck signals:   2,833   1,416
+		Simulation timescale:       1ps
+	Writing initial simulation snapshot: worklib.top_apb_rsa_tb:sv
+Loading snapshot worklib.top_apb_rsa_tb:sv .................... Done
+SVSEED default: 1
+xcelium> source /home/cadence/XCELIUM2403/tools/xcelium/files/xmsimrc
+xcelium> run
+       M=00000041 e=00000011 n=00000ca1 -> C=00000ae6  (       3184 ciclos)
+       M=0001e240 e=00000000 n=000f4243 -> C=00000001  (        190 ciclos)
+       M=0001e240 e=00000001 n=000f4243 -> C=0001e240  (        190 ciclos)
+       M=00000005 e=00000007 n=00000000 -> C=0001e240  (         16 ciclos)
+       M=12345678 e=00000011 n=f1234567 -> C=90bdd858  (       2224 ciclos)
+       M=3e23b89c e=0000001f n=acc4d08d -> C=1492c4ea  (       4156 ciclos)
+       M=19469c23 e=0000001d n=b8b76a89 -> C=02c02604  (       3880 ciclos)
+       M=5734b283 e=0000001a n=9012928b -> C=887f6a25  (       3466 ciclos)
+RESULTADO: 27 verificacoes ok, 0 erros
+TESTE PASSOU
+Simulation complete via $finish(1) at time 184700 NS + 0
+../tb/top_apb_rsa_tb.sv:146         $finish;
+xcelium> exit
+TOOL:	xrun(64)	24.03-s013: Exiting on Dec 01, 2026 at 13:10:09 -03  (total: 00:00:02)

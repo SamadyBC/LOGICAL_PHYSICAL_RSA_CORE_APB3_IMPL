@@ -1,0 +1,93 @@
+#######################################################
+#                                                     
+#  Innovus Command Logging File                     
+#  Created on Wed Nov 25 14:34:15 2026                
+#                                                     
+#######################################################
+
+#@(#)CDS: Innovus v22.18-s118_1 (64bit) 04/28/2025 11:32 (Linux 3.10.0-693.el7.x86_64)
+#@(#)CDS: NanoRoute 22.18-s118_1 NR250220-2048/22_18-UB (database version 18.20.629) {superthreading v2.20}
+#@(#)CDS: AAE 22.18-s011 (64bit) 04/28/2025 (Linux 3.10.0-693.el7.x86_64)
+#@(#)CDS: CTE 22.18-s039_1 () Feb 18 2025 04:04:55 ( )
+#@(#)CDS: SYNTECH 22.18-s005_1 () Nov 27 2024 22:27:27 ( )
+#@(#)CDS: CPE v22.18-s071
+#@(#)CDS: IQuantus/TQuantus 21.2.2-s369 (64bit) Tue May 7 14:30:42 PDT 2024 (Linux 3.10.0-693.el7.x86_64)
+
+set_global _enable_mmmc_by_default_flow      $CTE::mmmc_default
+suppressMessage ENCEXT-2799
+win
+set enc_check_rename_command_name 1
+restoreDesign db/L08_pre_fix.enc rsa_apb
+restoreDesign db/L08_pre_fix.enc.dat rsa_apb
+zoomBox 38.43150 20.44300 129.49450 129.64100
+zoomBox 48.86500 30.85750 126.26900 123.67600
+zoomBox 57.50250 39.67650 123.29600 118.57250
+zoomBox 77.55700 63.26850 111.90250 104.45350
+zoomBox 88.84050 75.55150 106.76950 97.05100
+zoomBox 94.79050 80.91450 105.80150 94.11850
+zoomBox 98.36500 84.23750 105.12800 92.34750
+zoomBox 101.10100 86.79000 104.63150 91.02350
+zoomBox 102.52900 88.12200 104.37200 90.33200
+zoomBox 103.04450 88.75000 104.17650 90.10750
+zoomBox 103.34000 89.13350 104.03550 89.96750
+pan 0.00000 -14.12450
+zoomBox 103.46600 89.35900 103.96900 89.96200
+zoomBox 103.40800 89.29250 103.99950 90.00200
+setLayerPreference violation -isVisible 1
+violationBrowser -all -no_display_false -displayByLayer
+zoomBox 125.67 96.2 126.675 97.265
+zoomBox 125.67 96.2 126.675 97.265
+zoomBox 125.67 96.2 126.675 97.265
+zoomBox 125.51 96.125 126.575 97.2
+zoomBox 103.27 89.36 104.275 90.425
+zoomBox 125.67 96.2 126.675 97.265
+zoomBox 125.51 96.125 126.575 97.2
+zoomBox 125.67 96.2 126.675 97.265
+zoomBox 125.51 96.125 126.575 97.2
+zoomBox 125.51 96.125 126.575 97.2
+zoomBox 125.67 96.2 126.675 97.265
+zoomBox 125.51 96.125 126.575 97.2
+zoomBox 125.67 96.2 126.675 97.265
+zoomBox 125.51 96.125 126.575 97.2
+editDelete -net {u_rsa_core_rsa_core_mod_blk_t_reg[58]}
+ecoRoute
+zoomBox 103.27 89.36 104.275 90.425
+selectInst FE_PHC122_u_rsa_core_rsa_core_mult_blk_p_reg_54
+fit
+zoomBox 125.67 96.2 126.675 97.265
+zoomBox 103.27 89.36 104.275 90.425
+zoomBox 103.11 89.285 104.175 90.36
+zoomBox 103.27 89.36 104.275 90.425
+zoomBox 125.51 96.125 126.575 97.2
+zoomBox 125.67 96.2 126.675 97.265
+zoomBox 125.51 96.125 126.575 97.2
+zoomBox 103.27 89.36 104.275 90.425
+zoomBox 103.11 89.285 104.175 90.36
+zoomBox 103.27 89.36 104.275 90.425
+zoomBox 125.51 96.125 126.575 97.2
+zoomBox 125.67 96.2 126.675 97.265
+zoomBox 125.51 96.125 126.575 97.2
+zoomBox 103.27 89.36 104.275 90.425
+violationBrowser -all -no_display_false -displayByLayer
+violationBrowserClose
+saveDesign db/L08_pos_fix.enc.dat
+verifyConnectivity -type regular -geomConnect -error 1000 -warning 50
+verifyConnectivity -nets {VDD VSS} -type all -error 1000 -warning 50
+verify_drc
+setLayerPreference violation -isVisible 1
+violationBrowser -all -no_display_false -displayByLayer
+timeDesign -postRoute > L08_setup_timing.txt
+timeDesign -postRoute -hold > L08_hold_timing.txt
+timeDesign -expandedViews -postRoute > L08_setup_timing_views.txt
+timeDesign -expandedViews -postRoute -hold > L08_hold_timing_views.txt
+violationBrowser -all -no_display_false -displayByLayer
+timeDesign -postRoute -expandedViews -outDir rpt/L08_setup
+timeDesign -postRoute -hold -expandedViews -outDir rpt/L08_hold
+saveDesign db/L08_final.enc
+optDesign -postRoute
+violationBrowser -all -no_display_false -displayByLayer
+violationBrowserClose
+timeDesign -postRoute -hold -expandedViews -outDir rpt/L08_hold_pos_opt
+optDesign -postRoute -hold
+timeDesign -postRoute -hold -expandedViews -outDir rpt/L08_hold_pos_opt
+fit

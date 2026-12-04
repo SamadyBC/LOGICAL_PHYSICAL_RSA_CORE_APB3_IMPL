@@ -1,0 +1,36 @@
+#######################################################
+#                                                     
+#  Innovus Command Logging File                     
+#  Created on Wed Nov 25 17:28:26 2026                
+#                                                     
+#######################################################
+
+#@(#)CDS: Innovus v22.18-s118_1 (64bit) 04/28/2025 11:32 (Linux 3.10.0-693.el7.x86_64)
+#@(#)CDS: NanoRoute 22.18-s118_1 NR250220-2048/22_18-UB (database version 18.20.629) {superthreading v2.20}
+#@(#)CDS: AAE 22.18-s011 (64bit) 04/28/2025 (Linux 3.10.0-693.el7.x86_64)
+#@(#)CDS: CTE 22.18-s039_1 () Feb 18 2025 04:04:55 ( )
+#@(#)CDS: SYNTECH 22.18-s005_1 () Nov 27 2024 22:27:27 ( )
+#@(#)CDS: CPE v22.18-s071
+#@(#)CDS: IQuantus/TQuantus 21.2.2-s369 (64bit) Tue May 7 14:30:42 PDT 2024 (Linux 3.10.0-693.el7.x86_64)
+
+set_global _enable_mmmc_by_default_flow      $CTE::mmmc_default
+suppressMessage ENCEXT-2799
+win
+set enc_check_rename_command_name 1
+restoreDesign db/L08_final.enc.data rsa_apb
+restoreDesign db/L08_final.enc.dt rsa_apb
+restoreDesign db/L08_final.enc.dt rsa_apb
+restoreDesign db/L08_final.enc.dt
+restoreDesign db/L08_final.enc
+restoreDesign db/L08_pos_fix.enc.dat
+restoreDesign db/L08_pos_fix.enc.dat rsa_apb
+restoreDesign db/L07_route.enc.dt
+uiSetTool copy
+win off
+restoreDesign db/L08_final.enc.dat
+saveDesign outputs/innovus_db/rsa_apb_placed.tcl
+defOut outputs/def/rsa_apb.def
+saveNetlist outputs/rsa_apb_postroute.v
+write_sdf -view AV1 outputs/${TOPO}_postroute_AV1.sdf
+saveNetlist -includePowerGround -excludeLeafCell outputs/rsa_apb_lvs.v
+streamOut outputs/gds/rsa_apb.gds -mapFile ../map/innovus2gds.layerMap -libName DesignLib -units 2000 -mode ALL -merge ../../gpdk045_workspace/gsclib045_all_v4.4/gsclib045/gds/gsclib045.gds

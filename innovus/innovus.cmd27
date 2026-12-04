@@ -1,0 +1,68 @@
+#######################################################
+#                                                     
+#  Innovus Command Logging File                     
+#  Created on Mon Nov 30 16:56:28 2026                
+#                                                     
+#######################################################
+
+#@(#)CDS: Innovus v22.18-s118_1 (64bit) 04/28/2025 11:32 (Linux 3.10.0-693.el7.x86_64)
+#@(#)CDS: NanoRoute 22.18-s118_1 NR250220-2048/22_18-UB (database version 18.20.629) {superthreading v2.20}
+#@(#)CDS: AAE 22.18-s011 (64bit) 04/28/2025 (Linux 3.10.0-693.el7.x86_64)
+#@(#)CDS: CTE 22.18-s039_1 () Feb 18 2025 04:04:55 ( )
+#@(#)CDS: SYNTECH 22.18-s005_1 () Nov 27 2024 22:27:27 ( )
+#@(#)CDS: CPE v22.18-s071
+#@(#)CDS: IQuantus/TQuantus 21.2.2-s369 (64bit) Tue May 7 14:30:42 PDT 2024 (Linux 3.10.0-693.el7.x86_64)
+
+set_global _enable_mmmc_by_default_flow      $CTE::mmmc_default
+suppressMessage ENCEXT-2799
+win
+set enc_check_rename_command_name 1
+restoreDesign db/L07_route_optmized.enc.dat rsa_apb
+addFiller -cell { FILL1 FILL2 FILL4 FILL8 FILL16 FILL32 FILL64 } -prefix FILL
+ecoRoute -target
+verifyConnectivity -type regular -geomConnect -error 1000 -warning 50
+verifyConnectivity -nets {VDD VSS} -type all -error 1000 -warning 50
+verify_drc
+setLayerPreference violation -isVisible 1
+violationBrowser -all -no_display_false -displayByLayer
+violationBrowser -all -no_display_false -displayByLayer
+zoomBox 12.07 116.72 13.075 117.785
+zoomBox 11.91 116.645 12.975 117.72
+zoomBox 125.67 96.2 126.675 97.265
+zoomBox 103.27 89.36 104.275 90.425
+zoomBox 125.67 96.2 126.675 97.265
+zoomBox 125.67 96.2 126.675 97.265
+zoomBox 125.67 96.2 126.675 97.265
+getNanoRouteMode -routeStrictlyHonorNonDefaultRule -quiet
+getDesignMode -topRoutingLayer -quiet
+getDesignMode -bottomRoutingLayer -quiet
+editDelete -net {u_rsa_core_rsa_core_mod_blk_t_reg[58]}
+zoomBox 103.27 89.36 104.275 90.425
+zoomBox 103.27 89.36 104.275 90.425
+zoomBox 103.27 89.36 104.275 90.425
+getNanoRouteMode -routeStrictlyHonorNonDefaultRule -quiet
+getDesignMode -topRoutingLayer -quiet
+getDesignMode -bottomRoutingLayer -quiet
+selectMarker 103.6100 89.7850 103.6750 89.8600 1 1 105
+deselectAll
+select_obj {u_rsa_core_rsa_core_mult_blk_p_reg[54]}
+select_obj FE_PHC122_u_rsa_core_rsa_core_mult_blk_p_reg_54
+zoomBox 103.27 89.36 104.275 90.425
+editDelete -net FE_PHC122_u_rsa_core_rsa_core_mult_blk_p_reg_54
+deselectAll
+selectInst FE_PHC122_u_rsa_core_rsa_core_mult_blk_p_reg_54
+deselectAll
+select_obj FE_PHN209_result_2
+select_obj FE_PHC721_result_2
+zoomBox 11.91 116.645 12.975 117.72
+editDelete -net FE_PHC721_result_2
+ecoRoute
+violationBrowser -all -no_display_false -displayByLayer
+violationBrowser -all -no_display_false -displayByLayer
+saveDesign db/L08_final_fix_optmized.enc
+saveDesign outputs/innovus_db/rsa_apb_placed.tcl
+defOut outputs/def/rsa_apb.def
+saveNetlist outputs/rsa_apb_postroute.v
+write_sdf -view AV1 outputs/${TOPO}_postroute_AV1.sdf
+saveNetlist -includePowerGround -excludeLeafCell outputs/rsa_apb_lvs.v
+streamOut outputs/gds/rsa_apb.gds -mapFile ../map/innovus2gds.layerMap -libName DesignLib -units 2000 -mode ALL -merge ../../gpdk045_workspace/gsclib045_all_v4.4/gsclib045/gds/gsclib045.gds

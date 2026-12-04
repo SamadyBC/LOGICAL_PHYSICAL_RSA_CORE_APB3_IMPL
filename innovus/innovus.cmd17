@@ -1,0 +1,106 @@
+#######################################################
+#                                                     
+#  Innovus Command Logging File                     
+#  Created on Wed Nov 25 13:52:02 2026                
+#                                                     
+#######################################################
+
+#@(#)CDS: Innovus v22.18-s118_1 (64bit) 04/28/2025 11:32 (Linux 3.10.0-693.el7.x86_64)
+#@(#)CDS: NanoRoute 22.18-s118_1 NR250220-2048/22_18-UB (database version 18.20.629) {superthreading v2.20}
+#@(#)CDS: AAE 22.18-s011 (64bit) 04/28/2025 (Linux 3.10.0-693.el7.x86_64)
+#@(#)CDS: CTE 22.18-s039_1 () Feb 18 2025 04:04:55 ( )
+#@(#)CDS: SYNTECH 22.18-s005_1 () Nov 27 2024 22:27:27 ( )
+#@(#)CDS: CPE v22.18-s071
+#@(#)CDS: IQuantus/TQuantus 21.2.2-s369 (64bit) Tue May 7 14:30:42 PDT 2024 (Linux 3.10.0-693.el7.x86_64)
+
+set_global _enable_mmmc_by_default_flow      $CTE::mmmc_default
+suppressMessage ENCEXT-2799
+win
+set enc_check_rename_command_name 1
+restoreDesign db/L07_route.enc.dat rsa_apb
+addFiller -cell { FILL1 FILL2 FILL4 FILL8 FILL16 FILL32 FILL64 } -prefix FILL
+ecoRoute -target
+verifyConnectivity -type regular -geomConnect -error 1000 -warning 50
+verifyConnectivity -nets {VDD VSS} -type all -error 1000 -warning 50
+verify_drc
+setLayerPreference violation -isVisible 1
+violationBrowser -all -no_display_false -displayByLayer
+{loadViolationReport -type Assura -filename ../../../../Aula9/rsa_apb.geom.rpt.old }
+violationBrowser -all -no_display_false -displayByLayer
+{loadViolationReport -type Assura -filename rsa_apb.geom.rpt.old }
+violationBrowser -all -no_display_false -displayByLayer
+{loadViolationReport -type Assura -filename rsa_apb.geom.rpt.old }
+violationBrowser -all -no_display_false -displayByLayer
+{loadViolationReport -type Assura -filename rsa_apb.geom.rpt.old }
+violationBrowser -all -no_display_false -displayByLayer
+{loadViolationReport -type Assura -filename rsa_apb.geom.rpt.old }
+violationBrowser -all -no_display_false -displayByLayer
+violationBrowser -all -no_display_false -displayByLayer
+zoomBox 103.27 89.36 104.275 90.425
+zoomBox 103.11 89.285 104.175 90.36
+zoomBox 103.27 89.36 104.275 90.425
+zoomBox 125.51 96.125 126.575 97.2
+zoomBox 125.67 96.2 126.675 97.265
+zoomBox 103.11 89.285 104.175 90.36
+zoomBox 103.36950 89.47050 103.92550 90.13700
+zoomBox 103.51250 89.62050 103.80300 89.96900
+zoomBox 103.38050 89.44300 103.93800 90.11150
+zoomBox 125.67 96.2 126.675 97.265
+selectWire 126.0600 96.6200 126.1800 96.7000 2 {u_rsa_core_rsa_core_mod_blk_t_reg[58]}
+zoomBox 123.51 94.125 128.575 99.2
+zoomBox 123.67 94.2 128.675 99.265
+zoomBox 123.51 94.125 128.575 99.2
+zoomBox 101.27 87.36 106.275 92.425
+zoomBox 124.51 95.125 127.575 98.2
+zoomBox 124.67 95.2 127.675 98.265
+zoomBox 102.27 88.36 105.275 91.425
+zoomBox 102.11 88.285 105.175 91.36
+zoomBox 124.67 95.2 127.675 98.265
+zoomBox 124.51 95.125 127.575 98.2
+zoomBox 102.27 88.36 105.275 91.425
+zoomBox 101.11 87.285 106.175 92.36
+zoomBox 101.27 87.36 106.275 92.425
+zoomBox 101.11 87.285 106.175 92.36
+zoomBox 101.27 87.36 106.275 92.425
+zoomBox 102.11 88.285 105.175 91.36
+zoomBox 102.27 88.36 105.275 91.425
+zoomBox 124.67 95.2 127.675 98.265
+zoomBox 124.51 95.125 127.575 98.2
+zoomBox 124.67 95.2 127.675 98.265
+zoomBox 124.51 95.125 127.575 98.2
+zoomBox 124.98900 95.28400 127.20350 97.93950
+zoomBox 125.33450 95.61550 126.93500 97.53450
+zoomBox 102.27 88.36 105.275 91.425
+zoomBox 102.11 88.285 105.175 91.36
+setLayerPreference node_layer -isVisible 0
+setLayerPreference Metal1 -isVisible 1
+setLayerPreference Via1 -isVisible 1
+setLayerPreference Metal2 -isVisible 1
+setLayerPreference Via2 -isVisible 1
+zoomBox 102.11 88.285 105.175 91.36
+zoomBox 103.01000 88.80500 104.61050 90.72450
+zoomBox 103.27750 89.16100 104.26100 90.34050
+zoomBox 103.42900 89.37900 104.03300 90.10350
+zoomBox 103.52100 89.51250 103.89250 89.95800
+deselectAll
+selectMarker 103.7700 89.8600 103.7750 89.9250 1 1 105
+deselectAll
+selectMarker 103.7700 89.8600 103.7750 89.9250 1 1 105
+deselectAll
+selectMarker 103.7700 89.8600 103.7750 89.9250 1 1 105
+zoomBox 102.27 88.36 105.275 91.425
+zoomBox 102.11 88.285 105.175 91.36
+zoomBox 102.27 88.36 105.275 91.425
+zoomBox 102.11 88.285 105.175 91.36
+zoomBox 102.27 88.36 105.275 91.425
+zoomBox 102.11 88.285 105.175 91.36
+zoomBox 102.33350 88.19600 104.93900 91.32050
+zoomBox 102.98550 88.92050 104.34550 90.55150
+zoomBox 103.34550 89.39300 103.94950 90.11750
+deselectAll
+selectMarker 103.6100 89.7850 103.6750 89.8600 1 1 105
+deselectAll
+selectMarker 103.6100 89.7850 103.6750 89.8600 1 1 105
+saveDesign db/L08_pre_fix.enc
+verify_drc
+violationBrowser -all -no_display_false -displayByLayer

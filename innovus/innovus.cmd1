@@ -1,0 +1,133 @@
+#######################################################
+#                                                     
+#  Innovus Command Logging File                     
+#  Created on Tue Nov 24 09:42:38 2026                
+#                                                     
+#######################################################
+
+#@(#)CDS: Innovus v22.18-s118_1 (64bit) 04/28/2025 11:32 (Linux 3.10.0-693.el7.x86_64)
+#@(#)CDS: NanoRoute 22.18-s118_1 NR250220-2048/22_18-UB (database version 18.20.629) {superthreading v2.20}
+#@(#)CDS: AAE 22.18-s011 (64bit) 04/28/2025 (Linux 3.10.0-693.el7.x86_64)
+#@(#)CDS: CTE 22.18-s039_1 () Feb 18 2025 04:04:55 ( )
+#@(#)CDS: SYNTECH 22.18-s005_1 () Nov 27 2024 22:27:27 ( )
+#@(#)CDS: CPE v22.18-s071
+#@(#)CDS: IQuantus/TQuantus 21.2.2-s369 (64bit) Tue May 7 14:30:42 PDT 2024 (Linux 3.10.0-693.el7.x86_64)
+
+set_global _enable_mmmc_by_default_flow      $CTE::mmmc_default
+suppressMessage ENCEXT-2799
+win
+set enc_check_rename_command_name 1
+restoreDesign db/L06_cts.enc.dat rsa-apb
+restoreDesign db/L06_cts.enc.dat rsa_apb
+setLayerPreference node_layer -isVisible 0
+setLayerPreference Metal2 -isVisible 1
+setLayerPreference node_track -isVisible 1
+setLayerPreference node_track -isVisible 0
+setLayerPreference trackObj -isVisible 1
+zoomBox 15.50950 9.73850 270.29400 138.89250
+zoomBox 46.11200 26.81050 202.58200 106.12750
+zoomBox 64.37350 37.66600 160.46650 86.37700
+zoomBox 75.63250 44.42150 134.64650 74.33650
+zoomBox 78.21950 46.13500 128.38150 71.56300
+zoomBox 83.80650 49.61500 114.61250 65.23100
+zoomBox 86.27350 51.15650 108.53150 62.43950
+zoomBox 88.75650 52.72200 102.42600 59.65150
+ctd_win -side none -id ctd_window
+setLayerPreference gcell -isVisible 1
+zoomBox 88.75600 49.25700 102.42600 56.18650
+zoomBox 88.75600 46.48500 102.42600 53.41450
+zoomBox 88.75600 43.02000 102.42600 49.94950
+zoomBox 88.75600 40.24800 102.42600 47.17750
+zoomBox 88.75600 36.78300 102.42600 43.71250
+zoomBox 88.75600 34.01100 102.42600 40.94050
+zoomBox 88.75600 33.31800 102.42600 40.24750
+zoomBox 88.75600 32.62500 102.42600 39.55450
+zoomBox 88.75600 30.54600 102.42600 37.47550
+zoomBox 77.05650 27.43850 107.86850 43.05750
+zoomBox 69.62000 24.74850 112.26600 46.36650
+zoomBox 52.78150 18.65800 122.22350 53.85900
+zoomBox 25.33700 8.81800 138.41200 66.13750
+zoomBox -19.35200 -7.20350 164.77250 86.13200
+fit
+setLayerPreference gcell -color yellow
+zoomBox 4.20150 23.53300 155.30950 100.13200
+zoomBox 46.66700 39.25550 125.54700 79.24100
+zoomBox 68.06450 47.34700 109.24100 68.22000
+zoomBox 79.22400 51.58350 100.71950 62.48000
+zoomBox 83.86700 53.56000 97.06850 60.25200
+pan 1.86550 -30.96600
+zoomBox 85.73250 52.23200 98.93400 58.92400
+zoomBox 85.73250 50.89400 98.93400 57.58600
+zoomBox 83.93100 50.73700 99.46200 58.61000
+zoomBox 81.91850 50.45650 100.19050 59.71900
+zoomBox 79.55200 50.11500 101.04950 61.01250
+zoomBox 73.49950 49.24100 103.25400 64.32400
+zoomBox 64.75800 46.78050 105.94150 67.65700
+zoomBox 59.19050 45.01500 107.64150 69.57550
+pan 0.55400 -7.47450
+zoomBox 65.19850 54.48650 106.38200 75.36300
+zoomBox 69.84550 56.84550 104.85150 74.59050
+zoomBox 80.05500 61.97400 101.55400 72.87200
+selectWire 96.2600 69.4050 96.9400 69.4850 2 CTS_6
+setLayerPreference Metal2 -isVisible 0
+setLayerPreference Metal2 -isVisible 1
+setLayerPreference Metal2 -isVisible 0
+setLayerPreference Metal2 -isVisible 1
+deselectAll
+selectWire 96.2600 69.4050 96.9400 69.4850 2 CTS_6
+zoomBox 69.77400 59.07050 104.78200 76.81650
+zoomBox 77.15150 61.17600 102.44550 73.99800
+zoomBox 80.03250 61.99950 101.53300 72.89850
+zoomBox 82.48200 62.71900 100.75750 71.98300
+deselectAll
+selectWire 96.2600 70.3550 96.3400 70.6250 2 {u_rsa_core_rsa_core_mult_blk_p_reg[53]}
+deselectAll
+selectWire 96.2600 69.4050 96.9400 69.4850 2 CTS_6
+deselectAll
+selectWire 95.4600 32.9250 95.5400 96.8450 2 FE_OFN88_n_1949
+deselectAll
+selectWire 95.4600 32.9250 95.5400 96.8450 2 FE_OFN88_n_1949
+zoomBox 80.21100 62.12950 101.71150 73.02850
+zoomBox 77.53900 61.43800 102.83400 74.26050
+zoomBox 70.69750 59.62100 105.70850 77.36850
+deselectAll
+selectWire 96.2600 67.3150 96.3400 69.4850 2 CTS_6
+zoomBox 77.81900 62.37850 103.11450 75.20100
+zoomBox 84.97350 65.14850 100.50850 73.02350
+deselectAll
+selectWire 96.2600 69.4050 96.3400 70.8150 2 CTS_6
+zoomBox 78.91950 63.61200 104.21550 76.43500
+zoomBox 76.12200 62.90850 105.88250 77.99450
+zoomBox 59.03000 58.61450 116.04250 87.51500
+zoomBox 52.72000 57.02950 119.79350 91.03000
+zoomBox 14.05750 47.21600 142.55150 112.35150
+zoomBox 52.72550 57.08400 119.80100 91.08550
+zoomBox 69.01650 61.25950 110.20900 82.14050
+zoomBox 81.40050 64.42000 102.90400 75.32050
+deselectAll
+selectInst {u_rsa_core_rsa_core_mult_blk_p_reg_reg[13]}
+deselectAll
+selectInst u_rsa_core_rsa_core_mult_blk_add_825_21_g2058
+deselectAll
+selectInst g31830__1881
+setLayerPreference CoreSiteDouble -isVisible 1
+setLayerPreference CoreSiteDouble -isVisible 0
+setLayerPreference CoreSite -isVisible 1
+setLayerPreference CoreSite -isVisible 0
+setLayerPreference CoreSite -isVisible 1
+setLayerPreference CoreSite -isVisible 0
+setLayerPreference CoreSite -isVisible 1
+setLayerPreference CoreSite -isVisible 0
+setLayerPreference CoreSiteDouble -isVisible 1
+setLayerPreference CoreSiteDouble -isVisible 0
+setLayerPreference CoreSiteDouble -isVisible 1
+setLayerPreference CoreSiteDouble -isVisible 0
+setLayerPreference CoreSite -isVisible 1
+setLayerPreference CoreSite -isVisible 0
+setLayerPreference CoreSite -isVisible 1
+setLayerPreference CoreSite -isVisible 0
+fit
+zoomBox -52.92550 3.14750 193.12950 127.87650
+zoomBox -32.17450 11.49200 176.97250 117.51200
+deselectAll
+zoomBox -81.51600 -8.60350 207.96200 138.13750

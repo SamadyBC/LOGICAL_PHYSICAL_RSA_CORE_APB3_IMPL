@@ -1,0 +1,95 @@
+#######################################################
+#                                                     
+#  Innovus Command Logging File                     
+#  Created on Mon Nov 23 11:15:35 2026                
+#                                                     
+#######################################################
+
+#@(#)CDS: Innovus v22.18-s118_1 (64bit) 04/28/2025 11:32 (Linux 3.10.0-693.el7.x86_64)
+#@(#)CDS: NanoRoute 22.18-s118_1 NR250220-2048/22_18-UB (database version 18.20.629) {superthreading v2.20}
+#@(#)CDS: AAE 22.18-s011 (64bit) 04/28/2025 (Linux 3.10.0-693.el7.x86_64)
+#@(#)CDS: CTE 22.18-s039_1 () Feb 18 2025 04:04:55 ( )
+#@(#)CDS: SYNTECH 22.18-s005_1 () Nov 27 2024 22:27:27 ( )
+#@(#)CDS: CPE v22.18-s071
+#@(#)CDS: IQuantus/TQuantus 21.2.2-s369 (64bit) Tue May 7 14:30:42 PDT 2024 (Linux 3.10.0-693.el7.x86_64)
+
+set_global _enable_mmmc_by_default_flow      $CTE::mmmc_default
+suppressMessage ENCEXT-2799
+win
+set enc_check_rename_command_name 1
+restoreDesign db/L05_place.enc.dat rsa_apb
+zoomBox -32.29550 -33.35100 143.08400 176.95500
+zoomBox -52.59100 -64.38850 153.73800 183.03050
+zoomBox 1.08250 1.56200 127.79450 153.50850
+zoomBox -14.88500 -13.00600 134.18800 165.75450
+zoomBox -14.88500 58.49800 134.18800 237.25850
+zoomBox -14.88500 76.37400 134.18800 255.13450
+zoomBox -70.10550 30.12050 172.63550 321.20250
+zoomBox -161.87950 -52.10700 233.38400 421.87200
+zoomBox -51.04100 31.74350 155.28950 279.16400
+zoomBox 25.18900 89.86350 103.00700 183.17850
+zoomBox 48.89650 112.26000 83.42550 153.66550
+zoomBox 60.12350 125.11400 73.14700 140.73100
+zoomBox 64.60050 130.14650 69.51250 136.03650
+zoomBox 66.15650 131.96500 68.33600 134.57850
+zoomBox 66.83700 132.76150 67.80450 133.92150
+zoomBox 65.81150 131.30750 68.83100 134.92850
+zoomBox 62.47850 126.95850 71.90000 138.25600
+zoomBox 54.26500 116.52250 79.24800 146.48100
+zoomBox 34.03600 95.73700 90.34250 163.25650
+zoomBox -22.96000 51.08250 126.33450 230.10850
+fit
+zoomBox 40.02900 -10.38150 95.95300 56.67950
+zoomBox 55.78300 -6.39900 80.59700 23.35650
+zoomBox 62.32150 -3.93600 73.33200 9.26750
+zoomBox 65.34350 -1.97600 68.87350 2.25700
+zoomBox 66.37000 -0.91150 67.93650 0.96700
+zoomBox 66.73750 -0.53200 67.70000 0.62200
+fit
+ctd_win
+gui_select -next -point {-99.547 -15.4555}
+ctd_win
+create_ccopt_clock_tree_spec
+ctd_win -side none -id ctd_window
+add_ndr -name CTS_2W1S -width_multiplier {Metal1:Metal4 2.0}
+create_route_type -name top_rule -non_default_rule CTS_2W1S -top_preferred_layer Metal4 -bottom_preferred_layer Metal4
+create_route_type -name trunk_rule -non_default_rule CTS_2W1S -top_preferred_layer Metal4 -bottom_preferred_layer Metal3
+set_ccopt_property -net_type trunk route_type trunk_rule
+set_ccopt_property -net_type top route_type top_rule
+set_ccopt_property routing_top_min_fanout 10000
+set_ccopt_property update_io_latency false
+optDesign -preCTS
+ccopt_design
+clock_opt_design -cts
+panPage 0 1
+panPage 0 -1
+ctd_win
+report_ccopt_skew_groups > report-skew-groups.rpt
+report_ccopt_clock_trees > report-clock-trees.rpt
+timeDesign -postCTS > setup-timing-report.rpt
+timeDesign -postCTS -hold > hold-timing-report.rpt
+saveDesign db/L06_cts.enc
+report_timing -early -view AV1 > whp-av1.rpt
+report_timing -early -view AV2 > whp-av2.rpt
+report_timing -early -view AV3 > whp-av3.rpt
+report_timing -early -view AV4 > whp-av4.rpt
+timeDesign -postCTS -hold -expandedViews -outDir timingReports/L06_hold
+report_timing -early -view $v -path_type full_clock > rpt_L06_hold_worst_$v.txt
+report_timing -early -view $v -from [all_registers] -to [all_registers] -path_type full_clock > rpt_L06_hold_r2r_$v.txt
+report_timing -early -view $v -path_type full_clock > rpt_L06_hold_worst_$v.txt
+report_timing -early -view $v -from [all_registers] -to [all_registers] -path_type full_clock > rpt_L06_hold_r2r_$v.txt
+report_timing -early -view $v -path_type full_clock > rpt_L06_hold_worst_$v.txt
+report_timing -early -view $v -from [all_registers] -to [all_registers] -path_type full_clock > rpt_L06_hold_r2r_$v.txt
+report_timing -early -view $v -path_type full_clock > rpt_L06_hold_worst_$v.txt
+report_timing -early -view $v -from [all_registers] -to [all_registers] -path_type full_clock > rpt_L06_hold_r2r_$v.txt
+report_timing -early -view AV2 -path_type full_clock > rpt_L06_hold_worst.txt
+report_timing -early -view AV1 -path_type full_clock > rpt_L06_av1_hold_worst.txt
+report_timing -early -view AV3 -path_type full_clock > rpt_L06_av3_hold_worst.txt
+report_timing -early -view AV4 -path_type full_clock > rpt_L06_av4_hold_worst.txt
+report_timing -early -view AV1 -path_group reg2reg -path_type full_clock > rpt_L06_av1_hold_r2r.txt
+report_path_groups
+report_timing -early -view $v -max_paths 2000 -max_slack 0 -path_type full_clock > rpt_L06_hold_$v.txt
+report_timing -early -view $v -max_paths 2000 -max_slack 0 -path_type full_clock > rpt_L06_hold_$v.txt
+report_timing -early -view $v -max_paths 2000 -max_slack 0 -path_type full_clock > rpt_L06_hold_$v.txt
+report_timing -early -view $v -max_paths 2000 -max_slack 0 -path_type full_clock > rpt_L06_hold_$v.txt
+optDesign -postCTS -hold

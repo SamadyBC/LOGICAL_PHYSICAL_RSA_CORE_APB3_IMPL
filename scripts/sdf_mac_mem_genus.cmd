@@ -1,0 +1,1 @@
+../../ilf_fluxo/scripts/sdf_mac_mem_genus.cmd

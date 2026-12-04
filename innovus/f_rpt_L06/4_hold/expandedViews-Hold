@@ -1,0 +1,74 @@
+*** timeDesign #5 [begin] () : totSession cpu/real = 0:10:19.2/2:32:37.4 (0.1), mem = 3213.4M
+Start to check current routing status for nets...
+All nets are already routed correctly.
+End to check current routing status for nets (mem=3213.4M)
+OPTC: user 20.0
+Starting delay calculation for Hold views
+AAE_INFO: opIsDesignInPostRouteState() is 0
+#################################################################################
+# Design Stage: PreRoute
+# Design Name: rsa_apb
+# Design Mode: 90nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: No SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Calculate delays in Single mode...
+Calculate delays in Single mode...
+Calculate delays in Single mode...
+Calculate delays in Single mode...
+Start delay calculation (fullDC) (1 T). (MEM=3223.18)
+Total number of fetched objects 4274
+AAE_INFO: Total number of nets for which stage creation was skipped for all views 0
+Total number of fetched objects 4274
+AAE_INFO: Total number of nets for which stage creation was skipped for all views 0
+End delay calculation. (MEM=3223.18 CPU=0:00:00.4 REAL=0:00:01.0)
+End delay calculation (fullDC). (MEM=3223.18 CPU=0:00:00.6 REAL=0:00:01.0)
+*** Done Building Timing Graph (cpu=0:00:00.9 real=0:00:01.0 totSessionCpu=0:10:20 mem=3223.2M)
+
+------------------------------------------------------------------
+          timeDesign Summary
+------------------------------------------------------------------
+
+Hold views included:
+ AV1 AV2 AV3 AV4 
+
++--------------------+---------+---------+---------+
+|     Hold mode      |   all   | reg2reg | default |
++--------------------+---------+---------+---------+
+|           WNS (ns):| -0.000  | -0.000  |  0.021  |
+|           TNS (ns):| -0.000  |  0.000  |  0.000  |
+|    Violating Paths:|    5    |    5    |    0    |
+|          All Paths:|  2300   |  1414   |  1022   |
++--------------------+---------+---------+---------+
+|AV1                 |  0.281  |  0.281  |  0.355  |
+|                    |  0.000  |  0.000  |  0.000  |
+|                    |    0    |    0    |    0    |
+|                    |  2300   |  1414   |  1022   |
++--------------------+---------+---------+---------+
+|AV2                 | -0.000  | -0.000  |  0.021  |
+|                    | -0.000  |  0.000  |  0.000  |
+|                    |    5    |    5    |    0    |
+|                    |  2300   |  1414   |  1022   |
++--------------------+---------+---------+---------+
+|AV3                 |  0.281  |  0.281  |  0.355  |
+|                    |  0.000  |  0.000  |  0.000  |
+|                    |    0    |    0    |    0    |
+|                    |  2300   |  1414   |  1022   |
++--------------------+---------+---------+---------+
+|AV4                 | -0.000  | -0.000  |  0.021  |
+|                    | -0.000  |  0.000  |  0.000  |
+|                    |    5    |    5    |    0    |
+|                    |  2300   |  1414   |  1022   |
++--------------------+---------+---------+---------+
+
+Density: 82.171%
+Routing Overflow: 0.00% H and 0.00% V
+------------------------------------------------------------------
+Reported timing to dir f_rpt_L06/4_hold
+Total CPU time: 1.35 sec
+Total Real time: 1.0 sec
+Total Memory Usage: 3213.386719 Mbytes
+*** timeDesign #5 [finish] () : cpu/real = 0:00:01.4/0:00:01.4 (1.0), totSession cpu/real = 0:10:20.5/2:32:38.7 (0.1), mem = 3213.4M
+0
+

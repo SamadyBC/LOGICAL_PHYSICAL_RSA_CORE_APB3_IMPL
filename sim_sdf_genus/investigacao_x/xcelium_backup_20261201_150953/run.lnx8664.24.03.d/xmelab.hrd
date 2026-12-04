@@ -1,0 +1,13 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
+-timescale
+1ns/1ps
+
+top_apb_rsa_tb
+-ACCESS
++r
+-MAXDELAYS
+-SDF_CMD_FILE
+../scripts/sdf_rsa_genus.cmd

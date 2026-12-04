@@ -1,0 +1,89 @@
+#######################################################
+#                                                     
+#  Innovus Command Logging File                     
+#  Created on Wed Nov 18 15:25:40 2026                
+#                                                     
+#######################################################
+
+#@(#)CDS: Innovus v22.18-s118_1 (64bit) 04/28/2025 11:32 (Linux 3.10.0-693.el7.x86_64)
+#@(#)CDS: NanoRoute 22.18-s118_1 NR250220-2048/22_18-UB (database version 18.20.629) {superthreading v2.20}
+#@(#)CDS: AAE 22.18-s011 (64bit) 04/28/2025 (Linux 3.10.0-693.el7.x86_64)
+#@(#)CDS: CTE 22.18-s039_1 () Feb 18 2025 04:04:55 ( )
+#@(#)CDS: SYNTECH 22.18-s005_1 () Nov 27 2024 22:27:27 ( )
+#@(#)CDS: CPE v22.18-s071
+#@(#)CDS: IQuantus/TQuantus 21.2.2-s369 (64bit) Tue May 7 14:30:42 PDT 2024 (Linux 3.10.0-693.el7.x86_64)
+
+set_global _enable_mmmc_by_default_flow      $CTE::mmmc_default
+suppressMessage ENCEXT-2799
+win
+set enc_check_rename_command_name 1
+set init_pwr_net VDD
+set init_gnd_net VSS
+set init_mmmc_file genus_db/cmn/rsa_apb.mmmc.tcl
+set init_lef_file {../../gpdk045_workspace/gsclib045_all_v4.4/gsclib045/lef/gsclib045_tech.lef ../../gpdk045_workspace/gsclib045_all_v4.4/gsclib045/lef/gsclib045_macro.lef}
+set init_verilog ../genus/outputs/rsa_apb_netlist.v
+set init_top_cell rsa_apb
+init_design
+set init_pwr_net VDD
+set init_gnd_net VSS
+set init_mmmc_file genus_db/cmn/rsa_apb.mmmc.tcl
+set init_lef_file {../../gpdk045_workspace/gsclib045_all_v4.4/gsclib045/lef/gsclib045_tech.lef ../../gpdk045_workspace/gsclib045_all_v4.4/gsclib045/lef/gsclib045_macro.lef}
+set init_verilog ../genus/outputs/rsa_apb_netlist.v
+set init_top_cell rsa_apb
+init_design
+checkFPlan -reportUtil
+report_clocks
+globalNetConnect VDD -type pgpin -pin VDD
+globalNetConnect VSS -type pgpin -pin VSS
+defIn ../genus/outputs/scan_chain.def
+floorPlan -adjustToSite -su 1.0 0.7 5.0 5.0 5.0 5.0
+zoomBox -13.32500 -33.24200 137.95950 102.19000
+zoomBox -13.32500 -46.78500 137.95950 88.64700
+zoomBox -13.32500 -19.69900 137.95950 115.73300
+checkFPlan -reportUtil
+zoomBox -30.76450 -36.38700 159.66450 191.96550
+editPin -side Left -layer Metal3 -spreadType center -spacing 1.0 -pin {PCLK PRESETn PSEL PENABLE PWRITE PADDR[*] PWDATA[*] PRDATA[*] PREADY PSLVERR irq scan_en scanin scanout}
+panPage 0 1
+zoomBox -39.99300 -10.19450 324.81000 427.25750
+zoomBox -58.66350 -47.11500 446.25400 558.35500
+fit
+defOut -floorplan outputs/def/rsa_apb_floorplan.def
+saveDesign db/L03_floorplan.enc
+zoomBox -6.74000 48.91900 141.54000 226.72850
+zoomBox -6.74000 -4.42400 141.54000 173.38550
+fit
+addRing -nets {VDD VSS} -layer {top Metal4 bottom Metal4 left Metal5 right Metal5} -width 0.16 -spacing 0.32
+sroute
+deleteAllPowerPreroutes
+addRing -nets {VDD VSS} -layer {top ... bottom ... left ... right ...} -width 0.16
+addRing -nets {VDD VSS} -layer {top Metal5 bottom Metal5 left Metal4 right Metal4} -width 0.16
+addRing -nets {VDD VSS} -layer {top Metal5 bottom Metal5 left Metal4 right Metal4} -width 0.16 -spacing 0.32
+sroute
+verifyConnectivity -nets {VDD VSS} -type all -error 1000 -warning 50
+saveDesign db/L04_power.enc
+addStripe -nets {VDD VSS} -layer Metal4 -direction vertical -width 0.4 -spacing 0.4 -number_of_sets 4
+sroute -connect corePin
+verifyConnectivity -nets {VDD VSS} -type all -error 1000 -warning 50
+saveDesign db/L04_power.enc
+setDesignMode -topRoutingLayer 4
+setDesignMode -bottomRoutingLayer 1
+place_design
+scanReorder
+assignIoPins
+selectMarker 129.8000 128.4000 139.8000 138.4000 -1 4 0
+zoomBox 35.14800 64.17650 100.94150 143.07250
+zoomBox 35.14800 103.62400 100.94150 182.52000
+zoomBox 35.14800 143.07150 100.94150 221.96750
+zoomBox -39.31600 76.41800 165.91900 322.52500
+zoomBox -82.48650 39.58750 201.57650 380.22050
+zoomBox -82.48650 209.90500 201.57650 550.53800
+zoomBox -82.48650 243.96850 201.57650 584.60150
+zoomBox -82.48650 39.58750 201.57650 380.22050
+zoomBox -8.62450 76.59000 139.65850 254.40300
+zoomBox 41.85250 101.47600 97.77750 168.53850
+zoomBox 56.32050 114.88800 81.13500 144.64450
+zoomBox 61.44900 123.34800 74.40300 138.88150
+zoomBox 64.17200 127.94150 70.93450 136.05050
+zoomBox 65.67100 130.42450 69.20100 134.65750
+zoomBox 66.64600 131.99350 68.21300 133.87250
+zoomBox 66.83950 132.39000 67.97200 133.74800

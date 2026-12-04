@@ -1,0 +1,1 @@
+../../ilf_fluxo/scripts/sdf_rsa_genus.cmd

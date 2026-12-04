@@ -1,0 +1,52 @@
+
+Cadence Innovus(TM) Implementation System.
+Copyright 2022 Cadence Design Systems, Inc. All rights reserved worldwide.
+
+Version:	v22.18-s118_1, built Mon Apr 28 11:32:56 PDT 2025
+Options:	
+Date:		Tue Nov 17 16:54:43 2026
+Host:		rock8 (x86_64 w/Linux 4.18.0-553.184.1.el8_10.x86_64) (14cores*20cpus*Intel(R) Core(TM) i5-14500 24576KB)
+OS:		Rocky Linux 8.10 (Green Obsidian)
+
+License:
+		[16:54:43.048058] Configured Lic search path (22.01-s003): 5280@logus.unisinos.br:27020@modelab.unisinos.br
+
+		invs	Innovus Implementation System	22.1	checkout succeeded
+		8 CPU jobs allowed with the current license(s). Use setMultiCpuUsage to set your required CPU count.
+Change the soft stacksize limit to 0.2%RAM (63 mbytes). Set global soft_stack_size_limit to change the value.
+
+**INFO:  MMMC transition support version v31-84 
+
+<CMD> set_global _enable_mmmc_by_default_flow      $CTE::mmmc_default
+<CMD> suppressMessage ENCEXT-2799
+<CMD> win
+<CMD> set enc_check_rename_command_name 1
+<CMD> restoreDesign db/L03_floorplan.enc.dat top_apb_rsa
+#% Begin load design ... (date=11/17 16:55:12, mem=1553.2M)
+% Begin Load MMMC data ... (date=11/17 16:55:12, mem=1552.5M)
+% End Load MMMC data ... (date=11/17 16:55:12, total cpu=0:00:00.0, real=0:00:00.0, peak res=1553.7M, current mem=1553.7M)
+QX
+**ERROR: (IMPIMEX-3):	There is no verilog netlist found in init_verilog. The variable is either not specified or specified incorrectly. Check the location of Verilog file in the global file.
+
+
+ERROR: 
+
+
+    while executing
+"error $catchMsg"
+    (procedure "restoreDesign" line 33)
+
+ 
+
+**INFO (INTERRUPT): One more Ctrl-C to exit Innovus ...
+**INFO (INTERRUPT): One more Ctrl-C to exit Innovus ...
+Innovus terminated by user interrupt.
+
+*** Memory Usage v#2 (Current mem = 1545.082M, initial mem = 653.535M) ***
+Innovus terminated by internal (SEGV) error/signal.
+Crashing Thread ID: 0
+------------------------------------------------------------
+*** Stack trace:
+*** Message Summary: 0 warning(s), 1 error(s)
+
+--- Ending "Innovus" (totcpu=0:00:19.4, real=0:02:09, mem=1545.3M) ---

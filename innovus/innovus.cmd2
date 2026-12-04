@@ -1,0 +1,238 @@
+#######################################################
+#                                                     
+#  Innovus Command Logging File                     
+#  Created on Tue Nov 24 11:34:52 2026                
+#                                                     
+#######################################################
+
+#@(#)CDS: Innovus v22.18-s118_1 (64bit) 04/28/2025 11:32 (Linux 3.10.0-693.el7.x86_64)
+#@(#)CDS: NanoRoute 22.18-s118_1 NR250220-2048/22_18-UB (database version 18.20.629) {superthreading v2.20}
+#@(#)CDS: AAE 22.18-s011 (64bit) 04/28/2025 (Linux 3.10.0-693.el7.x86_64)
+#@(#)CDS: CTE 22.18-s039_1 () Feb 18 2025 04:04:55 ( )
+#@(#)CDS: SYNTECH 22.18-s005_1 () Nov 27 2024 22:27:27 ( )
+#@(#)CDS: CPE v22.18-s071
+#@(#)CDS: IQuantus/TQuantus 21.2.2-s369 (64bit) Tue May 7 14:30:42 PDT 2024 (Linux 3.10.0-693.el7.x86_64)
+
+set_global _enable_mmmc_by_default_flow      $CTE::mmmc_default
+suppressMessage ENCEXT-2799
+win
+set enc_check_rename_command_name 1
+restoreDesign db/L06_cts.enc.dat rsa_apb
+zoomBox -60.37450 -34.26700 145.95450 213.15200
+zoomBox -13.95050 -2.46600 135.12250 176.29450
+fit
+setAnalysisMode -analysisType onChipVariation
+routeDesign -globalDetail
+route_opt_design -opt
+optDesign -postRoute
+timeDesign -postRoute -outDir reports/L07/setup -prefix postRouting_setup
+timeDesign -postRoute >
+timeDesign -postRoute > reports/L07/setup/postRouting_Time.txt
+timeDesign -expandedViews -postRoute > reports/L07/setup/postRouting_Time.txt
+timeDesign -postRoute -hold -outDir reports/L07/hold -prefix postRouting_hold
+timeDesign -expandedViews -postRoute -hold > reports/L07/hold/postRouting_holdTime.txt
+saveDesign db/L07_route.enc
+report_route -include_regular_routes -track_utilization > reports/L07/relatorio_rotas.txt
+optDesign -postRoute -setup -hold
+timeDesign -expandedViews -postRoute -hold > reports/L07/hold/postRouting_holdTimeOpt.txt
+timeDesign -postRoute -hold -expandedViews -outDir reports/L07/holdOptv1 -prefix postRouting_holdOptv1
+setLayerPreference node_route -isVisible 0
+deleteSelectedFromFPlan
+select_obj
+select_obj FE_PHC71_exp_26
+zoomBox 7.37400 -1.43600 190.47800 91.38200
+zoomBox 16.43700 11.54800 97.68350 52.73300
+zoomBox 19.82250 16.52150 62.23400 38.02050
+zoomBox 21.77200 19.26400 43.91200 30.48700
+deselectAll
+selectInst FE_PHC71_exp_26
+pan -3.24800 -2.93400
+deselectAll
+selectInst {u_rsa_core_rsa_core_ctrl_blk_c_reg_reg[21]}
+deselectAll
+selectInst FE_PHC71_exp_26
+optDesign -postRoute -setup -hold
+timeDesign -postRoute -hold -expandedViews -outDir reports/L07/holdOptv2 -prefix postRouting_holdOptv2
+fit
+setLayerPreference node_route -isVisible 1
+setLayerPreference node_route -isVisible 0
+setLayerPreference node_route -isVisible 1
+setLayerPreference Metal5 -isVisible 0
+setLayerPreference Metal5 -isVisible 1
+setLayerPreference Metal5 -isVisible 0
+setLayerPreference Metal5 -isVisible 1
+setLayerPreference Metal5 -isVisible 0
+setLayerPreference Metal5 -isVisible 1
+setLayerPreference Metal5 -isVisible 0
+setLayerPreference Metal5 -isVisible 1
+setLayerPreference Metal5 -isVisible 0
+setLayerPreference Metal5 -isVisible 1
+setLayerPreference Metal5 -isVisible 0
+setLayerPreference Metal5 -isVisible 1
+setLayerPreference Via5 -isVisible 0
+setLayerPreference Via5 -isVisible 1
+setLayerPreference Via5 -isVisible 0
+setLayerPreference Via5 -isVisible 1
+setLayerPreference Via5 -isVisible 0
+setLayerPreference Via5 -isVisible 1
+setLayerPreference Via5 -isVisible 0
+setLayerPreference Via5 -isVisible 1
+setLayerPreference Metal6 -isVisible 0
+setLayerPreference Via6 -isVisible 0
+setLayerPreference Metal7 -isVisible 0
+setLayerPreference Via6 -isVisible 1
+setLayerPreference Via6 -isVisible 0
+setLayerPreference Via7 -isVisible 0
+setLayerPreference Metal8 -isVisible 0
+setLayerPreference Via8 -isVisible 0
+setLayerPreference Metal9 -isVisible 0
+setLayerPreference Metal10 -isVisible 0
+setLayerPreference Via9 -isVisible 0
+setLayerPreference Via10 -isVisible 0
+setLayerPreference Metal11 -isVisible 0
+setLayerPreference Bondpad -isVisible 0
+setLayerPreference node_bump -isVisible 0
+fit
+fit
+setLayerPreference node_cell -isVisible 1
+setLayerPreference node_cell -isVisible 0
+setLayerPreference node_cell -isVisible 1
+setLayerPreference node_cell -isVisible 0
+setLayerPreference node_cell -isVisible 1
+setLayerPreference node_cell -isVisible 0
+setLayerPreference node_cell -isVisible 1
+setLayerPreference node_cell -isVisible 0
+setLayerPreference layoutObj -isVisible 1
+setLayerPreference layoutObj -isVisible 0
+setLayerPreference cellBlkgObj -isVisible 1
+setLayerPreference cellBlkgObj -isVisible 0
+setLayerPreference cellBlkgObj -isVisible 1
+setLayerPreference cellBlkgObj -isVisible 0
+setLayerPreference pinObj -isVisible 1
+setLayerPreference pinObj -isVisible 0
+setLayerPreference layoutObj -isVisible 1
+setLayerPreference layoutObj -isVisible 0
+setLayerPreference node_cell -isVisible 1
+setLayerPreference node_cell -isVisible 0
+setLayerPreference node_cell -isVisible 1
+setLayerPreference node_cell -isVisible 0
+setLayerPreference node_cell -isVisible 1
+setLayerPreference node_cell -isSelectable 1
+setLayerPreference pinblock -isVisible 0
+setLayerPreference pinstdCell -isVisible 0
+setLayerPreference pinio -isVisible 0
+setLayerPreference piniopin -isVisible 0
+setLayerPreference pinother -isVisible 0
+setLayerPreference acsArea -isVisible 0
+setLayerPreference acsArea -isVisible 1
+setLayerPreference acsArea -isVisible 0
+setLayerPreference pinstdCell -isVisible 1
+setLayerPreference pinstdCell -isVisible 0
+setLayerPreference pinstdCell -isVisible 1
+setLayerPreference pinstdCell -isVisible 0
+setLayerPreference pinblock -isVisible 1
+setLayerPreference pinblock -isVisible 0
+setLayerPreference pinObj -isVisible 1
+setLayerPreference pinObj -isVisible 0
+setLayerPreference pinObj -isVisible 1
+setLayerPreference pinObj -isVisible 0
+setLayerPreference pinstdCell -isVisible 1
+setLayerPreference pinstdCell -isVisible 0
+setLayerPreference cellBlkgObj -isVisible 0
+setLayerPreference obsblock -isVisible 1
+setLayerPreference obsblock -isVisible 0
+setLayerPreference obsstdCell -isVisible 1
+setLayerPreference obsstdCell -isVisible 0
+setLayerPreference obsstdCell -isVisible 1
+setLayerPreference ioRow -isVisible 0
+setLayerPreference ioRow -isVisible 1
+setLayerPreference stdRow -isVisible 0
+setLayerPreference stdRow -isVisible 1
+setLayerPreference obsoverlap -isVisible 1
+setLayerPreference obsstdCell -isVisible 0
+setLayerPreference cellBlkgObj -isVisible 1
+setLayerPreference cellBlkgObj -isVisible 0
+setLayerPreference obsoverlap -isVisible 1
+setLayerPreference node_layer -isVisible 1
+setLayerPreference node_layer -isVisible 0
+setLayerPreference Metal1 -isVisible 1
+zoomBox 3.28500 28.85000 94.34750 138.04700
+zoomBox 9.74650 60.80350 65.67050 127.86450
+zoomBox 13.73700 80.58050 48.08150 121.76450
+zoomBox 16.18750 92.81500 37.27950 118.10750
+zoomBox 17.68000 100.29350 30.63400 115.82700
+zoomBox 18.45700 103.36600 27.81650 114.58950
+pan -1.03850 84.97550
+fit
+zoomBox -6.74000 13.35700 141.54000 191.16650
+zoomBox -22.05150 -24.47600 183.18050 221.62700
+zoomBox 0.39100 25.69700 126.42950 176.83550
+zoomBox 14.98800 57.45150 92.39200 150.27000
+zoomBox 26.14500 81.76550 66.55100 130.21800
+zoomBox 30.75750 92.01100 55.57250 121.76800
+zoomBox 33.59000 98.30350 48.83000 116.57850
+zoomBox 35.75550 103.08000 43.71100 112.62000
+zoomBox 36.41100 104.52750 42.15950 111.42050
+zoomBox 36.86150 105.56400 41.01500 110.54450
+fit
+setLayerPreference Via1 -isVisible 1
+setLayerPreference Via1 -isVisible 0
+setLayerPreference Metal1 -isVisible 0
+setLayerPreference Metal2 -isVisible 1
+setLayerPreference Metal2 -isVisible 0
+setLayerPreference Metal3 -isVisible 1
+setLayerPreference Metal3 -isVisible 0
+setLayerPreference Metal4 -isVisible 1
+setLayerPreference Metal4 -isVisible 0
+setLayerPreference Via5 -isVisible 1
+setLayerPreference Via5 -isVisible 0
+setLayerPreference Metal5 -isVisible 1
+setLayerPreference Metal5 -isVisible 0
+setLayerPreference Metal1 -isVisible 1
+setLayerPreference Metal1 -isVisible 0
+setLayerPreference Metal2 -isVisible 1
+setLayerPreference Metal3 -isVisible 1
+setLayerPreference Metal2 -isVisible 0
+setLayerPreference Metal3 -isVisible 0
+setLayerPreference Metal4 -isVisible 1
+setLayerPreference Poly -isVisible 1
+setLayerPreference Poly -isVisible 0
+setLayerPreference Poly -isVisible 1
+setLayerPreference Poly -isVisible 0
+setLayerPreference Cont -isVisible 1
+setLayerPreference Cont -isVisible 0
+setLayerPreference Metal1 -isVisible 1
+setLayerPreference Via1 -isVisible 1
+setLayerPreference Metal2 -isVisible 1
+setLayerPreference Via2 -isVisible 1
+setLayerPreference Metal3 -isVisible 1
+setLayerPreference Via3 -isVisible 1
+setLayerPreference Cont -isVisible 1
+setLayerPreference Poly -isVisible 1
+setLayerPreference Via4 -isVisible 1
+setLayerPreference Metal5 -isVisible 1
+setLayerPreference Metal5 -isVisible 0
+setLayerPreference Metal1 -isVisible 0
+setLayerPreference Metal1 -isVisible 1
+setLayerPreference Metal5 -isVisible 1
+setLayerPreference Via4 -isVisible 0
+setLayerPreference Metal4 -isVisible 0
+setLayerPreference Via3 -isVisible 0
+setLayerPreference Metal3 -isVisible 0
+setLayerPreference Via2 -isVisible 0
+setLayerPreference Metal2 -isVisible 0
+setLayerPreference Via1 -isVisible 0
+setLayerPreference Metal1 -isVisible 0
+setLayerPreference Cont -isVisible 0
+setLayerPreference Poly -isVisible 0
+setLayerPreference Poly -isVisible 1
+setLayerPreference Cont -isVisible 1
+setLayerPreference Metal1 -isVisible 1
+setLayerPreference Via1 -isVisible 1
+setLayerPreference Metal2 -isVisible 1
+setLayerPreference Via2 -isVisible 1
+setLayerPreference Metal3 -isVisible 1
+setLayerPreference Via3 -isVisible 1
+setLayerPreference Metal4 -isVisible 1
+setLayerPreference Via4 -isVisible 1
+setLayerPreference Metal5 -isVisible 0

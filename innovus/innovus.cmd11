@@ -1,0 +1,134 @@
+#######################################################
+#                                                     
+#  Innovus Command Logging File                     
+#  Created on Wed Nov 18 15:48:05 2026                
+#                                                     
+#######################################################
+
+#@(#)CDS: Innovus v22.18-s118_1 (64bit) 04/28/2025 11:32 (Linux 3.10.0-693.el7.x86_64)
+#@(#)CDS: NanoRoute 22.18-s118_1 NR250220-2048/22_18-UB (database version 18.20.629) {superthreading v2.20}
+#@(#)CDS: AAE 22.18-s011 (64bit) 04/28/2025 (Linux 3.10.0-693.el7.x86_64)
+#@(#)CDS: CTE 22.18-s039_1 () Feb 18 2025 04:04:55 ( )
+#@(#)CDS: SYNTECH 22.18-s005_1 () Nov 27 2024 22:27:27 ( )
+#@(#)CDS: CPE v22.18-s071
+#@(#)CDS: IQuantus/TQuantus 21.2.2-s369 (64bit) Tue May 7 14:30:42 PDT 2024 (Linux 3.10.0-693.el7.x86_64)
+
+set_global _enable_mmmc_by_default_flow      $CTE::mmmc_default
+suppressMessage ENCEXT-2799
+win
+set enc_check_rename_command_name 1
+restoreDesign db/L04_power.enc.dat rsa_apb
+zoomBox -45.28150 -53.31700 528.94000 237.76450
+zoomBox -0.46000 -22.14350 299.28850 129.80350
+zoomBox 8.04300 -8.03850 224.61200 101.74350
+zoomBox -16.69950 -42.85950 398.18050 167.44950
+selectMarker 129.8000 128.4000 139.8000 138.4000 -1 4 0
+deselectAll
+selectMarker 129.8000 128.4000 139.8000 138.4000 -1 4 0
+setLayerPreference violation -isVisible 1
+violationBrowser -all -no_display_false -displayByLayer
+violationBrowserClose
+deselectAll
+selectMarker 129.8000 128.4000 139.8000 138.4000 -1 4 0
+fit
+deselectAll
+selectMarker 129.8000 128.4000 139.8000 138.4000 -1 4 0
+setLayerPreference violation -isVisible 1
+violationBrowser -all -no_display_false -displayByLayer
+zoomBox 124.8 123.4 144.8 143.4
+setDesignMode -topRoutingLayer 4
+fit
+fit
+gui_select -next -point {68.982 100.3425}
+violationBrowserClose
+setDesignMode -bottomRoutingLayer 1
+place_design
+scanReorder
+saveDesign db/L05_place.enc
+assignIoPins
+timeDesign -preCTS -expandedViews
+setLayerPreference routeCongest -isVisible 1
+setLayerPreference congestH -color {#000066 #0000c9 #0053ff #00fcfa #00a953 #53a900 #f9fc00 #ff5300 #ff5858 #ffffff}
+setLayerPreference congestV -color {#000066 #0000c9 #0053ff #00fcfa #00a953 #53a900 #f9fc00 #ff5300 #ff5858 #ffffff}
+setLayerPreference congChan -isVisible 1
+setLayerPreference routeCongest -isVisible 0
+setLayerPreference groupmain_Congestion -isVisible 1
+setLayerPreference congChan -isVisible 0
+setLayerPreference routeCongest -isVisible 0
+setLayerPreference groupmain_Congestion -isVisible 0
+setLayerPreference groupmain_Congestion -isVisible 1
+setLayerPreference groupmain_Congestion -isVisible 0
+setLayerPreference groupmain_Congestion -isVisible 1
+panPage 0 1
+panPage 0 -1
+reportCongestion -hotSpot
+setDesignMode -topRoutingLayer 2
+place_design
+reportCongestion -hotSpot
+panPage 0 1
+panPage 0 -1
+setDesignMode -topRoutingLayer 4
+place_design
+reportCongestion -hotSpot
+saveDesign db/L05_place.enc
+selectMarker 129.8000 128.4000 139.8000 138.4000 -1 4 0
+setLayerPreference violation -isVisible 1
+violationBrowser -all -no_display_false -displayByLayer
+deselectAll
+setLayerPreference pinDensityMap -isVisible 1
+setLayerPreference densityMap -isVisible 1
+setLayerPreference node_overlay -isVisible 1
+fit
+setLayerPreference node_overlay -isVisible 0
+setLayerPreference node_overlay -isVisible 1
+fit
+setLayerPreference node_overlay -isVisible 0
+clearDrc
+violationBrowser -all -no_display_false -displayByLayer
+saveDesign db/L05_place.enc
+reportCongestion -hotSpot
+timeDesign -preCTS -expandedViews
+report_timing -view AV1 -max_paths 1
+report_timing -view AV1 -max_paths 1 > AV1.txt
+report_timing -view AV2 -max_paths 1 > AV2.txt
+report_timing -view AV3 -max_paths 1 > AV3.txt
+report_timing -view AV4 -max_paths 1 > AV4.txt
+saveDesign db/L05_place.enc
+setDesignMode -topRoutingLayer 3
+place_design
+reportCongestion -hotSpot
+timeDesign -preCTS
+timeDesign -preCTS -expandedViews
+setLayerPreference node_overlay -isVisible 1
+fit
+setLayerPreference densityMap -isVisible 0
+setLayerPreference pinDensityMap -isVisible 0
+setLayerPreference timingMap -isVisible 0
+setLayerPreference metalDensityMap -isVisible 0
+setLayerPreference powerDensity -isVisible 0
+setLayerPreference temperatureMap -isVisible 0
+setLayerPreference groupmain_Congestion -isVisible 0
+setLayerPreference groupmain_Congestion -isVisible 1
+setLayerPreference groupmain_Congestion -isVisible 0
+setLayerPreference groupmain_Congestion -isVisible 1
+violationBrowserClose
+timeDesign -preCTS -expandedViewsreport_clocks
+timeDesign -preCTS -expandedViewsreport_clocks
+report_clocks
+setDesignMode -topRoutingLayer 2
+place_design
+timeDesign -preCTS -expandedViews
+reportCongestion -hotSpot
+setDesignMode -topRoutingLayer 3
+place_design
+timeDesign -preCTS -expandedViews
+reportCongestion -hotSpot
+timeDesign -preCTS -expandedViews
+reportCongestion -hotSpot
+setDesignMode -topRoutingLayer 2
+place_design
+timeDesign -preCTS -expandedViews
+setDesignMode -topRoutingLayer 4
+place_design
+reportCongestion -hotSpot
+timeDesign -preCTS -expandedViews

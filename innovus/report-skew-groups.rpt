@@ -1,0 +1,441 @@
+Updating ideal nets and annotations...
+Clock tree spec update: Ideal nets, transition and delay annotations were updated to match active timing constraints.
+Updating ideal nets and annotations done. (took cpu=0:00:00.0 real=0:00:00.0)
+Clock tree timing engine global stage delay update for Corner1:both.early...
+Clock tree timing engine global stage delay update for Corner1:both.early done. (took cpu=0:00:00.0 real=0:00:00.0)
+Clock tree timing engine global stage delay update for Corner1:both.late...
+Clock tree timing engine global stage delay update for Corner1:both.late done. (took cpu=0:00:00.0 real=0:00:00.0)
+Clock tree timing engine global stage delay update for Corner2:both.early...
+Clock tree timing engine global stage delay update for Corner2:both.early done. (took cpu=0:00:00.0 real=0:00:00.0)
+Clock tree timing engine global stage delay update for Corner2:both.late...
+Clock tree timing engine global stage delay update for Corner2:both.late done. (took cpu=0:00:00.0 real=0:00:00.0)
+
+Skew Group Structure:
+=====================
+
+----------------------------------------------------------------------
+Skew Group         Sources    Constrained Sinks    Unconstrained Sinks
+----------------------------------------------------------------------
+PCLK/Functional       1              708                    0
+PCLK/Redu_clock       1              708                    0
+----------------------------------------------------------------------
+
+Skew Group Summary:
+===================
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Timing Corner         Skew Group         ID Target    Min ID    Max ID    Avg ID    Std.Dev. ID    Skew Target Type    Skew Target    Skew     Skew window occupancy
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Corner1:both.early    PCLK/Functional        -        0.092     0.106     0.102        0.002       ignored                  -         0.014              -
+                      PCLK/Redu_clock        -        0.092     0.106     0.102        0.002       ignored                  -         0.014              -
+Corner1:both.late     PCLK/Functional    none         0.092     0.106     0.102        0.002       auto computed        0.097         0.014    100% {0.092, 0.106}
+                      PCLK/Redu_clock    none         0.092     0.106     0.102        0.002       auto computed        0.097         0.014    100% {0.092, 0.106}
+Corner2:both.early    PCLK/Functional        -        0.031     0.036     0.034        0.001       ignored                  -         0.005              -
+                      PCLK/Redu_clock        -        0.031     0.036     0.034        0.001       ignored                  -         0.005              -
+Corner2:both.late     PCLK/Functional        -        0.032     0.036     0.034        0.001       ignored                  -         0.004              -
+                      PCLK/Redu_clock        -        0.032     0.036     0.034        0.001       ignored                  -         0.004              -
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+* - indicates that target was not met.
+
+Skew Group Min/Max path pins:
+=============================
+
+-----------------------------------------------------------------------------
+Timing Corner         Skew Group         Min ID    PathID    Max ID    PathID
+-----------------------------------------------------------------------------
+Corner1:both.early    PCLK/Functional    0.092        1      0.106        2
+-    min u_rsa_core_rsa_core_mod_blk_a_cnt_reg[7]/CK
+-    max u_rsa_core_rsa_core_mod_blk_n_reg_reg[20]/CK
+                      PCLK/Redu_clock    0.092        9      0.106       10
+-    min u_rsa_core_rsa_core_mod_blk_a_cnt_reg[7]/CK
+-    max u_rsa_core_rsa_core_mod_blk_n_reg_reg[20]/CK
+Corner1:both.late     PCLK/Functional    0.092        3      0.106        4
+-    min u_rsa_core_rsa_core_mod_blk_a_cnt_reg[7]/CK
+-    max u_rsa_core_rsa_core_mod_blk_t_reg_reg[19]/CK
+                      PCLK/Redu_clock    0.092       11      0.106       12
+-    min u_rsa_core_rsa_core_mod_blk_a_cnt_reg[7]/CK
+-    max u_rsa_core_rsa_core_mod_blk_t_reg_reg[19]/CK
+Corner2:both.early    PCLK/Functional    0.031        5      0.036        6
+-    min u_rsa_core_rsa_core_mod_blk_a_cnt_reg[7]/CK
+-    max u_rsa_core_rsa_core_mod_blk_n_reg_reg[53]/CK
+                      PCLK/Redu_clock    0.031       13      0.036       14
+-    min u_rsa_core_rsa_core_mod_blk_a_cnt_reg[7]/CK
+-    max u_rsa_core_rsa_core_mod_blk_n_reg_reg[53]/CK
+Corner2:both.late     PCLK/Functional    0.032        7      0.036        8
+-    min u_rsa_core_rsa_core_mod_blk_a_cnt_reg[7]/CK
+-    max u_rsa_core_rsa_core_mod_blk_n_reg_reg[53]/CK
+                      PCLK/Redu_clock    0.032       15      0.036       16
+-    min u_rsa_core_rsa_core_mod_blk_a_cnt_reg[7]/CK
+-    max u_rsa_core_rsa_core_mod_blk_n_reg_reg[53]/CK
+-----------------------------------------------------------------------------
+
+Timing for timing corner Corner1:both.early, min clock_path:
+============================================================
+
+PathID    : 1
+Path type : skew group PCLK/Functional (path 1 of 1)
+Start     : PCLK
+End       : u_rsa_core_rsa_core_mod_blk_a_cnt_reg[7]/CK
+Delay     : 0.092
+
+-----------------------------------------------------------------------------------------------
+Name  Lib cell  Event  Incr   Arrival  Slew   Cap    Location          Distance  Fanout  Status
+                       (ns)   (ns)     (ns)   (pF)                     (um)              
+-- Clockpath trace ----------------------------------------------------------------------------
+PCLK
+-     -         rise   -       0.000   0.004  0.057  (0.000,17.575)    -           34    
+CTS_ccl_a_buf_00030/A
+-     CLKBUFX3  rise   0.003   0.003   0.005  -      (91.300,106.875)  180.600   -       
+CTS_ccl_a_buf_00030/Y
+-     CLKBUFX3  rise   0.089   0.092   0.065  0.008  (91.085,107.460)    0.800     14    
+u_rsa_core_rsa_core_mod_blk_a_cnt_reg[7]/CK
+-     SDFFQX1   rise   0.000   0.092   0.065  -      (92.105,107.020)    1.460   -       
+-----------------------------------------------------------------------------------------------
+
+Timing for timing corner Corner1:both.early, max clock_path:
+============================================================
+
+PathID    : 2
+Path type : skew group PCLK/Functional (path 1 of 1)
+Start     : PCLK
+End       : u_rsa_core_rsa_core_mod_blk_n_reg_reg[20]/CK
+Delay     : 0.106
+
+----------------------------------------------------------------------------------------------
+Name  Lib cell  Event  Incr   Arrival  Slew   Cap    Location         Distance  Fanout  Status
+                       (ns)   (ns)     (ns)   (pF)                    (um)              
+-- Clockpath trace ---------------------------------------------------------------------------
+PCLK
+-     -         rise   -       0.000   0.004  0.057  (0.000,17.575)   -           34    
+CTS_ccl_a_buf_00008/A
+-     CLKBUFX4  rise   0.002   0.002   0.005  -      (60.230,31.640)   74.295   -       
+CTS_ccl_a_buf_00008/Y
+-     CLKBUFX4  rise   0.104   0.105   0.076  0.012  (59.960,31.260)    0.650     21    
+u_rsa_core_rsa_core_mod_blk_n_reg_reg[20]/CK
+-     SDFFQX1   rise   0.001   0.106   0.076  -      (72.505,43.460)   24.745   -       
+----------------------------------------------------------------------------------------------
+
+Timing for timing corner Corner1:both.late, min clock_path:
+===========================================================
+
+PathID    : 3
+Path type : skew group PCLK/Functional (path 1 of 1)
+Start     : PCLK
+End       : u_rsa_core_rsa_core_mod_blk_a_cnt_reg[7]/CK
+Delay     : 0.092
+
+-----------------------------------------------------------------------------------------------
+Name  Lib cell  Event  Incr   Arrival  Slew   Cap    Location          Distance  Fanout  Status
+                       (ns)   (ns)     (ns)   (pF)                     (um)              
+-- Clockpath trace ----------------------------------------------------------------------------
+PCLK
+-     -         rise   -       0.000   0.004  0.057  (0.000,17.575)    -           34    
+CTS_ccl_a_buf_00030/A
+-     CLKBUFX3  rise   0.003   0.003   0.005  -      (91.300,106.875)  180.600   -       
+CTS_ccl_a_buf_00030/Y
+-     CLKBUFX3  rise   0.089   0.092   0.066  0.008  (91.085,107.460)    0.800     14    
+u_rsa_core_rsa_core_mod_blk_a_cnt_reg[7]/CK
+-     SDFFQX1   rise   0.000   0.092   0.066  -      (92.105,107.020)    1.460   -       
+-----------------------------------------------------------------------------------------------
+
+Timing for timing corner Corner1:both.late, max clock_path:
+===========================================================
+
+PathID    : 4
+Path type : skew group PCLK/Functional (path 1 of 1)
+Start     : PCLK
+End       : u_rsa_core_rsa_core_mod_blk_t_reg_reg[19]/CK
+Delay     : 0.106
+
+----------------------------------------------------------------------------------------------
+Name  Lib cell  Event  Incr   Arrival  Slew   Cap    Location         Distance  Fanout  Status
+                       (ns)   (ns)     (ns)   (pF)                    (um)              
+-- Clockpath trace ---------------------------------------------------------------------------
+PCLK
+-     -         rise   -       0.000   0.004  0.057  (0.000,17.575)   -           34    
+CTS_ccl_a_buf_00008/A
+-     CLKBUFX4  rise   0.002   0.002   0.005  -      (60.230,31.640)   74.295   -       
+CTS_ccl_a_buf_00008/Y
+-     CLKBUFX4  rise   0.104   0.106   0.077  0.012  (59.960,31.260)    0.650     21    
+u_rsa_core_rsa_core_mod_blk_t_reg_reg[19]/CK
+-     SDFFQX1   rise   0.001   0.106   0.077  -      (72.905,45.460)   27.145   -       
+----------------------------------------------------------------------------------------------
+
+Timing for timing corner Corner2:both.early, min clock_path:
+============================================================
+
+PathID    : 5
+Path type : skew group PCLK/Functional (path 1 of 1)
+Start     : PCLK
+End       : u_rsa_core_rsa_core_mod_blk_a_cnt_reg[7]/CK
+Delay     : 0.031
+
+-----------------------------------------------------------------------------------------------
+Name  Lib cell  Event  Incr   Arrival  Slew   Cap    Location          Distance  Fanout  Status
+                       (ns)   (ns)     (ns)   (pF)                     (um)              
+-- Clockpath trace ----------------------------------------------------------------------------
+PCLK
+-     -         rise   -       0.000   0.004  0.060  (0.000,17.575)    -           34    
+CTS_ccl_a_buf_00030/A
+-     CLKBUFX3  rise   0.003   0.003   0.005  -      (91.300,106.875)  180.600   -       
+CTS_ccl_a_buf_00030/Y
+-     CLKBUFX3  rise   0.028   0.031   0.023  0.009  (91.085,107.460)    0.800     14    
+u_rsa_core_rsa_core_mod_blk_a_cnt_reg[7]/CK
+-     SDFFQX1   rise   0.000   0.031   0.023  -      (92.105,107.020)    1.460   -       
+-----------------------------------------------------------------------------------------------
+
+Timing for timing corner Corner2:both.early, max clock_path:
+============================================================
+
+PathID    : 6
+Path type : skew group PCLK/Functional (path 1 of 1)
+Start     : PCLK
+End       : u_rsa_core_rsa_core_mod_blk_n_reg_reg[53]/CK
+Delay     : 0.036
+
+-----------------------------------------------------------------------------------------------
+Name  Lib cell  Event  Incr   Arrival  Slew   Cap    Location          Distance  Fanout  Status
+                       (ns)   (ns)     (ns)   (pF)                     (um)              
+-- Clockpath trace ----------------------------------------------------------------------------
+PCLK
+-     -         rise   -       0.000   0.004  0.060  (0.000,17.575)    -           34    
+CTS_ccl_a_buf_00005/A
+-     CLKBUFX4  rise   0.003   0.003   0.005  -      (112.430,84.640)  179.495   -       
+CTS_ccl_a_buf_00005/Y
+-     CLKBUFX4  rise   0.033   0.036   0.026  0.013  (112.160,85.020)    0.650     22    
+u_rsa_core_rsa_core_mod_blk_n_reg_reg[53]/CK
+-     SDFFQX1   rise   0.000   0.036   0.026  -      (122.505,74.240)   21.125   -       
+-----------------------------------------------------------------------------------------------
+
+Timing for timing corner Corner2:both.late, min clock_path:
+===========================================================
+
+PathID    : 7
+Path type : skew group PCLK/Functional (path 1 of 1)
+Start     : PCLK
+End       : u_rsa_core_rsa_core_mod_blk_a_cnt_reg[7]/CK
+Delay     : 0.032
+
+-----------------------------------------------------------------------------------------------
+Name  Lib cell  Event  Incr   Arrival  Slew   Cap    Location          Distance  Fanout  Status
+                       (ns)   (ns)     (ns)   (pF)                     (um)              
+-- Clockpath trace ----------------------------------------------------------------------------
+PCLK
+-     -         rise   -       0.000   0.004  0.060  (0.000,17.575)    -           34    
+CTS_ccl_a_buf_00030/A
+-     CLKBUFX3  rise   0.003   0.003   0.005  -      (91.300,106.875)  180.600   -       
+CTS_ccl_a_buf_00030/Y
+-     CLKBUFX3  rise   0.029   0.032   0.023  0.009  (91.085,107.460)    0.800     14    
+u_rsa_core_rsa_core_mod_blk_a_cnt_reg[7]/CK
+-     SDFFQX1   rise   0.000   0.032   0.023  -      (92.105,107.020)    1.460   -       
+-----------------------------------------------------------------------------------------------
+
+Timing for timing corner Corner2:both.late, max clock_path:
+===========================================================
+
+PathID    : 8
+Path type : skew group PCLK/Functional (path 1 of 1)
+Start     : PCLK
+End       : u_rsa_core_rsa_core_mod_blk_n_reg_reg[53]/CK
+Delay     : 0.036
+
+-----------------------------------------------------------------------------------------------
+Name  Lib cell  Event  Incr   Arrival  Slew   Cap    Location          Distance  Fanout  Status
+                       (ns)   (ns)     (ns)   (pF)                     (um)              
+-- Clockpath trace ----------------------------------------------------------------------------
+PCLK
+-     -         rise   -       0.000   0.004  0.060  (0.000,17.575)    -           34    
+CTS_ccl_a_buf_00005/A
+-     CLKBUFX4  rise   0.003   0.003   0.005  -      (112.430,84.640)  179.495   -       
+CTS_ccl_a_buf_00005/Y
+-     CLKBUFX4  rise   0.033   0.036   0.027  0.013  (112.160,85.020)    0.650     22    
+u_rsa_core_rsa_core_mod_blk_n_reg_reg[53]/CK
+-     SDFFQX1   rise   0.000   0.036   0.027  -      (122.505,74.240)   21.125   -       
+-----------------------------------------------------------------------------------------------
+
+Timing for timing corner Corner1:both.early, min clock_path:
+============================================================
+
+PathID    : 9
+Path type : skew group PCLK/Redu_clock (path 1 of 1)
+Start     : PCLK
+End       : u_rsa_core_rsa_core_mod_blk_a_cnt_reg[7]/CK
+Delay     : 0.092
+
+-----------------------------------------------------------------------------------------------
+Name  Lib cell  Event  Incr   Arrival  Slew   Cap    Location          Distance  Fanout  Status
+                       (ns)   (ns)     (ns)   (pF)                     (um)              
+-- Clockpath trace ----------------------------------------------------------------------------
+PCLK
+-     -         rise   -       0.000   0.004  0.057  (0.000,17.575)    -           34    
+CTS_ccl_a_buf_00030/A
+-     CLKBUFX3  rise   0.003   0.003   0.005  -      (91.300,106.875)  180.600   -       
+CTS_ccl_a_buf_00030/Y
+-     CLKBUFX3  rise   0.089   0.092   0.065  0.008  (91.085,107.460)    0.800     14    
+u_rsa_core_rsa_core_mod_blk_a_cnt_reg[7]/CK
+-     SDFFQX1   rise   0.000   0.092   0.065  -      (92.105,107.020)    1.460   -       
+-----------------------------------------------------------------------------------------------
+
+Timing for timing corner Corner1:both.early, max clock_path:
+============================================================
+
+PathID    : 10
+Path type : skew group PCLK/Redu_clock (path 1 of 1)
+Start     : PCLK
+End       : u_rsa_core_rsa_core_mod_blk_n_reg_reg[20]/CK
+Delay     :  0.106
+
+----------------------------------------------------------------------------------------------
+Name  Lib cell  Event  Incr   Arrival  Slew   Cap    Location         Distance  Fanout  Status
+                       (ns)   (ns)     (ns)   (pF)                    (um)              
+-- Clockpath trace ---------------------------------------------------------------------------
+PCLK
+-     -         rise   -       0.000   0.004  0.057  (0.000,17.575)   -           34    
+CTS_ccl_a_buf_00008/A
+-     CLKBUFX4  rise   0.002   0.002   0.005  -      (60.230,31.640)   74.295   -       
+CTS_ccl_a_buf_00008/Y
+-     CLKBUFX4  rise   0.104   0.105   0.076  0.012  (59.960,31.260)    0.650     21    
+u_rsa_core_rsa_core_mod_blk_n_reg_reg[20]/CK
+-     SDFFQX1   rise   0.001   0.106   0.076  -      (72.505,43.460)   24.745   -       
+----------------------------------------------------------------------------------------------
+
+Timing for timing corner Corner1:both.late, min clock_path:
+===========================================================
+
+PathID    : 11
+Path type : skew group PCLK/Redu_clock (path 1 of 1)
+Start     : PCLK
+End       : u_rsa_core_rsa_core_mod_blk_a_cnt_reg[7]/CK
+Delay     :  0.092
+
+-----------------------------------------------------------------------------------------------
+Name  Lib cell  Event  Incr   Arrival  Slew   Cap    Location          Distance  Fanout  Status
+                       (ns)   (ns)     (ns)   (pF)                     (um)              
+-- Clockpath trace ----------------------------------------------------------------------------
+PCLK
+-     -         rise   -       0.000   0.004  0.057  (0.000,17.575)    -           34    
+CTS_ccl_a_buf_00030/A
+-     CLKBUFX3  rise   0.003   0.003   0.005  -      (91.300,106.875)  180.600   -       
+CTS_ccl_a_buf_00030/Y
+-     CLKBUFX3  rise   0.089   0.092   0.066  0.008  (91.085,107.460)    0.800     14    
+u_rsa_core_rsa_core_mod_blk_a_cnt_reg[7]/CK
+-     SDFFQX1   rise   0.000   0.092   0.066  -      (92.105,107.020)    1.460   -       
+-----------------------------------------------------------------------------------------------
+
+Timing for timing corner Corner1:both.late, max clock_path:
+===========================================================
+
+PathID    : 12
+Path type : skew group PCLK/Redu_clock (path 1 of 1)
+Start     : PCLK
+End       : u_rsa_core_rsa_core_mod_blk_t_reg_reg[19]/CK
+Delay     :  0.106
+
+----------------------------------------------------------------------------------------------
+Name  Lib cell  Event  Incr   Arrival  Slew   Cap    Location         Distance  Fanout  Status
+                       (ns)   (ns)     (ns)   (pF)                    (um)              
+-- Clockpath trace ---------------------------------------------------------------------------
+PCLK
+-     -         rise   -       0.000   0.004  0.057  (0.000,17.575)   -           34    
+CTS_ccl_a_buf_00008/A
+-     CLKBUFX4  rise   0.002   0.002   0.005  -      (60.230,31.640)   74.295   -       
+CTS_ccl_a_buf_00008/Y
+-     CLKBUFX4  rise   0.104   0.106   0.077  0.012  (59.960,31.260)    0.650     21    
+u_rsa_core_rsa_core_mod_blk_t_reg_reg[19]/CK
+-     SDFFQX1   rise   0.001   0.106   0.077  -      (72.905,45.460)   27.145   -       
+----------------------------------------------------------------------------------------------
+
+Timing for timing corner Corner2:both.early, min clock_path:
+============================================================
+
+PathID    : 13
+Path type : skew group PCLK/Redu_clock (path 1 of 1)
+Start     : PCLK
+End       : u_rsa_core_rsa_core_mod_blk_a_cnt_reg[7]/CK
+Delay     :  0.031
+
+-----------------------------------------------------------------------------------------------
+Name  Lib cell  Event  Incr   Arrival  Slew   Cap    Location          Distance  Fanout  Status
+                       (ns)   (ns)     (ns)   (pF)                     (um)              
+-- Clockpath trace ----------------------------------------------------------------------------
+PCLK
+-     -         rise   -       0.000   0.004  0.060  (0.000,17.575)    -           34    
+CTS_ccl_a_buf_00030/A
+-     CLKBUFX3  rise   0.003   0.003   0.005  -      (91.300,106.875)  180.600   -       
+CTS_ccl_a_buf_00030/Y
+-     CLKBUFX3  rise   0.028   0.031   0.023  0.009  (91.085,107.460)    0.800     14    
+u_rsa_core_rsa_core_mod_blk_a_cnt_reg[7]/CK
+-     SDFFQX1   rise   0.000   0.031   0.023  -      (92.105,107.020)    1.460   -       
+-----------------------------------------------------------------------------------------------
+
+Timing for timing corner Corner2:both.early, max clock_path:
+============================================================
+
+PathID    : 14
+Path type : skew group PCLK/Redu_clock (path 1 of 1)
+Start     : PCLK
+End       : u_rsa_core_rsa_core_mod_blk_n_reg_reg[53]/CK
+Delay     :  0.036
+
+-----------------------------------------------------------------------------------------------
+Name  Lib cell  Event  Incr   Arrival  Slew   Cap    Location          Distance  Fanout  Status
+                       (ns)   (ns)     (ns)   (pF)                     (um)              
+-- Clockpath trace ----------------------------------------------------------------------------
+PCLK
+-     -         rise   -       0.000   0.004  0.060  (0.000,17.575)    -           34    
+CTS_ccl_a_buf_00005/A
+-     CLKBUFX4  rise   0.003   0.003   0.005  -      (112.430,84.640)  179.495   -       
+CTS_ccl_a_buf_00005/Y
+-     CLKBUFX4  rise   0.033   0.036   0.026  0.013  (112.160,85.020)    0.650     22    
+u_rsa_core_rsa_core_mod_blk_n_reg_reg[53]/CK
+-     SDFFQX1   rise   0.000   0.036   0.026  -      (122.505,74.240)   21.125   -       
+-----------------------------------------------------------------------------------------------
+
+Timing for timing corner Corner2:both.late, min clock_path:
+===========================================================
+
+PathID    : 15
+Path type : skew group PCLK/Redu_clock (path 1 of 1)
+Start     : PCLK
+End       : u_rsa_core_rsa_core_mod_blk_a_cnt_reg[7]/CK
+Delay     :  0.032
+
+-----------------------------------------------------------------------------------------------
+Name  Lib cell  Event  Incr   Arrival  Slew   Cap    Location          Distance  Fanout  Status
+                       (ns)   (ns)     (ns)   (pF)                     (um)              
+-- Clockpath trace ----------------------------------------------------------------------------
+PCLK
+-     -         rise   -       0.000   0.004  0.060  (0.000,17.575)    -           34    
+CTS_ccl_a_buf_00030/A
+-     CLKBUFX3  rise   0.003   0.003   0.005  -      (91.300,106.875)  180.600   -       
+CTS_ccl_a_buf_00030/Y
+-     CLKBUFX3  rise   0.029   0.032   0.023  0.009  (91.085,107.460)    0.800     14    
+u_rsa_core_rsa_core_mod_blk_a_cnt_reg[7]/CK
+-     SDFFQX1   rise   0.000   0.032   0.023  -      (92.105,107.020)    1.460   -       
+-----------------------------------------------------------------------------------------------
+
+Timing for timing corner Corner2:both.late, max clock_path:
+===========================================================
+
+PathID    : 16
+Path type : skew group PCLK/Redu_clock (path 1 of 1)
+Start     : PCLK
+End       : u_rsa_core_rsa_core_mod_blk_n_reg_reg[53]/CK
+Delay     :  0.036
+
+-----------------------------------------------------------------------------------------------
+Name  Lib cell  Event  Incr   Arrival  Slew   Cap    Location          Distance  Fanout  Status
+                       (ns)   (ns)     (ns)   (pF)                     (um)              
+-- Clockpath trace ----------------------------------------------------------------------------
+PCLK
+-     -         rise   -       0.000   0.004  0.060  (0.000,17.575)    -           34    
+CTS_ccl_a_buf_00005/A
+-     CLKBUFX4  rise   0.003   0.003   0.005  -      (112.430,84.640)  179.495   -       
+CTS_ccl_a_buf_00005/Y
+-     CLKBUFX4  rise   0.033   0.036   0.027  0.013  (112.160,85.020)    0.650     22    
+u_rsa_core_rsa_core_mod_blk_n_reg_reg[53]/CK
+-     SDFFQX1   rise   0.000   0.036   0.027  -      (122.505,74.240)   21.125   -       
+-----------------------------------------------------------------------------------------------
+
+

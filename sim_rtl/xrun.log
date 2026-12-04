@@ -1,0 +1,108 @@
+TOOL:	xrun(64)	24.03-s013: Started on Dec 01, 2026 at 11:20:51 -03
+xrun
+	-sv
+	-timescale 1ns/1ps
+	-top top_apb_rsa_tb
+	-access +r
+	-nocopyright
+	../rtl/rsa_apb/rsa_apb.sv
+	../rtl/rsa_apb/rsa_core.sv
+	../tb/top_apb_rsa_tb.sv
+file: ../rtl/rsa_apb/rsa_apb.sv
+	module worklib.rsa_apb:sv
+		errors: 0, warnings: 0
+	module worklib.rsa_apb_decode:sv
+		errors: 0, warnings: 0
+	module worklib.rsa_apb_regs:sv
+		errors: 0, warnings: 0
+	module worklib.rsa_apb_read_mux:sv
+		errors: 0, warnings: 0
+	module worklib.rsa_apb_sequencer:sv
+		errors: 0, warnings: 0
+	module worklib.rsa_apb_operand_mux:sv
+		errors: 0, warnings: 0
+	module worklib.rsa_apb_reset_ctrl:sv
+		errors: 0, warnings: 0
+	module worklib.rsa_apb_irq:sv
+		errors: 0, warnings: 0
+file: ../rtl/rsa_apb/rsa_core.sv
+	module worklib.rsa_core:sv
+		errors: 0, warnings: 0
+	module worklib.rsa_core_mod:sv
+		errors: 0, warnings: 0
+	module worklib.rsa_core_ctrl:sv
+		errors: 0, warnings: 0
+	module worklib.rsa_core_mult:sv
+		errors: 0, warnings: 0
+file: ../tb/top_apb_rsa_tb.sv
+	module worklib.top_apb_rsa_tb:sv
+		errors: 0, warnings: 0
+	Elaborating the design hierarchy:
+		Caching library 'worklib' ....... Done
+	Top level design units:
+		top_apb_rsa_tb
+	Building instance overlay tables: .
+        $display("       M=%h e=%h n=%h -> C=%h  (%0d ciclos)", m, e, n, res, ($time - t0) / CLK_PERIOD);
+                                                                                           |
+xmelab: *W,REALCV (../tb/top_apb_rsa_tb.sv,96|91): Real argument converted to integer for (%d).
+................... Done
+	Generating native compiled code:
+		worklib.rsa_core_ctrl:sv <0x39db72c7>
+			streams:  21, words:  9676
+		worklib.rsa_core_mod:sv <0x7a3f358d>
+			streams:  12, words:  7673
+		worklib.rsa_core_mult:sv <0x338938cd>
+			streams:  10, words:  5249
+		worklib.rsa_core:sv <0x7945ce48>
+			streams:  20, words:  5032
+		worklib.rsa_apb_irq:sv <0x23068c66>
+			streams:   1, words:   280
+		worklib.rsa_apb_reset_ctrl:sv <0x71f3d818>
+			streams:   6, words:  1654
+		worklib.rsa_apb_operand_mux:sv <0x4f912597>
+			streams:   1, words:   299
+		worklib.rsa_apb_sequencer:sv <0x4d1d987c>
+			streams:  13, words:  5198
+		worklib.rsa_apb_read_mux:sv <0x73865233>
+			streams:   1, words:   671
+		worklib.rsa_apb_regs:sv <0x13b185a7>
+			streams:  11, words:  3793
+		worklib.rsa_apb_decode:sv <0x07f31154>
+			streams:  14, words:  6148
+		worklib.rsa_apb:sv <0x7f6e8140>
+			streams:  58, words: 13740
+		worklib.top_apb_rsa_tb:sv <0x45bd5522>
+			streams:  17, words: 56212
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                 Instances  Unique
+		Modules:                13      13
+		Registers:             167     167
+		Scalar wires:          126       -
+		Vectored wires:         61       -
+		Always blocks:          17      17
+		Initial blocks:          7       7
+		Cont. assignments:      34      45
+		Pseudo assignments:     81       -
+		Process Clocks:         11       2
+		Simulation timescale:  1ps
+	Writing initial simulation snapshot: worklib.top_apb_rsa_tb:sv
+Loading snapshot worklib.top_apb_rsa_tb:sv .................... Done
+SVSEED default: 1
+xcelium> source /home/cadence/XCELIUM2403/tools/xcelium/files/xmsimrc
+xcelium> run
+       M=00000041 e=00000011 n=00000ca1 -> C=00000ae6  (       3184 ciclos)
+       M=0001e240 e=00000000 n=000f4243 -> C=00000001  (        190 ciclos)
+       M=0001e240 e=00000001 n=000f4243 -> C=0001e240  (        190 ciclos)
+       M=00000005 e=00000007 n=00000000 -> C=0001e240  (         16 ciclos)
+       M=12345678 e=00000011 n=f1234567 -> C=90bdd858  (       2224 ciclos)
+       M=3e23b89c e=0000001f n=acc4d08d -> C=1492c4ea  (       4156 ciclos)
+       M=19469c23 e=0000001d n=b8b76a89 -> C=02c02604  (       3880 ciclos)
+       M=5734b283 e=0000001a n=9012928b -> C=887f6a25  (       3466 ciclos)
+RESULTADO: 27 verificacoes ok, 0 erros
+TESTE PASSOU
+Simulation complete via $finish(1) at time 174690 NS + 0
+../tb/top_apb_rsa_tb.sv:146         $finish;
+xcelium> exit
+TOOL:	xrun(64)	24.03-s013: Exiting on Dec 01, 2026 at 11:20:52 -03  (total: 00:00:01)

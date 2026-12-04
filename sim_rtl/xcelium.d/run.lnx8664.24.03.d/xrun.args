@@ -1,0 +1,15 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
+-sv
+-timescale
+1ns/1ps
+-top
+top_apb_rsa_tb
+-access
++r
+-nocopyright
+../rtl/rsa_apb/rsa_apb.sv
+../rtl/rsa_apb/rsa_core.sv
+../tb/top_apb_rsa_tb.sv

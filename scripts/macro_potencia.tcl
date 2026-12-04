@@ -1,0 +1,1 @@
+../../ilf_fluxo/scripts/macro_potencia.tcl

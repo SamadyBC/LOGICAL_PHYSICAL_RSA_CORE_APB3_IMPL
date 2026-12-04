@@ -1,0 +1,65 @@
+#######################################################
+#                                                     
+#  Innovus Command Logging File                     
+#  Created on Tue Nov 17 16:57:58 2026                
+#                                                     
+#######################################################
+
+#@(#)CDS: Innovus v22.18-s118_1 (64bit) 04/28/2025 11:32 (Linux 3.10.0-693.el7.x86_64)
+#@(#)CDS: NanoRoute 22.18-s118_1 NR250220-2048/22_18-UB (database version 18.20.629) {superthreading v2.20}
+#@(#)CDS: AAE 22.18-s011 (64bit) 04/28/2025 (Linux 3.10.0-693.el7.x86_64)
+#@(#)CDS: CTE 22.18-s039_1 () Feb 18 2025 04:04:55 ( )
+#@(#)CDS: SYNTECH 22.18-s005_1 () Nov 27 2024 22:27:27 ( )
+#@(#)CDS: CPE v22.18-s071
+#@(#)CDS: IQuantus/TQuantus 21.2.2-s369 (64bit) Tue May 7 14:30:42 PDT 2024 (Linux 3.10.0-693.el7.x86_64)
+
+set_global _enable_mmmc_by_default_flow      $CTE::mmmc_default
+suppressMessage ENCEXT-2799
+win
+set enc_check_rename_command_name 1
+restoreDesign db/L03_floorplan.enc.dat rsa_apb
+addRing -nets {VDD VSS} -layer {top Metal5 bottom Metal5  left Metal4 right Metal4} -width 0.16 -spacing 0.32
+addStripe -nets {VDD VSS} -layer Metal4 -direction vertical -width 0.4 -spacing 0.4 -number_of_sets 4
+setLayerPreference Metal4 -isVisible 0
+setLayerPreference Metal4 -isVisible 1
+setLayerPreference Metal2 -isVisible 0
+setLayerPreference Metal2 -isVisible 1
+setLayerPreference Metal1 -isVisible 0
+setLayerPreference Metal1 -isVisible 1
+sroute -connect corePin
+verifyConnectivity -nets {VDD VSS} -type all -error 1000 -warning 50
+zoomBox -9.67800 22.97000 100.77200 155.41550
+zoomBox -3.37050 60.01650 54.28550 129.15450
+zoomBox 0.04000 78.98950 30.13700 115.08050
+zoomBox 1.47650 86.98500 19.96050 109.15000
+zoomBox 2.11850 90.51600 15.47350 106.53050
+selectWire 3.3600 3.4900 3.5200 133.3100 4 VSS
+deselectAll
+selectWire 3.8400 3.9700 4.0000 132.8300 4 VDD
+deselectAll
+selectWire 3.3600 3.4900 3.5200 133.3100 4 VSS
+deselectAll
+selectWire 3.8400 3.9700 4.0000 132.8300 4 VDD
+zoomBox 3.44350 95.53050 10.41550 103.89100
+zoomBox 3.65750 96.33700 9.58400 103.44350
+zoomBox 3.19800 94.56950 11.40050 104.40550
+zoomBox 2.90550 93.44500 12.55550 105.01700
+zoomBox 2.56150 92.12250 13.91450 105.73650
+pan -0.06450 94.09900
+pan -0.50050 99.80000
+zoomBox 2.81050 103.02100 12.46050 114.59300
+pan -0.31550 104.43850
+pan -0.32950 109.24300
+pan -0.13750 113.30650
+pan 0.26100 118.09750
+pan -0.05500 121.11750
+pan 0.20600 120.88400
+zoomBox -1.94100 119.31600 16.54550 141.48400
+zoomBox -6.64700 114.56850 23.45550 150.66600
+zoomBox -3.53350 118.38300 18.21550 144.46300
+zoomBox -0.40200 122.11950 12.95450 138.13600
+uiSetTool ruler
+zoomBox 0.66300 124.54500 10.31300 136.11700
+zoomBox 1.93350 127.06600 7.86000 134.17300
+zoomBox 2.90050 128.98400 5.99450 132.69400
+fit

@@ -1,0 +1,52 @@
+*** timeDesign #2 [begin] () : totSession cpu/real = 0:02:25.9/0:24:40.1 (0.1), mem = 4244.3M
+Start to check current routing status for nets...
+All nets are already routed correctly.
+End to check current routing status for nets (mem=4234.5M)
+*** Enable all active views. ***
+OPTC: user 20.0
+Starting delay calculation for Hold views
+AAE_INFO: opIsDesignInPostRouteState() is 0
+#################################################################################
+# Design Stage: PreRoute
+# Design Name: rsa_apb
+# Design Mode: 90nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: No SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Calculate delays in Single mode...
+Calculate delays in Single mode...
+Calculate delays in Single mode...
+Calculate delays in Single mode...
+Start delay calculation (fullDC) (1 T). (MEM=4244.32)
+Total number of fetched objects 3561
+AAE_INFO: Total number of nets for which stage creation was skipped for all views 0
+Total number of fetched objects 3561
+AAE_INFO: Total number of nets for which stage creation was skipped for all views 0
+End delay calculation. (MEM=4228.32 CPU=0:00:00.4 REAL=0:00:00.0)
+End delay calculation (fullDC). (MEM=4228.32 CPU=0:00:00.6 REAL=0:00:01.0)
+*** Done Building Timing Graph (cpu=0:00:00.8 real=0:00:01.0 totSessionCpu=0:02:27 mem=4228.3M)
+
+------------------------------------------------------------------
+          timeDesign Summary
+------------------------------------------------------------------
+
+Hold views included:
+ AV1 AV2 AV3 AV4 
+
++--------------------+---------+---------+---------+
+|     Hold mode      |   all   | reg2reg | default |
++--------------------+---------+---------+---------+
+|           WNS (ns):| -0.178  | -0.033  | -0.178  |
+|           TNS (ns):| -62.421 | -16.638 | -45.783 |
+|    Violating Paths:|  1424   |   715   |   709   |
+|          All Paths:|  2300   |  1414   |  1022   |
++--------------------+---------+---------+---------+
+
+Density: 70.212%
+Routing Overflow: 0.00% H and 0.00% V
+------------------------------------------------------------------
+Reported timing to dir ./timingReports
+Total CPU time: 0.98 sec
+Total Real time: 1.0 sec
+Total Memory Usage: 4218.527344 Mbytes

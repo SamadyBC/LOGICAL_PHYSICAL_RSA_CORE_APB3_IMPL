@@ -1,0 +1,579 @@
+**optDesign ... cpu = 0:00:00, real = 0:00:00, mem = 2485.1M, totSessionCpu=0:09:47 **
+*** optDesign #1 [begin] () : totSession cpu/real = 0:09:46.7/2:27:55.0 (0.1), mem = 3247.2M
+GigaOpt running with 1 threads.
+*** InitOpt #1 [begin] (optDesign #1) : totSession cpu/real = 0:09:46.7/2:27:55.0 (0.1), mem = 3247.2M
+**INFO: User settings:
+setDesignMode -bottomRoutingLayer                              1
+setDesignMode -topRoutingLayer                                 4
+setExtractRCMode -engine                                       preRoute
+setUsefulSkewMode -opt_skew_eco_route                          false
+setDelayCalMode -enable_high_fanout                            true
+setDelayCalMode -eng_enablePrePlacedFlow                       false
+setDelayCalMode -engine                                        aae
+setDelayCalMode -ignoreNetLoad                                 false
+setDelayCalMode -socv_accuracy_mode                            low
+setOptMode -opt_view_pruning_hold_views_active_list            { AV1 AV2 AV3 AV4 }
+setOptMode -opt_view_pruning_setup_views_active_list           { AV1 AV2 AV3 AV4 }
+setOptMode -opt_view_pruning_setup_views_persistent_list       { AV1}
+setOptMode -opt_view_pruning_tdgr_setup_views_persistent_list  { AV1}
+setOptMode -opt_drv_margin                                     0
+setOptMode -opt_drv                                            true
+setOptMode -opt_resize_flip_flops                              true
+setOptMode -opt_preserve_all_sequential                        false
+setOptMode -opt_setup_target_slack                             0
+setPlaceMode -macroPlaceMode                                   0
+setAnalysisMode -analysisType                                  single
+setAnalysisMode -checkType                                     setup
+setAnalysisMode -clkSrcPath                                    true
+setAnalysisMode -clockPropagation                              sdcControl
+setAnalysisMode -skew                                          true
+setAnalysisMode -usefulSkew                                    true
+setAnalysisMode -virtualIPO                                    false
+
+**INFO: setDesignMode -flowEffort standard -> setting 'setOptMode -allEndPoints true' for the duration of this command.
+Need call spDPlaceInit before registerPrioInstLoc.
+**optDesign ... cpu = 0:00:00, real = 0:00:00, mem = 2502.2M, totSessionCpu=0:09:47 **
+#optDebug: { P: 90 W: 7201 FE: standard PE: none LDR: 1}
+*** optDesign -postCTS ***
+DRC Margin: user margin 0.0
+Hold Target Slack: user slack 0
+Setup Target Slack: user slack 0;
+setUsefulSkewMode -opt_skew_eco_route false
+Start to check current routing status for nets...
+All nets are already routed correctly.
+End to check current routing status for nets (mem=3255.2M)
+
+Footprint cell information for calculating maxBufDist
+*info: There are 16 candidate Buffer cells
+*info: There are 19 candidate Inverter cells
+
+Compute RC Scale Done ...
+*** InitOpt #1 [finish] (optDesign #1) : cpu/real = 0:00:01.3/0:00:01.3 (1.0), totSession cpu/real = 0:09:47.9/2:27:56.3 (0.1), mem = 3255.2M
+
+=============================================================================================
+ Step TAT Report : InitOpt #1 / optDesign #1                                    22.18-s118_1
+=============================================================================================
+ Step Name                  Count        Real  (       % )      Step Total Real / CPU  Scale
+---------------------------------------------------------------------------------------------
+[ CellServerInit         ]      2   0:00:00.0  (   0.8 % )     0:00:00.0 /  0:00:00.0    1.9
+[ LibAnalyzerInit        ]      2   0:00:00.5  (  40.1 % )     0:00:00.5 /  0:00:00.5    1.0
+[ PowerInterfaceInit     ]      1   0:00:00.0  (   0.0 % )     0:00:00.0 /  0:00:00.0    0.0
+[ SteinerInterfaceInit   ]      1   0:00:00.3  (  22.2 % )     0:00:00.6 /  0:00:00.6    1.0
+[ ChannelGraphInit       ]      1   0:00:00.4  (  27.5 % )     0:00:00.4 /  0:00:00.4    1.0
+[ MetricInit             ]      1   0:00:00.0  (   0.0 % )     0:00:00.0 /  0:00:00.0    0.0
+[ DetailPlaceInit        ]      1   0:00:00.0  (   1.3 % )     0:00:00.0 /  0:00:00.0    1.2
+[ MISC                   ]          0:00:00.1  (   8.0 % )     0:00:00.1 /  0:00:00.1    1.1
+---------------------------------------------------------------------------------------------
+ InitOpt #1 TOTAL                   0:00:01.3  ( 100.0 % )     0:00:01.3 /  0:00:01.3    1.0
+---------------------------------------------------------------------------------------------
+GigaOpt Hold Optimizer is used
+GigaOpt Checkpoint: Internal optHold -postCts -maxLocalDensity 1.0 -numThreads 1 -nativePathGroupFlow -viewPruneEffortLevel 1
+Starting initialization (fixHold) cpu=0:00:00.0 real=0:00:00.0 totSessionCpu=0:09:48 mem=3255.2M ***
+*** BuildHoldData #1 [begin] (optDesign #1) : totSession cpu/real = 0:09:48.2/2:27:56.6 (0.1), mem = 3255.2M
+Saving timing graph ...
+**INFO: TG backup dir: /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/innovus_temp_80820_774d8396-c310-47b7-bf00-c64a6c3e64b8_rock8_aluno_JiI0fU/opt_timing_graph_0iFCDf
+**INFO: Disk Usage:
+Filesystem                1K-blocks      Used Available Use% Mounted on
+/dev/mapper/rl_rock8-root 943087728 298518168 605449872  34% /
+Done save timing graph
+**INFO: Disk Usage:
+Filesystem                1K-blocks      Used Available Use% Mounted on
+/dev/mapper/rl_rock8-root 943087728 298521360 605446680  34% /
+OPTC: user 20.0
+
+Active hold views:
+ AV4
+  Dominating endpoints: 2299
+  Dominating TNS: -62.018
+
+ AV3
+  Dominating endpoints: 1
+  Dominating TNS: -0.178
+
+Done building cte hold timing graph (fixHold) cpu=0:00:00.5 real=0:00:01.0 totSessionCpu=0:09:49 mem=3255.2M ***
+OPTC: user 20.0
+Done building hold timer [13446 node(s), 18709 edge(s), 2 view(s)] (fixHold) cpu=0:00:00.8 real=0:00:01.0 totSessionCpu=0:09:49 mem=3255.2M ***
+Restoring timing graph ...
+AAE_INFO: Resetting and re-constructing cache for AAE clocks ...
+Done restore timing graph
+Starting delay calculation for Setup views
+AAE_INFO: opIsDesignInPostRouteState() is 0
+#################################################################################
+# Design Stage: PreRoute
+# Design Name: rsa_apb
+# Design Mode: 90nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: No SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Calculate delays in Single mode...
+Calculate delays in Single mode...
+Calculate delays in Single mode...
+Calculate delays in Single mode...
+Start delay calculation (fullDC) (1 T). (MEM=3255.18)
+Total number of fetched objects 3561
+AAE_INFO: Total number of nets for which stage creation was skipped for all views 0
+Total number of fetched objects 3561
+AAE_INFO: Total number of nets for which stage creation was skipped for all views 0
+End delay calculation. (MEM=3223.18 CPU=0:00:00.4 REAL=0:00:01.0)
+End delay calculation (fullDC). (MEM=3223.18 CPU=0:00:00.5 REAL=0:00:01.0)
+*** Done Building Timing Graph (cpu=0:00:00.8 real=0:00:01.0 totSessionCpu=0:09:50 mem=3223.2M)
+Done building cte setup timing graph (fixHold) cpu=0:00:01.9 real=0:00:02.0 totSessionCpu=0:09:50 mem=3223.2M ***
+OPTC: m4 20.0 50.0 [ 500.0 20.0 50.0 ]
+OPTC: view 50.0:500.0 50.0:500.0 100.0:1000.0 100.0:1000.0 [ 0.0500 ]
+
+*Info: minBufDelay = 66.8 ps, libStdDelay = 38.0 ps, minBufSize = 6840000 (5.0)
+*Info: worst delay setup view: AV1 AV3 AV2 AV4
+
+------------------------------------------------------------------
+     Hold Opt Initial Summary
+------------------------------------------------------------------
+
+Setup views included:
+ AV1 AV2 AV3 AV4
+Hold views included:
+ AV1 AV2 AV3 AV4
+
++--------------------+---------+---------+---------+
+|     Setup mode     |   all   | reg2reg | default |
++--------------------+---------+---------+---------+
+|           WNS (ns):|  0.488  |  3.863  |  0.488  |
+|           TNS (ns):|  0.000  |  0.000  |  0.000  |
+|    Violating Paths:|    0    |    0    |    0    |
+|          All Paths:|  2300   |  1414   |  1022   |
++--------------------+---------+---------+---------+
+
++--------------------+---------+---------+---------+
+|     Hold mode      |   all   | reg2reg | default |
++--------------------+---------+---------+---------+
+|           WNS (ns):| -0.178  | -0.033  | -0.178  |
+|           TNS (ns):| -62.195 | -16.623 | -45.572 |
+|    Violating Paths:|  1424   |   715   |   709   |
+|          All Paths:|  2300   |  1414   |  1022   |
++--------------------+---------+---------+---------+
+
++----------------+-------------------------------+------------------+
+|                |              Real             |       Total      |
+|    DRVs        +------------------+------------+------------------|
+|                |  Nr nets(terms)  | Worst Vio  |  Nr nets(terms)  |
++----------------+------------------+------------+------------------+
+|   max_cap      |      0 (0)       |   0.000    |      0 (0)       |
+|   max_tran     |     46 (46)      |   -0.720   |     46 (46)      |
+|   max_fanout   |      0 (0)       |     0      |      0 (0)       |
+|   max_length   |      0 (0)       |     0      |      0 (0)       |
++----------------+------------------+------------+------------------+
+
+Density: 70.212%
+------------------------------------------------------------------
+**optDesign ... cpu = 0:00:04, real = 0:00:04, mem = 2570.6M, totSessionCpu=0:09:51 **
+*** BuildHoldData #1 [finish] (optDesign #1) : cpu/real = 0:00:02.6/0:00:02.7 (1.0), totSession cpu/real = 0:09:50.9/2:27:59.2 (0.1), mem = 3239.2M
+
+=============================================================================================
+ Step TAT Report : BuildHoldData #1 / optDesign #1                              22.18-s118_1
+=============================================================================================
+ Step Name                  Count        Real  (       % )      Step Total Real / CPU  Scale
+---------------------------------------------------------------------------------------------
+[ ViewPruning            ]      4   0:00:00.2  (   6.3 % )     0:00:00.2 /  0:00:00.2    1.1
+[ OptSummaryReport       ]      1   0:00:00.0  (   0.5 % )     0:00:00.1 /  0:00:00.1    1.0
+[ DrvReport              ]      1   0:00:00.0  (   1.6 % )     0:00:00.0 /  0:00:00.0    1.1
+[ SlackTraversorInit     ]      3   0:00:00.2  (   6.1 % )     0:00:00.2 /  0:00:00.2    1.0
+[ CellServerInit         ]      2   0:00:00.0  (   0.4 % )     0:00:00.0 /  0:00:00.0    0.9
+[ LibAnalyzerInit        ]      1   0:00:00.3  (   9.5 % )     0:00:00.3 /  0:00:00.3    1.0
+[ PowerInterfaceInit     ]      1   0:00:00.0  (   0.0 % )     0:00:00.0 /  0:00:00.0    0.0
+[ HoldTimerInit          ]      1   0:00:00.2  (   6.4 % )     0:00:00.2 /  0:00:00.2    1.0
+[ HoldInitFootPrintList  ]      1   0:00:00.0  (   0.0 % )     0:00:00.0 /  0:00:00.0    0.0
+[ ReportTranViolation    ]      1   0:00:00.0  (   0.9 % )     0:00:00.0 /  0:00:00.0    1.3
+[ ReportCapViolation     ]      1   0:00:00.0  (   0.5 % )     0:00:00.0 /  0:00:00.0    1.5
+[ HoldTimerNodeList      ]      1   0:00:00.0  (   1.9 % )     0:00:00.0 /  0:00:00.1    1.0
+[ UpdateTimingGraph      ]      5   0:00:00.1  (   3.0 % )     0:00:00.9 /  0:00:00.9    1.0
+[ FullDelayCalc          ]      1   0:00:00.7  (  25.6 % )     0:00:00.7 /  0:00:00.7    1.0
+[ TimingUpdate           ]     11   0:00:00.5  (  17.4 % )     0:00:00.5 /  0:00:00.5    1.0
+[ TimingReport           ]      2   0:00:00.0  (   1.8 % )     0:00:00.0 /  0:00:00.0    0.8
+[ IncrTimingUpdate       ]      1   0:00:00.0  (   0.0 % )     0:00:00.0 /  0:00:00.0    0.0
+[ SaveTimingGraph        ]      1   0:00:00.1  (   4.2 % )     0:00:00.1 /  0:00:00.1    1.0
+[ RestoreTimingGraph     ]      1   0:00:00.1  (   3.7 % )     0:00:00.1 /  0:00:00.1    1.0
+[ MISC                   ]          0:00:00.3  (  10.1 % )     0:00:00.3 /  0:00:00.3    0.9
+---------------------------------------------------------------------------------------------
+ BuildHoldData #1 TOTAL             0:00:02.7  ( 100.0 % )     0:00:02.7 /  0:00:02.6    1.0
+---------------------------------------------------------------------------------------------
+*** HoldOpt #1 [begin] (optDesign #1) : totSession cpu/real = 0:09:50.9/2:27:59.2 (0.1), mem = 3239.2M
+*info: Run optDesign holdfix with 1 thread.
+Info: 35 nets with fixed/cover wires excluded.
+Info: 35 clock nets excluded from IPO operation.
+Info: Done creating the CCOpt slew target map.
+
+*** Starting Core Fixing (fixHold) cpu=0:00:02.8 real=0:00:03.0 totSessionCpu=0:09:51 mem=3239.2M density=70.212% ***
+
+------------------------------------------------------------------
+     Start of Hold Fixing Timing Summary
+------------------------------------------------------------------
+
+Setup views included:
+ AV1 AV2 AV3 AV4 
+
++--------------------+---------+---------+---------+
+|     Setup mode     |   all   | reg2reg | default |
++--------------------+---------+---------+---------+
+|           WNS (ns):|  0.488  |  3.863  |  0.488  |
+|           TNS (ns):|  0.000  |  0.000  |  0.000  |
+|    Violating Paths:|    0    |    0    |    0    |
+|          All Paths:|  2300   |  1414   |  1022   |
++--------------------+---------+---------+---------+
+
+Density: 70.212%
+------------------------------------------------------------------
+
+Phase I ......
+Executing transform: ECO Safe Resize
++----+----------+----------+--------+-----------+----------------+---------+------------+---------+
+|Iter| Hold WNS | Hold TNS |  #VP   |  #Buffer  |  #Resize(F/F)  | Density |    Real    |   Mem   |
++----+----------+----------+--------+-----------+----------------+---------+------------+---------+
+|   0|    -0.178|    -62.20|    1423|          0|       0(     0)|   70.21%|   0:00:00.0|  3239.2M|
+|   1|    -0.178|    -62.20|    1423|          0|       0(     0)|   70.21%|   0:00:00.0|  3239.2M|
+**INFO:    Hold Timing Snapshot:
+**INFO:              All PG WNS: -0.178
+**INFO:              All PG TNS: -62.197
++----+----------+----------+--------+-----------+----------------+---------+------------+---------+
+Executing transform: AddBuffer + LegalResize
++----+----------+----------+--------+-----------+----------------+---------+------------+---------+
+|Iter| Hold WNS | Hold TNS |  #VP   |  #Buffer  |  #Resize(F/F)  | Density |    Real    |   Mem   |
++----+----------+----------+--------+-----------+----------------+---------+------------+---------+
+|   0|    -0.178|    -62.20|    1423|          0|       0(     0)|   70.21%|   0:00:00.0|  3239.2M|
+|   1|    -0.068|     -0.13|      32|        706|       0(     0)|   82.02%|   0:00:05.0|  3247.2M|
+|   2|    -0.001|     -0.01|      17|          6|       1(     1)|   82.16%|   0:00:01.0|  3247.2M|
+|   3|     0.000|      0.00|       0|          1|       0(     0)|   82.17%|   0:00:00.0|  3247.2M|
+**INFO:    Hold Timing Snapshot:
+**INFO:              All PG WNS: 0.000
+**INFO:              All PG TNS: 0.000
++----+----------+----------+--------+-----------+----------------+---------+------------+---------+
+
+*info:    Total 713 cells added for Phase I
+*info:        in which 0 is ripple commits (0.000%)
+*info:    Total 1 instances resized for Phase I
+*info:        in which 1 FF resizing 
+*info:        in which 0 ripple resizing (0.000%)
+
+------------------------------------------------------------------
+     After Phase I Timing Summary
+------------------------------------------------------------------
+
+Setup views included:
+ AV1 AV2 AV3 AV4 
+
++--------------------+---------+---------+---------+
+|     Setup mode     |   all   | reg2reg | default |
++--------------------+---------+---------+---------+
+|           WNS (ns):|  0.488  |  3.864  |  0.488  |
+|           TNS (ns):|  0.000  |  0.000  |  0.000  |
+|    Violating Paths:|    0    |    0    |    0    |
+|          All Paths:|  2300   |  1414   |  1022   |
++--------------------+---------+---------+---------+
+
+Density: 82.171%
+Routing Overflow: 0.00% H and 0.00% V
+------------------------------------------------------------------
+
+*** Finished Core Fixing (fixHold) cpu=0:00:08.7 real=0:00:09.0 totSessionCpu=0:09:57 mem=3247.2M density=82.171% ***
+
+*info:
+*info: Added a total of 713 cells to fix/reduce hold violation
+*info:
+*info: Summary: 
+*info:          198 cells of type 'CLKBUFX2' used
+*info:            1 cell  of type 'CLKBUFX3' used
+*info:          139 cells of type 'CLKBUFX4' used
+*info:          372 cells of type 'DLY1X1' used
+*info:            1 cell  of type 'DLY1X4' used
+*info:            1 cell  of type 'DLY2X4' used
+*info:            1 cell  of type 'DLY3X1' used
+*info:
+*info: Total 1 instances resized
+*info:       in which 1 FF resizing
+*info:
+
+*** Starting refinePlace (0:09:57 mem=3263.2M) ***
+Total net bbox length = 4.540e+04 (2.284e+04 2.256e+04) (ext = 8.725e+02)
+Move report: Detail placement moves 0 insts, mean move: 0.00 um, max move: 0.00 um 
+	Runtime: CPU: 0:00:00.1 REAL: 0:00:00.0 MEM: 3247.2MB
+Summary Report:
+Instances move: 0 (out of 4135 movable)
+Instances flipped: 0
+Mean displacement: 0.00 um
+Max displacement: 0.00 um 
+Total net bbox length = 4.540e+04 (2.284e+04 2.256e+04) (ext = 8.725e+02)
+Runtime: CPU: 0:00:00.1 REAL: 0:00:00.0 MEM: 3247.2MB
+*** Finished refinePlace (0:09:57 mem=3247.2M) ***
+*** maximum move = 0.00 um ***
+*** Finished re-routing un-routed nets (3247.2M) ***
+
+*** Finish Physical Update (cpu=0:00:00.1 real=0:00:00.0 mem=3247.2M) ***
+
+------------------------------------------------------------------
+     After refinePlace Timing Summary
+------------------------------------------------------------------
+
+Setup views included:
+ AV1 AV2 AV3 AV4 
+
++--------------------+---------+---------+---------+
+|     Setup mode     |   all   | reg2reg | default |
++--------------------+---------+---------+---------+
+|           WNS (ns):|  0.488  |  3.864  |  0.488  |
+|           TNS (ns):|  0.000  |  0.000  |  0.000  |
+|    Violating Paths:|    0    |    0    |    0    |
+|          All Paths:|  2300   |  1414   |  1022   |
++--------------------+---------+---------+---------+
+
+Density: 82.171%
+Routing Overflow: 0.00% H and 0.00% V
+------------------------------------------------------------------
+Capturing unweighted ref hold timing for Post CTS hold recovery....
+**INFO: 
+**INFO: Capturing REF timing for hold recovery ...
+**INFO:    Hold Timing Snapshot:
+**INFO:              All PG WNS: 0.000
+**INFO:              All PG TNS: 0.000
+*** Finish Post CTS Hold Fixing (cpu=0:00:08.8 real=0:00:09.0 totSessionCpu=0:09:57 mem=3247.2M density=82.171%) ***
+**INFO: total 3069 insts, 3094 nets marked don't touch
+**INFO: total 3069 insts, 3094 nets marked don't touch DB property
+**INFO: total 3069 insts, 3094 nets unmarked don't touch
+*** HoldOpt #1 [finish] (optDesign #1) : cpu/real = 0:00:06.2/0:00:06.2 (1.0), totSession cpu/real = 0:09:57.1/2:28:05.5 (0.1), mem = 3247.2M
+
+=============================================================================================
+ Step TAT Report : HoldOpt #1 / optDesign #1                                    22.18-s118_1
+=============================================================================================
+ Step Name                  Count        Real  (       % )      Step Total Real / CPU  Scale
+---------------------------------------------------------------------------------------------
+[ OptSummaryReport       ]      3   0:00:00.0  (   0.0 % )     0:00:00.1 /  0:00:00.1    1.1
+[ SlackTraversorInit     ]      2   0:00:00.0  (   0.4 % )     0:00:00.0 /  0:00:00.0    1.5
+[ PowerInterfaceInit     ]      1   0:00:00.0  (   0.0 % )     0:00:00.0 /  0:00:00.0    0.0
+[ PlacerInterfaceInit    ]      1   0:00:00.0  (   0.1 % )     0:00:00.0 /  0:00:00.0    1.0
+[ PlacerPlacementInit    ]      1   0:00:00.0  (   0.0 % )     0:00:00.0 /  0:00:00.0    0.0
+[ RouteCongInterfaceInit ]      1   0:00:00.0  (   0.1 % )     0:00:00.0 /  0:00:00.0    0.0
+[ SteinerInterfaceInit   ]      1   0:00:00.0  (   0.0 % )     0:00:00.0 /  0:00:00.0    0.0
+[ OptimizationStep       ]      2   0:00:00.0  (   0.1 % )     0:00:05.7 /  0:00:05.7    1.0
+[ OptSingleIteration     ]      6   0:00:00.0  (   0.1 % )     0:00:05.7 /  0:00:05.7    1.0
+[ OptGetWeight           ]      4   0:00:00.0  (   0.0 % )     0:00:00.0 /  0:00:00.0    0.0
+[ OptEval                ]      4   0:00:03.1  (  50.4 % )     0:00:03.1 /  0:00:03.1    1.0
+[ OptCommit              ]      4   0:00:00.1  (   2.0 % )     0:00:02.6 /  0:00:02.6    1.0
+[ PostCommitDelayUpdate  ]      8   0:00:00.1  (   1.0 % )     0:00:00.5 /  0:00:00.5    1.0
+[ IncrDelayCalc          ]     44   0:00:00.4  (   6.3 % )     0:00:00.4 /  0:00:00.4    1.0
+[ HoldReEval             ]      7   0:00:01.7  (  27.6 % )     0:00:01.7 /  0:00:01.7    1.0
+[ UpdateHoldTimer        ]      4   0:00:00.0  (   0.0 % )     0:00:00.0 /  0:00:00.0    0.0
+[ HoldDelayCalc          ]      4   0:00:00.0  (   0.1 % )     0:00:00.0 /  0:00:00.0    0.0
+[ HoldRefreshTiming      ]      2   0:00:00.0  (   0.0 % )     0:00:00.0 /  0:00:00.0    0.0
+[ HoldValidateSetup      ]      4   0:00:00.0  (   0.0 % )     0:00:00.0 /  0:00:00.0    0.0
+[ HoldValidateHold       ]      2   0:00:00.0  (   0.0 % )     0:00:00.0 /  0:00:00.0    0.0
+[ HoldCollectNode        ]      8   0:00:00.0  (   0.5 % )     0:00:00.0 /  0:00:00.0    0.3
+[ HoldSortNodeList       ]      7   0:00:00.0  (   0.0 % )     0:00:00.0 /  0:00:00.0    0.0
+[ HoldBottleneckCount    ]      5   0:00:00.0  (   0.6 % )     0:00:00.0 /  0:00:00.0    0.8
+[ HoldCacheNodeWeight    ]      4   0:00:00.0  (   0.2 % )     0:00:00.0 /  0:00:00.0    2.0
+[ HoldBuildSlackGraph    ]      4   0:00:00.0  (   0.1 % )     0:00:00.0 /  0:00:00.0    0.0
+[ HoldDBCommit           ]     15   0:00:00.1  (   1.2 % )     0:00:00.1 /  0:00:00.1    0.9
+[ HoldTimerCalcSummary   ]      7   0:00:00.0  (   0.0 % )     0:00:00.0 /  0:00:00.0    0.0
+[ RefinePlace            ]      1   0:00:00.1  (   2.1 % )     0:00:00.1 /  0:00:00.1    0.9
+[ DetailPlaceInit        ]      1   0:00:00.0  (   0.2 % )     0:00:00.0 /  0:00:00.0    0.9
+[ UpdateTimingGraph      ]      3   0:00:00.0  (   0.0 % )     0:00:00.0 /  0:00:00.0    0.0
+[ TimingUpdate           ]      7   0:00:00.0  (   0.1 % )     0:00:00.0 /  0:00:00.0    0.0
+[ TimingReport           ]      3   0:00:00.1  (   1.2 % )     0:00:00.1 /  0:00:00.1    1.0
+[ IncrTimingUpdate       ]     13   0:00:00.2  (   3.1 % )     0:00:00.2 /  0:00:00.2    1.0
+[ MISC                   ]          0:00:00.1  (   2.4 % )     0:00:00.1 /  0:00:00.2    1.0
+---------------------------------------------------------------------------------------------
+ HoldOpt #1 TOTAL                   0:00:06.2  ( 100.0 % )     0:00:06.2 /  0:00:06.2    1.0
+---------------------------------------------------------------------------------------------
+*** Steiner Routed Nets: 33.201%; Threshold: 100; Threshold for Hold: 100
+Re-routed 0 nets
+GigaOpt_HOLD: Recover setup timing after hold fixing
+GigaOpt_HOLD: max_tran 46 => 46, max_cap 0 => 0 (threshold 10) - Skip drv recovery
+GigaOpt: WNS changes after routing: 0.000 -> 0.000 (bump = 0.0)
+GigaOpt: WNS bump threshold: 0.0209
+GigaOpt: Skipping postEco optimization
+GigaOpt: WNS changes after postEco optimization: 0.000 -> 0.000 (bump = 0.0)
+GigaOpt: Skipping nonLegal postEco optimization
+
+Active setup views:
+ AV1
+  Dominating endpoints: 214
+  Dominating TNS: -0.000
+
+OPTC: user 20.0
+OPTC: user 20.0
+**WARN: (IMPPTN-1250):	Pin placement has been enabled on metal layer 1.
+Type 'man IMPPTN-1250' for more detail.
+**WARN: (IMPPTN-1250):	Pin placement has been enabled on metal layer 1.
+Type 'man IMPPTN-1250' for more detail.
+[NR-eGR] Early global route reroute all routable nets
+[NR-eGR] Track table information for default rule: 
+[NR-eGR] Metal1 has single uniform track structure
+[NR-eGR] Metal2 has single uniform track structure
+[NR-eGR] Metal3 has single uniform track structure
+[NR-eGR] Metal4 has single uniform track structure
+[NR-eGR] Metal5 has single uniform track structure
+[NR-eGR] Metal6 has single uniform track structure
+[NR-eGR] Metal7 has single uniform track structure
+[NR-eGR] Metal8 has single uniform track structure
+[NR-eGR] Metal9 has single uniform track structure
+[NR-eGR] Metal10 has single uniform track structure
+[NR-eGR] Metal11 has single uniform track structure
+[NR-eGR] Read 2883 PG shapes
+[NR-eGR] Read 0 clock shapes
+[NR-eGR] Read 0 other shapes
+[NR-eGR] #Routing Blockages  : 0
+[NR-eGR] #Bump Blockages     : 0
+[NR-eGR] #Instance Blockages : 163881
+[NR-eGR] #PG Blockages       : 2883
+[NR-eGR] #Halo Blockages     : 0
+[NR-eGR] #Boundary Blockages : 0
+[NR-eGR] #Clock Blockages    : 0
+[NR-eGR] #Other Blockages    : 0
+[NR-eGR] Num Prerouted Nets = 35  Num Prerouted Wires = 2598
+[NR-eGR] Read 4274 nets ( ignored 35 )
+[NR-eGR] ============ Routing rule table ============
+[NR-eGR] Rule id: 0  Rule name: (Default)  Nets: 4239
+[NR-eGR] ========================================
+[NR-eGR] 
+[NR-eGR] Layer group 1: route 4239 net(s) in layer range [1, 4]
+[NR-eGR] Early Global Route overflow of layer group 1: 0.18% H + 0.00% V. EstWL: 4.966182e+04um
+[NR-eGR] Congestion Analysis By layer: (blocked Gcells are excluded) 
+[NR-eGR]                        OverCon            
+[NR-eGR]                         #Gcell     %Gcell
+[NR-eGR]        Layer               (1)    OverCon
+[NR-eGR] ----------------------------------------------
+[NR-eGR]  Metal1 ( 1)         5( 0.50%)   ( 0.50%) 
+[NR-eGR]  Metal2 ( 2)         1( 0.02%)   ( 0.02%) 
+[NR-eGR]  Metal3 ( 3)         0( 0.00%)   ( 0.00%) 
+[NR-eGR]  Metal4 ( 4)         0( 0.00%)   ( 0.00%) 
+[NR-eGR] ----------------------------------------------
+[NR-eGR]        Total         6( 0.03%)   ( 0.03%) 
+[NR-eGR] 
+[NR-eGR] Overflow after Early Global Route 0.00% H + 0.00% V
+[NR-eGR] Finished Early Global Route kernel ( CPU: 0.07 sec, Real: 0.07 sec, Curr Mem: 3.04 MB )
+[hotspot] +------------+---------------+---------------+
+[hotspot] |            |   max hotspot | total hotspot |
+[hotspot] +------------+---------------+---------------+
+[hotspot] | normalized |          0.00 |          0.00 |
+[hotspot] +------------+---------------+---------------+
+Local HotSpot Analysis: normalized max congestion hotspot area = 0.00, normalized total congestion hotspot area = 0.00 (area is in unit of 4 std-cell row bins)
+[hotspot] Hotspot report including placement blocked areas
+[hotspot] +------------+---------------+---------------+
+[hotspot] |            |   max hotspot | total hotspot |
+[hotspot] +------------+---------------+---------------+
+[hotspot] | normalized |          0.00 |          0.00 |
+[hotspot] +------------+---------------+---------------+
+Local HotSpot Analysis (blockage included): normalized max congestion hotspot area = 0.00, normalized total congestion hotspot area = 0.00 (area is in unit of 4 std-cell row bins)
+Reported timing to dir ./timingReports
+**optDesign ... cpu = 0:00:11, real = 0:00:10, mem = 2559.3M, totSessionCpu=0:09:57 **
+Starting delay calculation for Hold views
+AAE_INFO: opIsDesignInPostRouteState() is 0
+#################################################################################
+# Design Stage: PreRoute
+# Design Name: rsa_apb
+# Design Mode: 90nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: No SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Calculate delays in Single mode...
+Calculate delays in Single mode...
+Start delay calculation (fullDC) (1 T). (MEM=3239.18)
+Total number of fetched objects 4274
+AAE_INFO: Total number of nets for which stage creation was skipped for all views 0
+Total number of fetched objects 4274
+AAE_INFO: Total number of nets for which stage creation was skipped for all views 0
+End delay calculation. (MEM=3223.18 CPU=0:00:00.3 REAL=0:00:00.0)
+End delay calculation (fullDC). (MEM=3223.18 CPU=0:00:00.4 REAL=0:00:00.0)
+*** Done Building Timing Graph (cpu=0:00:00.6 real=0:00:01.0 totSessionCpu=0:09:58 mem=3223.2M)
+Starting delay calculation for Setup views
+AAE_INFO: opIsDesignInPostRouteState() is 0
+#################################################################################
+# Design Stage: PreRoute
+# Design Name: rsa_apb
+# Design Mode: 90nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: No SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Calculate delays in Single mode...
+Start delay calculation (fullDC) (1 T). (MEM=3223.18)
+Total number of fetched objects 4274
+AAE_INFO: Total number of nets for which stage creation was skipped for all views 0
+End delay calculation. (MEM=3223.18 CPU=0:00:00.2 REAL=0:00:01.0)
+End delay calculation (fullDC). (MEM=3223.18 CPU=0:00:00.2 REAL=0:00:01.0)
+*** Done Building Timing Graph (cpu=0:00:00.5 real=0:00:01.0 totSessionCpu=0:09:59 mem=3223.2M)
+
+------------------------------------------------------------------
+     optDesign Final Summary
+------------------------------------------------------------------
+
+Setup views included:
+ AV1 
+Hold views included:
+ AV4 AV3
+
++--------------------+---------+---------+---------+
+|     Setup mode     |   all   | reg2reg | default |
++--------------------+---------+---------+---------+
+|           WNS (ns):|  0.488  |  3.864  |  0.488  |
+|           TNS (ns):|  0.000  |  0.000  |  0.000  |
+|    Violating Paths:|    0    |    0    |    0    |
+|          All Paths:|  2300   |  1414   |  1022   |
++--------------------+---------+---------+---------+
+
++--------------------+---------+---------+---------+
+|     Hold mode      |   all   | reg2reg | default |
++--------------------+---------+---------+---------+
+|           WNS (ns):| -0.000  | -0.000  |  0.021  |
+|           TNS (ns):| -0.000  |  0.000  |  0.000  |
+|    Violating Paths:|    5    |    5    |    0    |
+|          All Paths:|  2300   |  1414   |  1022   |
++--------------------+---------+---------+---------+
+
++----------------+-------------------------------+------------------+
+|                |              Real             |       Total      |
+|    DRVs        +------------------+------------+------------------|
+|                |  Nr nets(terms)  | Worst Vio  |  Nr nets(terms)  |
++----------------+------------------+------------+------------------+
+|   max_cap      |      0 (0)       |   0.000    |      0 (0)       |
+|   max_tran     |     46 (46)      |   -0.720   |     46 (46)      |
+|   max_fanout   |      0 (0)       |     0      |      0 (0)       |
+|   max_length   |      0 (0)       |     0      |      0 (0)       |
++----------------+------------------+------------+------------------+
+
+Density: 82.171%
+Routing Overflow: 0.00% H and 0.00% V
+------------------------------------------------------------------
+**optDesign ... cpu = 0:00:12, real = 0:00:12, mem = 2601.5M, totSessionCpu=0:09:59 **
+*** Finished optDesign ***
+Info: Summary of CRR changes:
+      - Timing transform commits:       0
+Info: Destroy the CCOpt slew target map.
+*** optDesign #1 [finish] () : cpu/real = 0:00:12.4/0:00:12.5 (1.0), totSession cpu/real = 0:09:59.0/2:28:07.5 (0.1), mem = 3239.2M
+
+=============================================================================================
+ Final TAT Report : optDesign #1                                                22.18-s118_1
+=============================================================================================
+ Step Name                  Count        Real  (       % )      Step Total Real / CPU  Scale
+---------------------------------------------------------------------------------------------
+[ InitOpt                ]      1   0:00:01.3  (  10.2 % )     0:00:01.3 /  0:00:01.3    1.0
+[ HoldOpt                ]      1   0:00:06.0  (  48.0 % )     0:00:06.2 /  0:00:06.2    1.0
+[ ViewPruning            ]      7   0:00:00.2  (   1.7 % )     0:00:00.2 /  0:00:00.2    1.1
+[ BuildHoldData          ]      1   0:00:01.2  (   9.3 % )     0:00:02.7 /  0:00:02.6    1.0
+[ OptSummaryReport       ]      5   0:00:00.2  (   1.9 % )     0:00:01.8 /  0:00:01.7    0.9
+[ DrvReport              ]      2   0:00:00.2  (   1.5 % )     0:00:00.2 /  0:00:00.1    0.5
+[ SlackTraversorInit     ]      4   0:00:00.0  (   0.4 % )     0:00:00.0 /  0:00:00.1    1.0
+[ CellServerInit         ]      2   0:00:00.0  (   0.1 % )     0:00:00.0 /  0:00:00.0    0.0
+[ LibAnalyzerInit        ]      1   0:00:00.3  (   2.0 % )     0:00:00.3 /  0:00:00.3    1.0
+[ ReportTranViolation    ]      1   0:00:00.0  (   0.2 % )     0:00:00.0 /  0:00:00.0    1.5
+[ ReportCapViolation     ]      1   0:00:00.0  (   0.1 % )     0:00:00.0 /  0:00:00.0    0.6
+[ RefinePlace            ]      1   0:00:00.1  (   1.0 % )     0:00:00.1 /  0:00:00.1    0.9
+[ DetailPlaceInit        ]      1   0:00:00.0  (   0.1 % )     0:00:00.0 /  0:00:00.0    1.5
+[ EarlyGlobalRoute       ]      1   0:00:00.1  (   0.6 % )     0:00:00.1 /  0:00:00.1    0.9
+[ UpdateTimingGraph      ]     12   0:00:00.3  (   2.3 % )     0:00:02.1 /  0:00:02.1    1.0
+[ FullDelayCalc          ]      3   0:00:01.5  (  11.9 % )     0:00:01.5 /  0:00:01.5    1.0
+[ TimingUpdate           ]     28   0:00:00.7  (   5.2 % )     0:00:00.7 /  0:00:00.7    1.0
+[ TimingReport           ]      7   0:00:00.2  (   1.4 % )     0:00:00.2 /  0:00:00.2    0.9
+[ GenerateReports        ]      2   0:00:00.1  (   0.8 % )     0:00:00.1 /  0:00:00.1    1.2
+[ MISC                   ]          0:00:00.1  (   1.1 % )     0:00:00.1 /  0:00:00.1    1.1
+---------------------------------------------------------------------------------------------
+ optDesign #1 TOTAL                 0:00:12.5  ( 100.0 % )     0:00:12.5 /  0:00:12.4    1.0
+---------------------------------------------------------------------------------------------

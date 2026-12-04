@@ -1,0 +1,156 @@
+*----------------------------------------------------------------------------------------
+*	Innovus 22.18-s118_1 (64bit) 04/28/2025 11:32 (Linux 3.10.0-693.el7.x86_64)
+*	
+*
+* 	Date & Time:	2026-Dec-01 14:02:08 (2026-Dec-01 17:02:08 GMT)
+*
+*----------------------------------------------------------------------------------------
+*
+*	Design: rsa_apb
+*
+*	Liberty Libraries used: 
+*	        AV1: /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L08_final_fix_optmized.enc.dat/libs/mmmc/slow_vdd1v0_basicCells.lib
+*
+*	Power Domain used: 
+*              Rail:        VDD      Voltage:        0.9 
+*
+*       Power View : AV1
+*
+*       User-Defined Activity : N.A.
+*
+*	Switching Activity File used: 
+*	        ../sim_sdf_genus/rsa_apb_tb.vcd
+*                    Vcd Window used(Start Time, Stop Time):  (36710.000000,59130.000000) 
+*                     Vcd Scale Factor: 1 
+* *                    Design annotation coverage: 0/4347 = 0% 
+*
+*       Hierarchical Global Activity: N.A.
+*
+*       Global Activity: N.A.
+*
+*       Sequential Element Activity: N.A.
+*
+*       Primary Input Activity: 0.200000
+*
+*       Default icg ratio: N.A.
+*
+*       Global Comb ClockGate Ratio: N.A.
+*
+*	Power Units = 1mW
+*
+*	Time Units = 1e-09 secs 
+*
+*       report_power -outfile rpt/L11/potencia_clock.rpt -clock_network all
+*
+-----------------------------------------------------------------------------------------
+
+
+Total Power 
+-----------------------------------------------------------------------------------------
+Total Internal Power:        0.15934291 	   78.4995%
+Total Switching Power:       0.04336974 	   21.3659%
+Total Leakage Power:         0.00027337 	    0.1347%
+Total Power:                 0.20298602 
+-----------------------------------------------------------------------------------------
+
+
+Group                           Internal   Switching     Leakage       Total  Percentage 
+                                Power      Power         Power         Power  (%)        
+-----------------------------------------------------------------------------------------
+Sequential                        0.1282    0.003535   9.091e-05      0.1319       64.96 
+Macro                                  0           0           0           0           0 
+IO                                     0           0           0           0           0 
+Combinational                    0.01832     0.01092   0.0001786     0.02942       14.49 
+Clock (Combinational)            0.01279     0.02892   3.874e-06     0.04171       20.55 
+Clock (Sequential)                     0           0           0           0           0 
+-----------------------------------------------------------------------------------------
+Total                             0.1593     0.04337   0.0002734       0.203         100 
+-----------------------------------------------------------------------------------------
+
+
+Clock                           Internal   Switching     Leakage       Total  Percentage 
+                                Power      Power         Power         Power  (%)        
+-----------------------------------------------------------------------------------------
+PCLK                             0.01279     0.02892   3.874e-06     0.04171       20.55 
+-----------------------------------------------------------------------------------------
+Total (excluding duplicates)     0.01279     0.02892   3.874e-06     0.04171       20.55 
+-----------------------------------------------------------------------------------------
+Clock: PCLK
+Clock Period: 0.010000 usec 
+Clock Toggle Rate:   199.9554 Mhz 
+Clock Static Probability:  0.5000
+
+
+
+Rail                  Voltage   Internal   Switching     Leakage       Total  Percentage 
+                                Power      Power         Power         Power  (%)        
+-----------------------------------------------------------------------------------------
+VDD                       0.9     0.1593     0.04337   0.0002734       0.203         100 
+
+ 
+ 
+Instance Power Report for PCLK clock network
+
+Instance                      Max Toggles   Total Toggles   Internal   Switching     Leakage       Total  Percentage    Cell
+                              Input Pins    Output Pins     Power      Power         Power         Power  (%)           Name
+----------------------------------------------------------------------------------------------------------------------------
+CTS_ccl_a_buf_00008                 2e+08           2e+08  0.0003785    0.001004   1.147e-07    0.001383      0.6814    CLKBUFX4
+CTS_ccl_a_buf_00034                 2e+08           2e+08  0.0003785   0.0009592   1.147e-07    0.001338      0.6591    CLKBUFX4
+CTS_ccl_a_buf_00027                 2e+08           2e+08  0.0003785   0.0009515   1.147e-07     0.00133      0.6553    CLKBUFX4
+CTS_ccl_a_buf_00011                 2e+08           2e+08  0.0003785   0.0009448   1.147e-07    0.001323       0.652    CLKBUFX4
+CTS_ccl_a_buf_00014                 2e+08           2e+08  0.0003785     0.00094   1.147e-07    0.001319      0.6496    CLKBUFX4
+CTS_ccl_a_buf_00005                 2e+08           2e+08  0.0003785   0.0009286   1.147e-07    0.001307       0.644    CLKBUFX4
+CTS_ccl_a_buf_00031                 2e+08           2e+08  0.0003785   0.0009159   1.147e-07    0.001294      0.6377    CLKBUFX4
+CTS_ccl_a_buf_00001                 2e+08           2e+08  0.0003785   0.0008946   1.147e-07    0.001273      0.6272    CLKBUFX4
+CTS_ccl_a_buf_00033                 2e+08           2e+08  0.0003785   0.0008944   1.147e-07    0.001273      0.6272    CLKBUFX4
+CTS_ccl_a_buf_00012                 2e+08           2e+08  0.0003785   0.0008931   1.147e-07    0.001272      0.6265    CLKBUFX4
+CTS_ccl_a_buf_00026                 2e+08           2e+08  0.0003785   0.0008672   1.147e-07    0.001246      0.6138    CLKBUFX4
+CTS_ccl_a_buf_00025                 2e+08           2e+08  0.0003785   0.0008581   1.147e-07    0.001237      0.6093    CLKBUFX4
+CTS_ccl_a_buf_00002                 2e+08           2e+08  0.0003785   0.0008567   1.147e-07    0.001235      0.6086    CLKBUFX4
+CTS_ccl_a_buf_00017                 2e+08           2e+08  0.0003785   0.0008566   1.147e-07    0.001235      0.6085    CLKBUFX4
+CTS_ccl_a_buf_00024                 2e+08           2e+08  0.0003785   0.0008536   1.147e-07    0.001232       0.607    CLKBUFX4
+CTS_ccl_a_buf_00013                 2e+08           2e+08  0.0003785   0.0008527   1.147e-07    0.001231      0.6066    CLKBUFX4
+CTS_ccl_a_buf_00018                 2e+08           2e+08  0.0003785   0.0008518   1.147e-07     0.00123      0.6061    CLKBUFX4
+CTS_ccl_a_buf_00023                 2e+08           2e+08  0.0003785   0.0008508   1.147e-07    0.001229      0.6057    CLKBUFX4
+CTS_ccl_a_buf_00003                 2e+08           2e+08  0.0003785   0.0008426   1.147e-07    0.001221      0.6016    CLKBUFX4
+CTS_ccl_a_buf_00029                 2e+08           2e+08  0.0003785   0.0008356   1.147e-07    0.001214      0.5982    CLKBUFX4
+CTS_ccl_a_buf_00020                 2e+08           2e+08  0.0003785   0.0008356   1.147e-07    0.001214      0.5982    CLKBUFX4
+CTS_ccl_a_buf_00032                 2e+08           2e+08  0.0003785   0.0008349   1.147e-07    0.001213      0.5978    CLKBUFX4
+CTS_ccl_a_buf_00021                 2e+08           2e+08  0.0003785   0.0008264   1.147e-07    0.001205      0.5937    CLKBUFX4
+CTS_ccl_a_buf_00010                 2e+08           2e+08  0.0003785   0.0008258   1.147e-07    0.001204      0.5933    CLKBUFX4
+CTS_ccl_a_buf_00015                 2e+08           2e+08  0.0003785   0.0008154   1.147e-07    0.001194      0.5882    CLKBUFX4
+CTS_ccl_a_buf_00028                 2e+08           2e+08  0.0003785   0.0008126   1.147e-07    0.001191      0.5868    CLKBUFX4
+CTS_ccl_a_buf_00019                 2e+08           2e+08  0.0003785   0.0008117   1.147e-07     0.00119      0.5864    CLKBUFX4
+CTS_ccl_a_buf_00007                 2e+08           2e+08  0.0003785   0.0008109   1.147e-07    0.001189       0.586    CLKBUFX4
+CTS_ccl_a_buf_00022                 2e+08           2e+08  0.0003785   0.0007981   1.147e-07    0.001177      0.5797    CLKBUFX4
+CTS_ccl_a_buf_00009                 2e+08           2e+08  0.0003785   0.0007815   1.147e-07     0.00116      0.5715    CLKBUFX4
+CTS_ccl_a_buf_00006                 2e+08           2e+08  0.0003785   0.0007791   1.147e-07    0.001158      0.5703    CLKBUFX4
+CTS_ccl_a_buf_00004                 2e+08           2e+08  0.0003785   0.0007692   1.147e-07    0.001148      0.5654    CLKBUFX4
+CTS_ccl_a_buf_00016                 2e+08           2e+08  0.0003784   0.0007457   1.147e-07    0.001124      0.5539    CLKBUFX4
+CTS_ccl_a_buf_00030                 2e+08           2e+08  0.0002978   0.0006188   8.897e-08   0.0009167      0.4516    CLKBUFX3
+----------------------------------------------------------------------------------------------------------------------------
+Total                                                        0.01279     0.02892   3.874e-06     0.04171       20.55    
+
+ 
+ 
+Master Clock Power including generated clocks
+--------------------------------------------------------------------------------
+PCLK has total 34 instances
+generated clocks:
+                        0.01279     0.02892   3.874e-06    0.04171      20.55%
+--------------------------------------------------------------------------------
+Clock network has total 34 instances
+                        0.01279     0.02892   3.874e-06    0.04171      20.55%
+
+
+-----------------------------------------------------------------------------------------
+*	Power Distribution Summary: 
+*                Highest Average Power:       CTS_ccl_a_buf_00008 (CLKBUFX4):         0.001383 
+*                Highest Leakage Power:              g15391__2398 (OR2X8):        2.879e-07 
+*          Total Cap:      9.28302e-12 F
+*          Total instances in design:  4240
+*          Total instances in design with no power:     0
+*          Total instances in design with no activity:     0
+*          Total Fillers and Decap:     0
+-----------------------------------------------------------------------------------------
+

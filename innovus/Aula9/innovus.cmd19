@@ -1,0 +1,52 @@
+#######################################################
+#                                                     
+#  Innovus Command Logging File                     
+#  Created on Wed Nov 25 15:44:53 2026                
+#                                                     
+#######################################################
+
+#@(#)CDS: Innovus v22.18-s118_1 (64bit) 04/28/2025 11:32 (Linux 3.10.0-693.el7.x86_64)
+#@(#)CDS: NanoRoute 22.18-s118_1 NR250220-2048/22_18-UB (database version 18.20.629) {superthreading v2.20}
+#@(#)CDS: AAE 22.18-s011 (64bit) 04/28/2025 (Linux 3.10.0-693.el7.x86_64)
+#@(#)CDS: CTE 22.18-s039_1 () Feb 18 2025 04:04:55 ( )
+#@(#)CDS: SYNTECH 22.18-s005_1 () Nov 27 2024 22:27:27 ( )
+#@(#)CDS: CPE v22.18-s071
+#@(#)CDS: IQuantus/TQuantus 21.2.2-s369 (64bit) Tue May 7 14:30:42 PDT 2024 (Linux 3.10.0-693.el7.x86_64)
+
+set_global _enable_mmmc_by_default_flow      $CTE::mmmc_default
+suppressMessage ENCEXT-2799
+win
+set enc_check_rename_command_name 1
+restoreDesign db/L07_route.enc.dat rsa_apb
+timeDesign -postRoute -expandedViews -outDir rpt/L07_setup
+timeDesign -postRoute -hold -expandedViews -outDir rpt/L07_hold
+optDesign -postRoute -hold
+timeDesign -postRoute -hold -expandedViews -outDir rpt/L07_hold_opt
+addFiller -cell { FILL1 FILL2 FILL4 FILL8 FILL16 FILL32 FILL64 } -prefix FILL
+ecoRoute -target
+verifyConnectivity -type regular -geomConnect -error 1000 -warning 50
+verifyConnectivity -nets {VDD VSS} -type all -error 1000 -warning 50
+verify_drc
+ecoRoute
+verifyConnectivity -type regular -geomConnect -error 1000 -warning 50
+verifyConnectivity -nets {VDD VSS} -type all -error 1000 -warning 50
+verify_drc
+setLayerPreference violation -isVisible 1
+violationBrowser -all -no_display_false -displayByLayer
+zoomBox 125.67 96.2 126.675 97.265
+zoomBox 125.51 96.125 126.575 97.2
+zoomBox 11.91 116.645 12.975 117.72
+zoomBox 12.07 116.72 13.075 117.785
+zoomBox 11.91 116.645 12.975 117.72
+zoomBox 103.11 89.285 104.175 90.36
+zoomBox 11.91 116.645 12.975 117.72
+zoomBox 11.91 116.645 12.975 117.72
+zoomBox 11.91 116.645 12.975 117.72
+getNanoRouteMode -routeStrictlyHonorNonDefaultRule -quiet
+getDesignMode -topRoutingLayer -quiet
+getDesignMode -bottomRoutingLayer -quiet
+editDelete -net FE_PHN209_result_2
+ecoRoute
+violationBrowser -all -no_display_false -displayByLayer
+timeDesign -postRoute -hold -expandedViews -outDir rpt_opt/L08_hold_opt
+violationBrowserClose

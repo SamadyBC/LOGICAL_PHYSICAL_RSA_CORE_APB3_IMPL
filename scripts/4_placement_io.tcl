@@ -1,0 +1,1 @@
+../../ilf_fluxo/scripts/4_placement_io.tcl

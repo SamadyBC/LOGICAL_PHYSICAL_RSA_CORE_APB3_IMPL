@@ -1,0 +1,35 @@
+#######################################################
+#                                                     
+#  Innovus Command Logging File                     
+#  Created on Tue Dec  1 13:43:48 2026                
+#                                                     
+#######################################################
+
+#@(#)CDS: Innovus v22.18-s118_1 (64bit) 04/28/2025 11:32 (Linux 3.10.0-693.el7.x86_64)
+#@(#)CDS: NanoRoute 22.18-s118_1 NR250220-2048/22_18-UB (database version 18.20.629) {superthreading v2.20}
+#@(#)CDS: AAE 22.18-s011 (64bit) 04/28/2025 (Linux 3.10.0-693.el7.x86_64)
+#@(#)CDS: CTE 22.18-s039_1 () Feb 18 2025 04:04:55 ( )
+#@(#)CDS: SYNTECH 22.18-s005_1 () Nov 27 2024 22:27:27 ( )
+#@(#)CDS: CPE v22.18-s071
+#@(#)CDS: IQuantus/TQuantus 21.2.2-s369 (64bit) Tue May 7 14:30:42 PDT 2024 (Linux 3.10.0-693.el7.x86_64)
+
+set_global _enable_mmmc_by_default_flow      $CTE::mmmc_default
+suppressMessage ENCEXT-2799
+win
+set enc_check_rename_command_name 1
+restoreDesign db/L08_final_fix_optmized.enc.dat rsa_apb
+help read_activity_file
+set_power_analysis_mode -reset
+set_power_analysis_mode -method static -analysis_view AV1 -corner max
+set_power_output_dir rpt/L11
+read_activity_file -reset
+set_default_switching_activity -reset
+set_default_switching_activity -input_activity 0.2 -period 10.0
+report_power -outfile rpt/L11/potencia_sem_vetores.rpt
+read_activity_file -reset
+read_activity_file -format VCD -scope rsa_apb_tb/uut -start 36710ns -end 59130ns ../sim_sdf_genus/rsa_apb_tb.vcd
+report_power -outfile rpt/L11/potencia_vcd.rpt
+report_power -hierarchy all -outfile rpt/L11/potencia_vcd_hier.rpt
+help report_power
+report_power -instances all -format detailed -sort total -power_unit mW -no_wrap -outfile rpt/L11/potencia_vcd_instancias.rpt
+report_power -clock_network all -power_unit mW -outfile rpt/L11/potencia_clock.rpt

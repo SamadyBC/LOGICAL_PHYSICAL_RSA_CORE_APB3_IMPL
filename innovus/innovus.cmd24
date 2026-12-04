@@ -1,0 +1,42 @@
+#######################################################
+#                                                     
+#  Innovus Command Logging File                     
+#  Created on Thu Nov 26 14:16:32 2026                
+#                                                     
+#######################################################
+
+#@(#)CDS: Innovus v22.18-s118_1 (64bit) 04/28/2025 11:32 (Linux 3.10.0-693.el7.x86_64)
+#@(#)CDS: NanoRoute 22.18-s118_1 NR250220-2048/22_18-UB (database version 18.20.629) {superthreading v2.20}
+#@(#)CDS: AAE 22.18-s011 (64bit) 04/28/2025 (Linux 3.10.0-693.el7.x86_64)
+#@(#)CDS: CTE 22.18-s039_1 () Feb 18 2025 04:04:55 ( )
+#@(#)CDS: SYNTECH 22.18-s005_1 () Nov 27 2024 22:27:27 ( )
+#@(#)CDS: CPE v22.18-s071
+#@(#)CDS: IQuantus/TQuantus 21.2.2-s369 (64bit) Tue May 7 14:30:42 PDT 2024 (Linux 3.10.0-693.el7.x86_64)
+
+set_global _enable_mmmc_by_default_flow      $CTE::mmmc_default
+suppressMessage ENCEXT-2799
+win
+set enc_check_rename_command_name 1
+restoreDesign db/L08_final.enc.dat rsa_apb
+setExtractRCMode -engine postRoute -effortLevel medium
+extractRC
+rcOut -spef outputs/spef/rsa_apb_nativo2.spef -rc_corner QX
+timeDesign -expandedViews -postRoute -outDir rpt/L09/nativo_2
+timeDesign -expandedViews -postRoute -hold -outDir rpt/L09/hold_nativo_2
+update_rc_corner -name QX -qx_tech_file $QRC_DIR/typical/qrcTechFile
+setExtractRCMode -engine postRoute -effortLevel high
+extractRC
+rcOut -spef outputs/spef/rsa_apb_quantus_typical2.spef -rc_corner QX
+timeDesign -expandedViews -postRoute -outDir rpt/L09/quantus_typical_2
+timeDesign -expandedViews -postRoute -hold -outDir rpt/L09/hold_quantus_typical_2
+update_rc_corner -name QX -qx_tech_file $QRC_DIR/$c/qrcTechFile
+extractRC
+rcOut -spef outputs/spef/rsa_apb_quantus_rcworst.spef -rc_corner QX
+timeDesign -expandedViews -postRoute -outDir rpt/L09/quantus_2_rcworst
+timeDesign -expandedViews -postRoute -hold -outDir rpt/L09/hold_quantus_2_rcworst
+update_rc_corner -name QX -qx_tech_file $QRC_DIR/$c/qrcTechFile
+extractRC
+rcOut -spef outputs/spef/rsa_apb_quantus_rcbest.spef -rc_corner QX
+timeDesign -expandedViews -postRoute -outDir rpt/L09/quantus_2_rcbest
+timeDesign -expandedViews -postRoute -hold -outDir rpt/L09/hold_quantus_2_rcbest
+saveDesign db/L09_pos_first_extraction.enc.dat

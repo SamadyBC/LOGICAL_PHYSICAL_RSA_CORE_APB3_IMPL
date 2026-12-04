@@ -1,0 +1,697 @@
+[11/30 20:57:13      0s] 
+[11/30 20:57:13      0s] Cadence Tempus(TM) Timing Solution.
+[11/30 20:57:13      0s] Copyright 2024 Cadence Design Systems, Inc. All rights reserved worldwide.
+[11/30 20:57:13      0s] 
+[11/30 20:57:13      0s] Version:	v23.14-s089_1, built Fri Mar 7 10:32:07 PST 2025
+[11/30 20:57:13      0s] Options:	-files ../scripts/12_sta_tempus_case_analysis.tcl 
+[11/30 20:57:13      0s] Date:		Mon Nov 30 20:57:13 2026
+[11/30 20:57:13      0s] Host:		rock8 (x86_64 w/Linux 4.18.0-553.189.1.el8_10.x86_64) (14cores*20cpus*Intel(R) Core(TM) i5-14500 24576KB)
+[11/30 20:57:13      0s] OS:		Rocky Linux 8.10 (Green Obsidian)
+[11/30 20:57:13      0s] 
+[11/30 20:57:13      0s] License:
+[11/30 20:57:13      0s] 		[20:57:13.130962] Configured Lic search path (23.02-s006): 5280@logus.unisinos.br:27020@modelab.unisinos.br
+
+[11/30 20:57:13      0s] 		tpsxl	Tempus Timing Signoff Solution XL	23.1	checkout succeeded
+[11/30 20:57:13      0s] 		16 CPU jobs allowed with the current license(s). Use set_multi_cpu_usage to set your required CPU count.
+[11/30 20:57:24      8s] Memory management switch to non-aggressive memory release mode.
+[11/30 20:57:24      8s] 
+[11/30 20:57:24      8s] OS Mmap count monitoring thread starts. Limit of OS Mmap count is 65530
+[11/30 20:57:24      8s] 
+[11/30 20:57:24      8s] Reset Parastics called with the command setExtractRCMode -reset@(#)CDS: Tempus Timing Solution v23.14-s089_1 (64bit) 03/07/2025 10:32 (Linux 3.10.0-693.el7.x86_64)
+[11/30 20:57:25      9s] @(#)CDS: NanoRoute 23.14-s089_1 NR250219-0822/23_14-UB (database version 18.20.661) {superthreading v2.20}
+[11/30 20:57:25      9s] @(#)CDS: AAE 23.14-s021 (64bit) 03/07/2025 (Linux 3.10.0-693.el7.x86_64)
+[11/30 20:57:25      9s] @(#)CDS: CTE 23.14-s037_1 () Mar  5 2025 19:25:03 ( )
+[11/30 20:57:25      9s] @(#)CDS: SYNTECH 23.14-s011_1 () Mar  4 2025 21:57:26 ( )
+[11/30 20:57:25      9s] @(#)CDS: CPE v23.14-s083
+[11/30 20:57:25      9s] @(#)CDS: OA 22.61-p020 Fri Nov  1 12:14:48 2024
+[11/30 20:57:25      9s] @(#)CDS: SGN 23.10-d005 (03-Oct-2023) (64 bit executable, TkQt5.15.9)
+[11/30 20:57:25      9s] @(#)CDS: RCDB 11.15.0
+[11/30 20:57:25      9s] @(#)CDS: STYLUS 23.16-e002_1 (01/09/2025 16:47 PST)
+[11/30 20:57:25      9s] Change the soft stacksize limit to 0.2%RAM (63 mbytes). Set global soft_stack_size_limit to change the value.
+[11/30 20:57:25      9s] **INFO: (TMPDIR-1001): The environment variable TMPDIR is not set.
+Create and set the environment variable TMPDIR to '/tmp/ssv_tmpdir_317435_cbf55a3a-42e1-4115-b731-d345b632ad21_BcqAkF'.
+environment variable TMPDIR is '/tmp/ssv_tmpdir_317435_cbf55a3a-42e1-4115-b731-d345b632ad21_BcqAkF'.
+[11/30 20:57:26     10s] #@ Processing -files option
+[11/30 20:57:26     10s] Sourcing tcl/tk file '../scripts/12_sta_tempus_case_analysis.tcl' ...
+[11/30 20:57:26     10s] <CMD> read_view_definition ../innovus/genus_db/cmn/rsa_apb.mmmc.tcl
+[11/30 20:57:26     10s] <CMD> read_verilog ../innovus/outputs/rsa_apb_postroute.v
+[11/30 20:57:26     10s] <CMD> set_top_module rsa_apb
+[11/30 20:57:26     10s] #% Begin Load MMMC data ... (date=11/30 20:57:26, mem=1784.8M)
+[11/30 20:57:26     10s] Number of views requested 4 are allowed with the current licenses... continuing with set_analysis_view.
+[11/30 20:57:26     10s] #% End Load MMMC data ... (date=11/30 20:57:26, total cpu=0:00:00.0, real=0:00:00.0, peak res=1785.5M, current mem=1785.5M)
+[11/30 20:57:26     10s] Loading view definition file from ../innovus/genus_db/cmn/rsa_apb.mmmc.tcl
+[11/30 20:57:26     10s] Reading Slow1.0 timing library '/home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib' ...
+[11/30 20:57:26     10s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP9'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+[11/30 20:57:26     10s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP8'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+[11/30 20:57:26     10s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP7'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+[11/30 20:57:26     10s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP6'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+[11/30 20:57:26     10s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP5'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+[11/30 20:57:26     10s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP4'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+[11/30 20:57:26     10s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP3'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+[11/30 20:57:26     10s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP2'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+[11/30 20:57:26     10s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP10'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+[11/30 20:57:26     10s] **WARN: (TECHLIB-302):	No function defined for cell 'ANTENNA'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+[11/30 20:57:27     11s] Read 489 cells in library 'slow_vdd1v0' 
+[11/30 20:57:27     11s] Ending "PreSetAnalysisView" (total cpu=0:00:00.4, real=0:00:01.0, peak res=1845.6M, current mem=1795.5M)
+[11/30 20:57:27     11s] *** End library_loading (cpu=0.01min, real=0.02min, mem=70.5M, fe_cpu=0.18min, fe_real=0.23min, fe_mem=1732.9M) ***
+[11/30 20:57:27     11s] #% Begin Load netlist data ... (date=11/30 20:57:27, mem=1795.5M)
+[11/30 20:57:27     11s] *** Begin netlist parsing (mem=1732.9M) ***
+[11/30 20:57:27     11s] Reading verilog netlist '../innovus/outputs/rsa_apb_postroute.v'
+[11/30 20:57:27     11s] 
+[11/30 20:57:27     11s] *** Memory Usage v#2 (Current mem = 2080.859M, initial mem = 844.434M) ***
+[11/30 20:57:27     11s] *** End netlist parsing (cpu=0:00:00.0, real=0:00:00.0, mem=2080.9M) ***
+[11/30 20:57:27     11s] #% End Load netlist data ... (date=11/30 20:57:27, total cpu=0:00:00.3, real=0:00:00.0, peak res=1928.2M, current mem=1918.7M)
+[11/30 20:57:27     11s] Set top cell to rsa_apb.
+[11/30 20:57:27     11s] Ending "BindLib:" (total cpu=0:00:00.0, real=0:00:00.0, peak res=1945.8M, current mem=1945.8M)
+[11/30 20:57:27     11s] *** Estimate the number of flat objects and h-objects before Flatten ***
+[11/30 20:57:27     11s] 	flat insts : 4241
+[11/30 20:57:27     11s] 	flat terms : 15380
+[11/30 20:57:27     11s] 	HNets : 0
+[11/30 20:57:27     11s] 	HInsts : 0
+[11/30 20:57:27     11s] 	HTerms : 0
+[11/30 20:57:27     11s] Building hierarchical netlist for Cell rsa_apb ...
+[11/30 20:57:27     11s] ***** UseNewTieNetMode *****.
+[11/30 20:57:27     11s] *** Netlist is unique.
+[11/30 20:57:27     11s] ** info: there are 490 modules.
+[11/30 20:57:27     11s] ** info: there are 4240 stdCell insts.
+[11/30 20:57:27     11s] ** info: there are 4240 stdCell insts with at least one signal pin.
+[11/30 20:57:27     11s] 
+[11/30 20:57:27     11s] *** Memory Usage v#2 (Current mem = 2496.906M, initial mem = 844.434M) ***
+[11/30 20:57:27     11s] Set Default Input Pin Transition as 0.1 ps.
+[11/30 20:57:27     11s] Extraction setup Started for TopCell rsa_apb 
+[11/30 20:57:27     11s] Summary of Active RC-Corners : 
+[11/30 20:57:27     11s]  
+[11/30 20:57:27     11s]  Analysis View: AV1
+[11/30 20:57:27     11s]     RC-Corner Name        : QX
+[11/30 20:57:27     11s]     RC-Corner Index       : 0
+[11/30 20:57:27     11s]     RC-Corner Temperature : 25 Celsius
+[11/30 20:57:27     11s]     RC-Corner Cap Table   : ''
+[11/30 20:57:27     11s]     RC-Corner PostRoute Res Factor        : 1
+[11/30 20:57:27     11s]     RC-Corner PostRoute Cap Factor        : 1
+[11/30 20:57:27     11s]     RC-Corner PostRoute XCap Factor       : 1
+[11/30 20:57:27     11s]     RC-Corner Technology file: '/home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045_tech/qrc/qx/gpdk045.tch'
+[11/30 20:57:27     11s]  
+[11/30 20:57:27     11s]  Analysis View: AV2
+[11/30 20:57:27     11s]     RC-Corner Name        : QX
+[11/30 20:57:27     11s]     RC-Corner Index       : 0
+[11/30 20:57:27     11s]     RC-Corner Temperature : 25 Celsius
+[11/30 20:57:27     11s]     RC-Corner Cap Table   : ''
+[11/30 20:57:27     11s]     RC-Corner PostRoute Res Factor        : 1
+[11/30 20:57:27     11s]     RC-Corner PostRoute Cap Factor        : 1
+[11/30 20:57:27     11s]     RC-Corner PostRoute XCap Factor       : 1
+[11/30 20:57:27     11s]     RC-Corner Technology file: '/home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045_tech/qrc/qx/gpdk045.tch'
+[11/30 20:57:27     11s]  
+[11/30 20:57:27     11s]  Analysis View: AV3
+[11/30 20:57:27     11s]     RC-Corner Name        : QX
+[11/30 20:57:27     11s]     RC-Corner Index       : 0
+[11/30 20:57:27     11s]     RC-Corner Temperature : 25 Celsius
+[11/30 20:57:27     11s]     RC-Corner Cap Table   : ''
+[11/30 20:57:27     11s]     RC-Corner PostRoute Res Factor        : 1
+[11/30 20:57:27     11s]     RC-Corner PostRoute Cap Factor        : 1
+[11/30 20:57:27     11s]     RC-Corner PostRoute XCap Factor       : 1
+[11/30 20:57:27     11s]     RC-Corner Technology file: '/home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045_tech/qrc/qx/gpdk045.tch'
+[11/30 20:57:27     11s]  
+[11/30 20:57:27     11s]  Analysis View: AV4
+[11/30 20:57:27     11s]     RC-Corner Name        : QX
+[11/30 20:57:27     11s]     RC-Corner Index       : 0
+[11/30 20:57:27     11s]     RC-Corner Temperature : 25 Celsius
+[11/30 20:57:27     11s]     RC-Corner Cap Table   : ''
+[11/30 20:57:27     11s]     RC-Corner PostRoute Res Factor        : 1
+[11/30 20:57:27     11s]     RC-Corner PostRoute Cap Factor        : 1
+[11/30 20:57:27     11s]     RC-Corner PostRoute XCap Factor       : 1
+[11/30 20:57:27     11s]     RC-Corner Technology file: '/home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045_tech/qrc/qx/gpdk045.tch'
+[11/30 20:57:27     11s] Reading Fast1.0 timing library '/home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_basicCells.lib' ...
+[11/30 20:57:27     11s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP9'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_basicCells.lib)
+[11/30 20:57:27     11s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP8'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_basicCells.lib)
+[11/30 20:57:27     11s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP7'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_basicCells.lib)
+[11/30 20:57:27     11s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP6'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_basicCells.lib)
+[11/30 20:57:27     11s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP5'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_basicCells.lib)
+[11/30 20:57:27     11s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP4'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_basicCells.lib)
+[11/30 20:57:27     11s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP3'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_basicCells.lib)
+[11/30 20:57:27     11s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP2'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_basicCells.lib)
+[11/30 20:57:27     11s] **WARN: (TECHLIB-302):	No function defined for cell 'DECAP10'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_basicCells.lib)
+[11/30 20:57:27     11s] **WARN: (TECHLIB-302):	No function defined for cell 'ANTENNA'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_basicCells.lib)
+[11/30 20:57:27     11s] Read 489 cells in library 'fast_vdd1v0' 
+[11/30 20:57:27     11s] Ending "SetAnalysisView" (total cpu=0:00:00.3, real=0:00:00.0, peak res=2500.4M, current mem=2273.8M)
+[11/30 20:57:28     12s] Reading timing constraints file '../innovus/genus_db/cmn/rsa_apb.mmmc/modes/Functional/Functional.sdc.gz' ...
+[11/30 20:57:28     12s] Current (total cpu=0:00:12.1, real=0:00:15.0, peak res=2646.5M, current mem=2646.5M)
+[11/30 20:57:28     12s] **WARN: (TCLCMD-1461):	Skipped unsupported command: set_units (File ../innovus/genus_db/cmn/rsa_apb.mmmc/modes/Functional/Functional.sdc.gz, Line 9).
+[11/30 20:57:28     12s] 
+[11/30 20:57:28     12s] **WARN: (TCLCMD-1461):	Skipped unsupported command: set_units (File ../innovus/genus_db/cmn/rsa_apb.mmmc/modes/Functional/Functional.sdc.gz, Line 10).
+[11/30 20:57:28     12s] 
+[11/30 20:57:28     12s] INFO (CTE): Reading of timing constraints file ../innovus/genus_db/cmn/rsa_apb.mmmc/modes/Functional/Functional.sdc.gz completed, with 2 WARNING
+[11/30 20:57:28     12s] Ending "Constraint file reading stats" (total cpu=0:00:00.0, real=0:00:00.0, peak res=2661.1M, current mem=2661.1M)
+[11/30 20:57:28     12s] Current (total cpu=0:00:12.2, real=0:00:15.0, peak res=2661.1M, current mem=2661.1M)
+[11/30 20:57:28     12s] Reading timing constraints file '../innovus/genus_db/cmn/rsa_apb.mmmc/modes/Redu_clock/Redu_clock.sdc.gz' ...
+[11/30 20:57:28     12s] Current (total cpu=0:00:12.2, real=0:00:15.0, peak res=2661.3M, current mem=2661.3M)
+[11/30 20:57:28     12s] **WARN: (TCLCMD-1461):	Skipped unsupported command: set_units (File ../innovus/genus_db/cmn/rsa_apb.mmmc/modes/Redu_clock/Redu_clock.sdc.gz, Line 9).
+[11/30 20:57:28     12s] 
+[11/30 20:57:28     12s] **WARN: (TCLCMD-1461):	Skipped unsupported command: set_units (File ../innovus/genus_db/cmn/rsa_apb.mmmc/modes/Redu_clock/Redu_clock.sdc.gz, Line 10).
+[11/30 20:57:28     12s] 
+[11/30 20:57:28     12s] INFO (CTE): Reading of timing constraints file ../innovus/genus_db/cmn/rsa_apb.mmmc/modes/Redu_clock/Redu_clock.sdc.gz completed, with 2 WARNING
+[11/30 20:57:28     12s] Ending "Constraint file reading stats" (total cpu=0:00:00.0, real=0:00:00.0, peak res=2661.6M, current mem=2661.6M)
+[11/30 20:57:28     12s] Current (total cpu=0:00:12.2, real=0:00:15.0, peak res=2661.6M, current mem=2661.6M)
+[11/30 20:57:28     12s] Reading latency file '../innovus/genus_db/cmn/rsa_apb.mmmc/views/AV1/latency.sdc.gz' ...
+[11/30 20:57:28     12s] Reading latency file '../innovus/genus_db/cmn/rsa_apb.mmmc/views/AV2/latency.sdc.gz' ...
+[11/30 20:57:28     12s] Reading latency file '../innovus/genus_db/cmn/rsa_apb.mmmc/views/AV3/latency.sdc.gz' ...
+[11/30 20:57:28     12s] Reading latency file '../innovus/genus_db/cmn/rsa_apb.mmmc/views/AV4/latency.sdc.gz' ...
+[11/30 20:57:28     12s] Tech dependent Parameter, Build TLibAnalyzer for: cellAreaConsiderPadding
+[11/30 20:57:28     12s] 
+[11/30 20:57:28     12s] TimeStamp Creating Cell Server ...(0, 1, 1, 1) Begin ...
+[11/30 20:57:28     12s] SB Latch Setting to complicate: TLATSRXL complicate code: 8
+[11/30 20:57:28     12s] SB Latch Setting to complicate: TLATSRX4 complicate code: 8
+[11/30 20:57:28     12s] SB Latch Setting to complicate: TLATSRX2 complicate code: 8
+[11/30 20:57:28     12s] SB Latch Setting to complicate: TLATSRX1 complicate code: 8
+[11/30 20:57:28     12s] SB Latch Setting to complicate: TLATNSRXL complicate code: 8
+[11/30 20:57:28     12s] SB Latch Setting to complicate: TLATNSRX4 complicate code: 8
+[11/30 20:57:28     12s] SB Latch Setting to complicate: TLATNSRX2 complicate code: 8
+[11/30 20:57:28     12s] SB Latch Setting to complicate: TLATNSRX1 complicate code: 8
+[11/30 20:57:28     12s] SBFF Setting to complicate: SMDFFHQX8 complicate code: 30.1
+[11/30 20:57:28     12s] SBFF Setting to complicate: SMDFFHQX4 complicate code: 30.1
+[11/30 20:57:28     12s] SBFF Setting to complicate: SMDFFHQX2 complicate code: 30.1
+[11/30 20:57:28     12s] SBFF Setting to complicate: SMDFFHQX1 complicate code: 30.1
+[11/30 20:57:28     12s] SBFF Setting to complicate: SEDFFTRXL complicate code: 30.1
+[11/30 20:57:28     12s] SBFF Setting to complicate: SEDFFTRX4 complicate code: 30.1
+[11/30 20:57:28     12s] SBFF Setting to complicate: SEDFFTRX2 complicate code: 30.1
+[11/30 20:57:28     12s] SBFF Setting to complicate: SEDFFTRX1 complicate code: 30.1
+[11/30 20:57:28     12s] SBFF Setting to complicate: SEDFFHQX8 complicate code: 30.1
+[11/30 20:57:28     12s] SBFF Setting to complicate: SEDFFHQX4 complicate code: 30.1
+[11/30 20:57:28     12s] SBFF Setting to complicate: SEDFFHQX2 complicate code: 30.1
+[11/30 20:57:28     12s] SBFF Setting to complicate: SEDFFHQX1 complicate code: 30.1
+[11/30 20:57:28     12s] SBFF Setting to complicate: EDFFTRXL complicate code: 30.1
+[11/30 20:57:28     12s] SBFF Setting to complicate: EDFFTRX4 complicate code: 30.1
+[11/30 20:57:28     12s] SBFF Setting to complicate: EDFFTRX2 complicate code: 30.1
+[11/30 20:57:28     12s] SBFF Setting to complicate: EDFFTRX1 complicate code: 30.1
+[11/30 20:57:28     12s] Summary for sequential cells identification: 
+[11/30 20:57:28     12s]   Identified SBFF number: 104
+[11/30 20:57:28     12s]   Identified MBFF number: 0
+[11/30 20:57:28     12s]   Identified SB Latch number: 8
+[11/30 20:57:28     12s]   Identified MB Latch number: 0
+[11/30 20:57:28     12s]   Not identified SBFF number: 16
+[11/30 20:57:28     12s]   Not identified MBFF number: 0
+[11/30 20:57:28     12s]   Not identified SB Latch number: 8
+[11/30 20:57:28     12s]   Not identified MB Latch number: 0
+[11/30 20:57:28     12s]   Number of sequential cells which are not FFs: 16
+[11/30 20:57:28     12s] Total number of combinational cells: 316
+[11/30 20:57:28     12s] Total number of sequential cells: 152
+[11/30 20:57:28     12s] Total number of tristate cells: 10
+[11/30 20:57:28     12s] Total number of level shifter cells: 0
+[11/30 20:57:28     12s] Total number of power gating cells: 0
+[11/30 20:57:28     12s] Total number of isolation cells: 0
+[11/30 20:57:28     12s] Total number of power switch cells: 0
+[11/30 20:57:28     12s] Total number of pulse generator cells: 0
+[11/30 20:57:28     12s] Total number of always on buffers: 0
+[11/30 20:57:28     12s] Total number of retention cells: 0
+[11/30 20:57:28     12s] Total number of physical cells: 0
+[11/30 20:57:28     12s] List of usable buffers: BUFX12 BUFX16 BUFX2 BUFX20 BUFX3 BUFX4 BUFX6 BUFX8 CLKBUFX12 CLKBUFX16 CLKBUFX2 CLKBUFX20 CLKBUFX3 CLKBUFX4 CLKBUFX6 CLKBUFX8
+[11/30 20:57:28     12s] Total number of usable buffers: 16
+[11/30 20:57:28     12s] List of unusable buffers:
+[11/30 20:57:28     12s] Total number of unusable buffers: 0
+[11/30 20:57:28     12s] List of usable inverters: CLKINVX1 CLKINVX12 CLKINVX16 CLKINVX2 CLKINVX20 CLKINVX3 CLKINVX4 CLKINVX6 CLKINVX8 INVX1 INVX12 INVX16 INVX2 INVX20 INVX3 INVX4 INVX6 INVXL INVX8
+[11/30 20:57:28     12s] Total number of usable inverters: 19
+[11/30 20:57:28     12s] List of unusable inverters:
+[11/30 20:57:28     12s] Total number of unusable inverters: 0
+[11/30 20:57:28     12s] List of identified usable delay cells: DLY1X1 DLY1X4 DLY2X1 DLY2X4 DLY3X1 DLY3X4 DLY4X4 DLY4X1
+[11/30 20:57:28     12s] Total number of identified usable delay cells: 8
+[11/30 20:57:28     12s] List of identified unusable delay cells:
+[11/30 20:57:28     12s] Total number of identified unusable delay cells: 0
+[11/30 20:57:28     12s] 
+[11/30 20:57:28     12s] TimeStamp Creating Cell Server ...(0, 1, 1, 1) End ...
+[11/30 20:57:28     12s] 
+[11/30 20:57:28     12s] TimeStamp Deleting Cell Server Begin ...
+[11/30 20:57:28     12s] 
+[11/30 20:57:28     12s] TimeStamp Deleting Cell Server End ...
+[11/30 20:57:28     12s] Ending "Cell type marking" (total cpu=0:00:00.0, real=0:00:00.0, peak res=2682.0M, current mem=2682.0M)
+[11/30 20:57:28     12s] 
+[11/30 20:57:28     12s] TimeStamp Creating Cell Server ...(0, 0, 0, 0) Begin ...
+[11/30 20:57:28     12s] SB Latch Setting to complicate: TLATSRXL complicate code: 8
+[11/30 20:57:28     12s] SB Latch Setting to complicate: TLATSRX4 complicate code: 8
+[11/30 20:57:28     12s] SB Latch Setting to complicate: TLATSRX2 complicate code: 8
+[11/30 20:57:28     12s] SB Latch Setting to complicate: TLATSRX1 complicate code: 8
+[11/30 20:57:28     12s] SB Latch Setting to complicate: TLATNSRXL complicate code: 8
+[11/30 20:57:28     12s] SB Latch Setting to complicate: TLATNSRX4 complicate code: 8
+[11/30 20:57:28     12s] SB Latch Setting to complicate: TLATNSRX2 complicate code: 8
+[11/30 20:57:28     12s] SB Latch Setting to complicate: TLATNSRX1 complicate code: 8
+[11/30 20:57:28     12s] SBFF Setting to complicate: SMDFFHQX8 complicate code: 30.1
+[11/30 20:57:28     12s] SBFF Setting to complicate: SMDFFHQX4 complicate code: 30.1
+[11/30 20:57:28     12s] SBFF Setting to complicate: SMDFFHQX2 complicate code: 30.1
+[11/30 20:57:28     12s] SBFF Setting to complicate: SMDFFHQX1 complicate code: 30.1
+[11/30 20:57:28     12s] SBFF Setting to complicate: SEDFFTRXL complicate code: 30.1
+[11/30 20:57:28     12s] SBFF Setting to complicate: SEDFFTRX4 complicate code: 30.1
+[11/30 20:57:28     12s] SBFF Setting to complicate: SEDFFTRX2 complicate code: 30.1
+[11/30 20:57:28     12s] SBFF Setting to complicate: SEDFFTRX1 complicate code: 30.1
+[11/30 20:57:28     12s] SBFF Setting to complicate: SEDFFHQX8 complicate code: 30.1
+[11/30 20:57:28     12s] SBFF Setting to complicate: SEDFFHQX4 complicate code: 30.1
+[11/30 20:57:28     12s] SBFF Setting to complicate: SEDFFHQX2 complicate code: 30.1
+[11/30 20:57:28     12s] SBFF Setting to complicate: SEDFFHQX1 complicate code: 30.1
+[11/30 20:57:28     12s] SBFF Setting to complicate: EDFFTRXL complicate code: 30.1
+[11/30 20:57:28     12s] SBFF Setting to complicate: EDFFTRX4 complicate code: 30.1
+[11/30 20:57:28     12s] SBFF Setting to complicate: EDFFTRX2 complicate code: 30.1
+[11/30 20:57:28     12s] SBFF Setting to complicate: EDFFTRX1 complicate code: 30.1
+[11/30 20:57:28     12s] Summary for sequential cells identification: 
+[11/30 20:57:28     12s]   Identified SBFF number: 104
+[11/30 20:57:28     12s]   Identified MBFF number: 0
+[11/30 20:57:28     12s]   Identified SB Latch number: 8
+[11/30 20:57:28     12s]   Identified MB Latch number: 0
+[11/30 20:57:28     12s]   Not identified SBFF number: 16
+[11/30 20:57:28     12s]   Not identified MBFF number: 0
+[11/30 20:57:28     12s]   Not identified SB Latch number: 8
+[11/30 20:57:28     12s]   Not identified MB Latch number: 0
+[11/30 20:57:28     12s]   Number of sequential cells which are not FFs: 16
+[11/30 20:57:28     12s]  Visiting view : AV1
+[11/30 20:57:28     12s]    : PowerDomain = none : Weighted F : unweighted  = 20.10 (1.000) with rcCorner = 0
+[11/30 20:57:28     12s]    : PowerDomain = none : Weighted F : unweighted  = 20.10 (1.000) with rcCorner = -1
+[11/30 20:57:28     12s]  Visiting view : AV2
+[11/30 20:57:28     12s]    : PowerDomain = none : Weighted F : unweighted  = 5.30 (1.000) with rcCorner = 0
+[11/30 20:57:28     12s]    : PowerDomain = none : Weighted F : unweighted  = 5.30 (1.000) with rcCorner = -1
+[11/30 20:57:28     12s]  Visiting view : AV3
+[11/30 20:57:28     12s]    : PowerDomain = none : Weighted F : unweighted  = 20.10 (1.000) with rcCorner = 0
+[11/30 20:57:28     12s]    : PowerDomain = none : Weighted F : unweighted  = 20.10 (1.000) with rcCorner = -1
+[11/30 20:57:28     12s]  Visiting view : AV4
+[11/30 20:57:28     12s]    : PowerDomain = none : Weighted F : unweighted  = 5.30 (1.000) with rcCorner = 0
+[11/30 20:57:28     12s]    : PowerDomain = none : Weighted F : unweighted  = 5.30 (1.000) with rcCorner = -1
+[11/30 20:57:28     12s]  Visiting view : AV1
+[11/30 20:57:28     12s]    : PowerDomain = none : Weighted F : unweighted  = 20.10 (1.000) with rcCorner = 0
+[11/30 20:57:28     12s]    : PowerDomain = none : Weighted F : unweighted  = 20.10 (1.000) with rcCorner = -1
+[11/30 20:57:28     12s]  Visiting view : AV2
+[11/30 20:57:28     12s]    : PowerDomain = none : Weighted F : unweighted  = 5.30 (1.000) with rcCorner = 0
+[11/30 20:57:28     12s]    : PowerDomain = none : Weighted F : unweighted  = 5.30 (1.000) with rcCorner = -1
+[11/30 20:57:28     12s]  Visiting view : AV3
+[11/30 20:57:28     12s]    : PowerDomain = none : Weighted F : unweighted  = 20.10 (1.000) with rcCorner = 0
+[11/30 20:57:28     12s]    : PowerDomain = none : Weighted F : unweighted  = 20.10 (1.000) with rcCorner = -1
+[11/30 20:57:28     12s]  Visiting view : AV4
+[11/30 20:57:28     12s]    : PowerDomain = none : Weighted F : unweighted  = 5.30 (1.000) with rcCorner = 0
+[11/30 20:57:28     12s]    : PowerDomain = none : Weighted F : unweighted  = 5.30 (1.000) with rcCorner = -1
+[11/30 20:57:28     12s] TLC MultiMap info (StdDelay):
+[11/30 20:57:28     12s]   : Corner2 + Fast1.0 + 1 + no RcCorner := 5.3ps
+[11/30 20:57:28     12s]   : Corner2 + Fast1.0 + 1 + QX := 5.3ps
+[11/30 20:57:28     12s]   : Corner1 + Slow1.0 + 1 + no RcCorner := 20.1ps
+[11/30 20:57:28     12s]   : Corner1 + Slow1.0 + 1 + QX := 20.1ps
+[11/30 20:57:28     12s]  Setting StdDelay to: 20.1ps
+[11/30 20:57:28     12s] 
+[11/30 20:57:28     12s] TimeStamp Creating Cell Server ...(0, 0, 0, 0) End ...
+[11/30 20:57:28     12s] 
+[11/30 20:57:28     12s] TimeStamp Deleting Cell Server Begin ...
+[11/30 20:57:28     12s] 
+[11/30 20:57:28     12s] TimeStamp Deleting Cell Server End ...
+[11/30 20:57:28     12s] #% Begin Load MMMC data post ... (date=11/30 20:57:28, mem=2682.6M)
+[11/30 20:57:28     12s] #% End Load MMMC data post ... (date=11/30 20:57:28, total cpu=0:00:00.0, real=0:00:00.0, peak res=2682.6M, current mem=2682.6M)
+[11/30 20:57:28     12s] <CMD> all_rc_corners
+[11/30 20:57:28     12s] <CMD> read_spef -rc_corner QX ../innovus/outputs/spef/rsa_apb_quantus_typical.spef
+[11/30 20:57:28     12s] read_spef Option :  ../innovus/outputs/spef/rsa_apb_quantus_typical.spef -noStarN -rc_corner QX 
+[11/30 20:57:28     12s] 
+[11/30 20:57:28     12s] SPEF files for RC Corner QX:
+[11/30 20:57:28     12s] Top-level spef file '../innovus/outputs/spef/rsa_apb_quantus_typical.spef'.
+[11/30 20:57:28     12s] Start spef parsing (MEM=2943.12).
+[11/30 20:57:28     12s] Number of corners: 1
+[11/30 20:57:28     12s] Number of parallel threads processing the nets is: 1
+[11/30 20:57:28     12s] Maximum backlog used in parser: 50.
+[11/30 20:57:28     12s] Reading multiple SPEF files in parallel.
+[11/30 20:57:28     12s] RCDB /tmp/ssv_tmpdir_317435_cbf55a3a-42e1-4115-b731-d345b632ad21_BcqAkF/rsa_apb_317435_cbf55a3a-42e1-4115-b731-d345b632ad21_aMbE3t.rcdb.d/rsa_apb.rcdb.d Creation Started (CPU Time= 0:00:00.0  MEM= 2954.1M)
+[11/30 20:57:28     12s] Creating parasitic data file '/tmp/ssv_tmpdir_317435_cbf55a3a-42e1-4115-b731-d345b632ad21_BcqAkF/rsa_apb_317435_cbf55a3a-42e1-4115-b731-d345b632ad21_aMbE3t.rcdb.d/rsa_apb.rcdb.d' for storing RC.
+[11/30 20:57:28     12s] The SPEF file, '../innovus/outputs/spef/rsa_apb_quantus_typical.spef', has encountered the error/warning message(s) during its reading.
+[11/30 20:57:28     12s] **ERROR: (SPEF-1127):	Invalid CONN connection found (u_regs_msg_q_reg[17]:SI) for D_NET (FE_PHN530_modulus_20) that starts on line 15523.
+**ERROR: (SPEF-1134):	Invalid resistor node (u_regs_msg_q_reg[17]:SI) does not belong to net found in D_NET (FE_PHN530_modulus_20) that starts on line 15523.
+**WARN: (SPEF-1152):	Net 'FE_PHN530_modulus_20 ( having pins FE_PHC530_modulus_20/Y FE_PHC726_modulus_20/A )' is not fully specified as per its connectivity in design netlist. Missing ports have been added to the net using low RC values. The timing accuracy is not reliable for such nets.
+[11/30 20:57:28     12s] **ERROR: (SPEF-1127):	Invalid CONN connection found (u_regs_exp_q_reg[10]:SI) for D_NET (FE_PHN523_modulus_11) that starts on line 15698.
+**ERROR: (SPEF-1134):	Invalid resistor node (u_regs_exp_q_reg[10]:SI) does not belong to net found in D_NET (FE_PHN523_modulus_11) that starts on line 15698.
+**WARN: (SPEF-1152):	Net 'FE_PHN523_modulus_11 ( having pins FE_PHC523_modulus_11/Y FE_PHC766_modulus_11/A )' is not fully specified as per its connectivity in design netlist. Missing ports have been added to the net using low RC values. The timing accuracy is not reliable for such nets.
+[11/30 20:57:28     12s] **ERROR: (SPEF-1127):	Invalid CONN connection found (u_rsa_core_rsa_core_mod_blk_n_reg_reg[63]:SI) for D_NET (FE_PHN522_u_rsa_core_rsa_core_mod_blk_t_reg_63) that starts on line 15724.
+**ERROR: (SPEF-1134):	Invalid resistor node (u_rsa_core_rsa_core_mod_blk_n_reg_reg[63]:SI) does not belong to net found in D_NET (FE_PHN522_u_rsa_core_rsa_core_mod_blk_t_reg_63) that starts on line 15724.
+**WARN: (SPEF-1152):	Net 'FE_PHN522_u_rsa_core_rsa_core_mod_blk_t_reg_63 ( having pins FE_PHC522_u_rsa_core_rsa_core_mod_blk_t_reg_63/Y FE_PHC743_u_rsa_core_rsa_core_mod_blk_t_reg_63/A )' is not fully specified as per its connectivity in design netlist. Missing ports have been added to the net using low RC values. The timing accuracy is not reliable for such nets.
+[11/30 20:57:28     12s] **ERROR: (SPEF-1127):	Invalid CONN connection found (FE_PHC509_u_rsa_core_ctrl_doutx_sig_3:Y) for D_NET (FE_PHN509_u_rsa_core_ctrl_doutx_sig_3) that starts on line 16009.
+**ERROR: (SPEF-1134):	Invalid resistor node (FE_PHC509_u_rsa_core_ctrl_doutx_sig_3:Y) does not belong to net found in D_NET (FE_PHN509_u_rsa_core_ctrl_doutx_sig_3) that starts on line 16009.
+**WARN: (SPEF-1152):	Net 'FE_PHN509_u_rsa_core_ctrl_doutx_sig_3 ( having pins u_rsa_core_rsa_core_ctrl_blk_x_reg_reg[1]/SI FE_PHC769_u_rsa_core_ctrl_doutx_sig_3/Y )' is not fully specified as per its connectivity in design netlist. Missing ports have been added to the net using low RC values. The timing accuracy is not reliable for such nets.
+[11/30 20:57:28     12s] **ERROR: (SPEF-1127):	Invalid CONN connection found (FE_PHC503_u_rsa_core_rsa_core_mult_blk_a_reg_26:Y) for D_NET (FE_PHN503_u_rsa_core_rsa_core_mult_blk_a_reg_26) that starts on line 16127.
+**ERROR: (SPEF-1134):	Invalid resistor node (FE_PHC503_u_rsa_core_rsa_core_mult_blk_a_reg_26:Y) does not belong to net found in D_NET (FE_PHN503_u_rsa_core_rsa_core_mult_blk_a_reg_26) that starts on line 16127.
+**WARN: (SPEF-1152):	Net 'FE_PHN503_u_rsa_core_rsa_core_mult_blk_a_reg_26 ( having pins u_rsa_core_rsa_core_mult_blk_a_reg_reg[25]/SI FE_PHC732_u_rsa_core_rsa_core_mult_blk_a_reg_26/Y )' is not fully specified as per its connectivity in design netlist. Missing ports have been added to the net using low RC values. The timing accuracy is not reliable for such nets.
+[11/30 20:57:28     12s] **ERROR: (SPEF-1127):	Invalid CONN connection found (u_rsa_core_rsa_core_mult_blk_a_reg_reg[22]:SI) for D_NET (FE_PHN497_u_rsa_core_ctrl_m_sig_26) that starts on line 16288.
+**ERROR: (SPEF-1134):	Invalid resistor node (u_rsa_core_rsa_core_mult_blk_a_reg_reg[22]:SI) does not belong to net found in D_NET (FE_PHN497_u_rsa_core_ctrl_m_sig_26) that starts on line 16288.
+**WARN: (SPEF-1152):	Net 'FE_PHN497_u_rsa_core_ctrl_m_sig_26 ( having pins FE_PHC497_u_rsa_core_ctrl_m_sig_26/Y FE_PHC738_u_rsa_core_ctrl_m_sig_26/A )' is not fully specified as per its connectivity in design netlist. Missing ports have been added to the net using low RC values. The timing accuracy is not reliable for such nets.
+[11/30 20:57:28     12s] **ERROR: (SPEF-1127):	Invalid CONN connection found (u_rsa_core_rsa_core_mod_blk_r_reg_reg[14]:SI) for D_NET (FE_PHN495_u_rsa_core_mod_c_sig_15) that starts on line 16339.
+**ERROR: (SPEF-1134):	Invalid resistor node (u_rsa_core_rsa_core_mod_blk_r_reg_reg[14]:SI) does not belong to net found in D_NET (FE_PHN495_u_rsa_core_mod_c_sig_15) that starts on line 16339.
+**WARN: (SPEF-1152):	Net 'FE_PHN495_u_rsa_core_mod_c_sig_15 ( having pins FE_PHC495_u_rsa_core_mod_c_sig_15/Y FE_PHC723_u_rsa_core_mod_c_sig_15/A )' is not fully specified as per its connectivity in design netlist. Missing ports have been added to the net using low RC values. The timing accuracy is not reliable for such nets.
+[11/30 20:57:28     12s] **ERROR: (SPEF-1127):	Invalid CONN connection found (u_rsa_core_rsa_core_mult_blk_c_reg_reg[21]:SI) for D_NET (FE_PHN491_u_rsa_core_mult_c_sig_20) that starts on line 16489.
+**ERROR: (SPEF-1134):	Invalid resistor node (u_rsa_core_rsa_core_mult_blk_c_reg_reg[21]:SI) does not belong to net found in D_NET (FE_PHN491_u_rsa_core_mult_c_sig_20) that starts on line 16489.
+**WARN: (SPEF-1152):	Net 'FE_PHN491_u_rsa_core_mult_c_sig_20 ( having pins FE_PHC491_u_rsa_core_mult_c_sig_20/Y FE_PHC765_u_rsa_core_mult_c_sig_20/A )' is not fully specified as per its connectivity in design netlist. Missing ports have been added to the net using low RC values. The timing accuracy is not reliable for such nets.
+[11/30 20:57:28     12s] **ERROR: (SPEF-1127):	Invalid CONN connection found (FE_PHC299_load_idx_1:Y) for D_NET (FE_PHN299_load_idx_1) that starts on line 20865.
+**ERROR: (SPEF-1134):	Invalid resistor node (FE_PHC299_load_idx_1:Y) does not belong to net found in D_NET (FE_PHN299_load_idx_1) that starts on line 20865.
+**WARN: (SPEF-1152):	Net 'FE_PHN299_load_idx_1 ( having pins u_regs_error_q_reg/SI FE_PHC762_load_idx_1/Y )' is not fully specified as per its connectivity in design netlist. Missing ports have been added to the net using low RC values. The timing accuracy is not reliable for such nets.
+[11/30 20:57:28     12s] **ERROR: (SPEF-1127):	Invalid CONN connection found (FE_PHC288_msg_22:Y) for D_NET (FE_PHN288_msg_22) that starts on line 21091.
+**ERROR: (SPEF-1134):	Invalid resistor node (FE_PHC288_msg_22:Y) does not belong to net found in D_NET (FE_PHN288_msg_22) that starts on line 21091.
+**WARN: (SPEF-1152):	Net 'FE_PHN288_msg_22 ( having pins u_regs_mod_q_reg[22]/SI FE_PHC777_msg_22/Y )' is not fully specified as per its connectivity in design netlist. Missing ports have been added to the net using low RC values. The timing accuracy is not reliable for such nets.
+[11/30 20:57:28     12s] **ERROR: (SPEF-1127):	Invalid CONN connection found (FE_PHC267_msg_28:Y) for D_NET (FE_PHN267_msg_28) that starts on line 21516.
+**ERROR: (SPEF-1134):	Invalid resistor node (FE_PHC267_msg_28:Y) does not belong to net found in D_NET (FE_PHN267_msg_28) that starts on line 21516.
+**WARN: (SPEF-1152):	Net 'FE_PHN267_msg_28 ( having pins u_regs_exp_q_reg[28]/SI FE_PHC739_msg_28/Y )' is not fully specified as per its connectivity in design netlist. Missing ports have been added to the net using low RC values. The timing accuracy is not reliable for such nets.
+[11/30 20:57:28     12s] **ERROR: (SPEF-1127):	Invalid CONN connection found (FE_PHC265_u_rsa_core_ctrl_n_sig_2:Y) for D_NET (FE_PHN265_u_rsa_core_ctrl_n_sig_2) that starts on line 21556.
+**ERROR: (SPEF-1134):	Invalid resistor node (FE_PHC265_u_rsa_core_ctrl_n_sig_2:Y) does not belong to net found in D_NET (FE_PHN265_u_rsa_core_ctrl_n_sig_2) that starts on line 21556.
+**WARN: (SPEF-1152):	Net 'FE_PHN265_u_rsa_core_ctrl_n_sig_2 ( having pins u_rsa_core_rsa_core_ctrl_blk_n_reg_reg[4]/SI FE_PHC775_u_rsa_core_ctrl_n_sig_2/Y )' is not fully specified as per its connectivity in design netlist. Missing ports have been added to the net using low RC values. The timing accuracy is not reliable for such nets.
+[11/30 20:57:28     12s] **ERROR: (SPEF-1127):	Invalid CONN connection found (FE_PHC247_u_rsa_core_rsa_core_mod_blk_n_reg_62:Y) for D_NET (FE_PHN247_u_rsa_core_rsa_core_mod_blk_n_reg_62) that starts on line 21936.
+**ERROR: (SPEF-1134):	Invalid resistor node (FE_PHC247_u_rsa_core_rsa_core_mod_blk_n_reg_62:Y) does not belong to net found in D_NET (FE_PHN247_u_rsa_core_rsa_core_mod_blk_n_reg_62) that starts on line 21936.
+**WARN: (SPEF-1152):	Net 'FE_PHN247_u_rsa_core_rsa_core_mod_blk_n_reg_62 ( having pins u_rsa_core_rsa_core_mod_blk_a_cnt_reg[26]/SI FE_PHC760_u_rsa_core_rsa_core_mod_blk_n_reg_62/Y )' is not fully specified as per its connectivity in design netlist. Missing ports have been added to the net using low RC values. The timing accuracy is not reliable for such nets.
+[11/30 20:57:28     12s] **ERROR: (SPEF-1127):	Invalid CONN connection found (u_rsa_core_rsa_core_ctrl_blk_c_reg_reg[12]:SI) for D_NET (FE_PHN237_result_13) that starts on line 22131.
+**ERROR: (SPEF-1134):	Invalid resistor node (u_rsa_core_rsa_core_ctrl_blk_c_reg_reg[12]:SI) does not belong to net found in D_NET (FE_PHN237_result_13) that starts on line 22131.
+**WARN: (SPEF-1152):	Net 'FE_PHN237_result_13 ( having pins FE_PHC237_result_13/Y FE_PHC779_result_13/A )' is not fully specified as per its connectivity in design netlist. Missing ports have been added to the net using low RC values. The timing accuracy is not reliable for such nets.
+[11/30 20:57:28     12s] **ERROR: (SPEF-1127):	Invalid CONN connection found (u_regs_mod_q_reg[11]:SI) for D_NET (FE_PHN234_exp_11) that starts on line 22199.
+**ERROR: (SPEF-1134):	Invalid resistor node (u_regs_mod_q_reg[11]:SI) does not belong to net found in D_NET (FE_PHN234_exp_11) that starts on line 22199.
+**WARN: (SPEF-1152):	Net 'FE_PHN234_exp_11 ( having pins FE_PHC234_exp_11/Y FE_PHC763_exp_11/A )' is not fully specified as per its connectivity in design netlist. Missing ports have been added to the net using low RC values. The timing accuracy is not reliable for such nets.
+[11/30 20:57:28     12s] **ERROR: (SPEF-1127):	Invalid CONN connection found (FE_PHC233_msg_15:Y) for D_NET (FE_PHN233_msg_15) that starts on line 22218.
+**ERROR: (SPEF-1134):	Invalid resistor node (FE_PHC233_msg_15:Y) does not belong to net found in D_NET (FE_PHN233_msg_15) that starts on line 22218.
+**WARN: (SPEF-1152):	Net 'FE_PHN233_msg_15 ( having pins u_regs_mod_q_reg[15]/SI FE_PHC778_msg_15/Y )' is not fully specified as per its connectivity in design netlist. Missing ports have been added to the net using low RC values. The timing accuracy is not reliable for such nets.
+[11/30 20:57:28     12s] **ERROR: (SPEF-1127):	Invalid CONN connection found (u_rsa_core_rsa_core_mult_blk_b_reg_reg[13]:SI) for D_NET (FE_PHN231_u_rsa_core_rsa_core_ctrl_blk_e_reg_16) that starts on line 22262.
+**ERROR: (SPEF-1134):	Invalid resistor node (u_rsa_core_rsa_core_mult_blk_b_reg_reg[13]:SI) does not belong to net found in D_NET (FE_PHN231_u_rsa_core_rsa_core_ctrl_blk_e_reg_16) that starts on line 22262.
+**WARN: (SPEF-1152):	Net 'FE_PHN231_u_rsa_core_rsa_core_ctrl_blk_e_reg_16 ( having pins FE_PHC231_u_rsa_core_rsa_core_ctrl_blk_e_reg_16/Y FE_PHC759_u_rsa_core_rsa_core_ctrl_blk_e_reg_16/A )' is not fully specified as per its connectivity in design netlist. Missing ports have been added to the net using low RC values. The timing accuracy is not reliable for such nets.
+[11/30 20:57:28     12s] **ERROR: (SPEF-1127):	Invalid CONN connection found (FE_PHC227_msg_5:Y) for D_NET (FE_PHN227_msg_5) that starts on line 22341.
+**ERROR: (SPEF-1134):	Invalid resistor node (FE_PHC227_msg_5:Y) does not belong to net found in D_NET (FE_PHN227_msg_5) that starts on line 22341.
+**WARN: (SPEF-1152):	Net 'FE_PHN227_msg_5 ( having pins u_regs_mod_q_reg[6]/SI FE_PHC731_msg_5/Y )' is not fully specified as per its connectivity in design netlist. Missing ports have been added to the net using low RC values. The timing accuracy is not reliable for such nets.
+[11/30 20:57:28     12s] **ERROR: (SPEF-1127):	Invalid CONN connection found (u_rsa_core_rsa_core_ctrl_blk_err_ff_reg:SI) for D_NET (FE_PHN225_result_3) that starts on line 22385.
+**ERROR: (SPEF-1134):	Invalid resistor node (u_rsa_core_rsa_core_ctrl_blk_err_ff_reg:SI) does not belong to net found in D_NET (FE_PHN225_result_3) that starts on line 22385.
+**WARN: (SPEF-1152):	Net 'FE_PHN225_result_3 ( having pins FE_PHC225_result_3/Y FE_PHC774_result_3/A )' is not fully specified as per its connectivity in design netlist. Missing ports have been added to the net using low RC values. The timing accuracy is not reliable for such nets.
+[11/30 20:57:28     12s] **ERROR: (SPEF-1127):	Invalid CONN connection found (FE_PHC221_result_29:Y) for D_NET (FE_PHN221_result_29) that starts on line 22462.
+**ERROR: (SPEF-1134):	Invalid resistor node (FE_PHC221_result_29:Y) does not belong to net found in D_NET (FE_PHN221_result_29) that starts on line 22462.
+**WARN: (SPEF-1152):	Net 'FE_PHN221_result_29 ( having pins u_rsa_core_rsa_core_ctrl_blk_c_reg_reg[28]/SI FE_PHC756_result_29/Y )' is not fully specified as per its connectivity in design netlist. Missing ports have been added to the net using low RC values. The timing accuracy is not reliable for such nets.
+[11/30 20:57:28     12s] **WARN: (EMS-27):	Message (SPEF-1127) has exceeded the current message display limit of 20.
+[11/30 20:57:28     12s] To increase the message display limit, refer to the product command reference manual.
+[11/30 20:57:28     12s] **WARN: (EMS-27):	Message (SPEF-1134) has exceeded the current message display limit of 20.
+[11/30 20:57:28     12s] To increase the message display limit, refer to the product command reference manual.
+[11/30 20:57:28     12s] **WARN: (EMS-27):	Message (SPEF-1152) has exceeded the current message display limit of 20.
+[11/30 20:57:28     12s] To increase the message display limit, refer to the product command reference manual.
+[11/30 20:57:28     12s] SPEF file ../innovus/outputs/spef/rsa_apb_quantus_typical.spef.
+[11/30 20:57:28     12s] Number of Resistors     : 59521
+[11/30 20:57:28     12s] Number of Ground Caps   : 43591
+[11/30 20:57:28     12s] Number of Coupling Caps : 170
+[11/30 20:57:28     12s] 
+[11/30 20:57:28     12s] RCDB /tmp/ssv_tmpdir_317435_cbf55a3a-42e1-4115-b731-d345b632ad21_BcqAkF/rsa_apb_317435_cbf55a3a-42e1-4115-b731-d345b632ad21_aMbE3t.rcdb.d/rsa_apb.rcdb.d Creation Completed (CPU Time= 0:00:00.2  MEM= 2991.1M)
+[11/30 20:57:28     12s] End spef parsing (MEM=2983.12 CPU=0:00:00.2 REAL=0:00:00.0).
+[11/30 20:57:28     12s] Spef for RC Corner 'QX' was previously specified. Dropping the previous specification.
+[11/30 20:57:28     12s] Lumped Parasitic Loading Started (total cpu=0:00:00.0, real=0:00:00.0, current mem=2983.125M)
+[11/30 20:57:28     12s] Opening parasitic data file '/tmp/ssv_tmpdir_317435_cbf55a3a-42e1-4115-b731-d345b632ad21_BcqAkF/rsa_apb_317435_cbf55a3a-42e1-4115-b731-d345b632ad21_aMbE3t.rcdb.d/rsa_apb.rcdb.d' for reading (mem: 2983.125M)
+[11/30 20:57:28     12s] Lumped Parasitic Loading Completed (total cpu=0:00:00.0, real=0:00:00.0, current mem=2999.125M)
+[11/30 20:57:28     12s] Closing parasitic data file '/tmp/ssv_tmpdir_317435_cbf55a3a-42e1-4115-b731-d345b632ad21_BcqAkF/rsa_apb_317435_cbf55a3a-42e1-4115-b731-d345b632ad21_aMbE3t.rcdb.d/rsa_apb.rcdb.d': 0 access done (mem: 2999.125M)
+[11/30 20:57:28     12s] 67 nets are missing in SPEF file. The names of these nets are saved in ./QX.missing_nets.rpt.
+[11/30 20:57:28     12s] **WARN: (IMPEXT-3423):	Detected 67 nets with incomplete RC network. Low-value resistances have been added by the software to complete the RC network of these nets. Review the list of affected nets in the './rsa_apb.QX.incomplete_res.net' file to ensure they are not along the critical path because results of timing analysis performed on nets with incomplete RC network can be inaccurate.
+[11/30 20:57:28     12s] <CMD> all_constraint_modes -active
+[11/30 20:57:28     12s] <CMD> set_interactive_constraint_modes [all_constraint_modes -active]
+[11/30 20:57:28     12s] <CMD> set_propagated_clock [all_clocks]
+[11/30 20:57:28     12s] <CMD> set_interactive_constraint_modes {}
+[11/30 20:57:28     12s] <CMD> all_setup_analysis_views
+[11/30 20:57:28     12s] <CMD> all_hold_analysis_views
+[11/30 20:57:28     12s] <CMD> report_timing -view $v -max_paths 5  > rpt/setup_${v}_semSI.rpt
+[11/30 20:57:28     12s] AAE_INFO: opIsDesignInPostRouteState() is 1
+[11/30 20:57:28     13s] AAE DB initialization (MEM=2680.785156 CPU=0:00:00.0 REAL=0:00:00.0) 
+[11/30 20:57:28     13s] #################################################################################
+[11/30 20:57:28     13s] # Design Name: rsa_apb
+[11/30 20:57:28     13s] # Design Mode: 65nm
+[11/30 20:57:28     13s] # Analysis Mode: MMMC OCV 
+[11/30 20:57:28     13s] # Parasitics Mode: SPEF/RCDB 
+[11/30 20:57:28     13s] # Signoff Settings: SI Off 
+[11/30 20:57:28     13s] #################################################################################
+[11/30 20:57:29     13s] Topological Sorting (REAL = 0:00:00.0, MEM = 3101.1M, InitMEM = 3099.1M)
+[11/30 20:57:29     13s] Start delay calculation (fullDC) (1 T). (MEM=2620.3)
+[11/30 20:57:29     13s] Start AAE Lib Loading. (MEM=2620.304688)
+[11/30 20:57:29     13s] End AAE Lib Loading. (MEM=2629.679688 CPU=0:00:00.0 Real=0:00:00.0)
+[11/30 20:57:29     13s] End AAE Lib Interpolated Model. (MEM=2629.679688 CPU Time=0:00:00.0, Real Time=0:00:00.0)
+[11/30 20:57:29     13s] Opening parasitic data file '/tmp/ssv_tmpdir_317435_cbf55a3a-42e1-4115-b731-d345b632ad21_BcqAkF/rsa_apb_317435_cbf55a3a-42e1-4115-b731-d345b632ad21_aMbE3t.rcdb.d/rsa_apb.rcdb.d' for reading (mem: 3361.836M)
+[11/30 20:57:29     13s] RC Database In Completed (CPU Time= 0:00:00.0  Real Time=0:00:00.0  MEM= 3371.8M)
+[11/30 20:57:30     14s] End Timing Check Calculation. (CPU Time=0:00:00.1, Real Time=0:00:00.0)
+[11/30 20:57:30     14s] End Timing Check Calculation. (CPU Time=0:00:00.0, Real Time=0:00:00.0)
+[11/30 20:57:30     14s] End Timing Check Calculation. (CPU Time=0:00:00.0, Real Time=0:00:00.0)
+[11/30 20:57:30     14s] End Timing Check Calculation. (CPU Time=0:00:00.0, Real Time=0:00:00.0)
+[11/30 20:57:30     14s] End delay calculation. (MEM=2772.64 CPU=0:00:01.3 REAL=0:00:01.0)
+[11/30 20:57:30     14s] Begin loading slews from CTE ...
+[11/30 20:57:30     14s] Loading slews from CTE completed...
+[11/30 20:57:30     14s] End delay calculation (fullDC). (MEM=2770.8 CPU=0:00:01.4 REAL=0:00:01.0)
+[11/30 20:57:30     14s] *** CDM Built up (cpu=0:00:02.0  real=0:00:02.0  mem= 3570.3M) ***
+[11/30 20:57:31     15s] <CMD> report_timing -view $v -early -max_paths 5  > rpt/hold_${v}_semSI.rpt
+[11/30 20:57:31     15s] <CMD> report_timing -view $v -max_paths 5  > rpt/setup_${v}_semSI.rpt
+[11/30 20:57:31     15s] <CMD> report_timing -view $v -early -max_paths 5  > rpt/hold_${v}_semSI.rpt
+[11/30 20:57:31     15s] <CMD> report_timing -view $v -max_paths 5  > rpt/setup_${v}_semSI.rpt
+[11/30 20:57:31     15s] <CMD> report_timing -view $v -early -max_paths 5  > rpt/hold_${v}_semSI.rpt
+[11/30 20:57:31     15s] <CMD> report_timing -view $v -max_paths 5  > rpt/setup_${v}_semSI.rpt
+[11/30 20:57:31     15s] <CMD> report_timing -view $v -early -max_paths 5  > rpt/hold_${v}_semSI.rpt
+[11/30 20:57:31     15s] <CMD> report_analysis_summary > rpt/resumo_semSI.rpt
+[11/30 20:57:31     15s] AAE_INFO: switching setDelayCal -siAware from false to true ...
+[11/30 20:57:31     15s] AAE_INFO: The setting is changed from false to true in setDelayCalMode -SIAware
+[11/30 20:57:31     15s] <CMD> report_timing -view $v -max_paths 5  > rpt/setup_${v}_SI.rpt
+[11/30 20:57:31     15s] AAE_INFO: opIsDesignInPostRouteState() is 1
+[11/30 20:57:31     15s] AAE_INFO: resetNetProps viewIdx 0 
+[11/30 20:57:31     15s] AAE_INFO: resetNetProps viewIdx 1 
+[11/30 20:57:31     15s] AAE_INFO: resetNetProps viewIdx 2 
+[11/30 20:57:31     15s] AAE_INFO: resetNetProps viewIdx 3 
+[11/30 20:57:31     15s] Starting SI iteration 1 using Infinite Timing Windows
+[11/30 20:57:31     15s] Start slew iteration 
+[11/30 20:57:31     15s] #################################################################################
+[11/30 20:57:31     15s] # Design Name: rsa_apb
+[11/30 20:57:31     15s] # Design Mode: 65nm
+[11/30 20:57:31     15s] # Analysis Mode: MMMC OCV 
+[11/30 20:57:31     15s] # Parasitics Mode: SPEF/RCDB 
+[11/30 20:57:31     15s] # Signoff Settings: SI On 
+[11/30 20:57:31     15s] #################################################################################
+[11/30 20:57:31     15s] AAE_INFO: 1 threads acquired from CTE.
+[11/30 20:57:31     15s] AAE_INFO: 1 threads acquired from CTE.
+[11/30 20:57:31     15s] Start delay calculation (fullDC) (1 T). (MEM=2799.2)
+[11/30 20:57:31     15s] End AAE Lib Interpolated Model. (MEM=2799.203125 CPU Time=0:00:00.0, Real Time=0:00:00.0)
+[11/30 20:57:32     16s] End delay calculation. (MEM=2802.56 CPU=0:00:00.3 REAL=0:00:01.0)
+[11/30 20:57:32     16s] End delay calculation (fullDC). (MEM=2802.56 CPU=0:00:00.3 REAL=0:00:01.0)
+[11/30 20:57:32     16s] update aggressor slew in non distributed run
+[11/30 20:57:32     16s] End Slew iteration 
+[11/30 20:57:32     16s] Setting infinite Tws ...
+[11/30 20:57:32     16s] First Iteration Infinite Tw... 
+[11/30 20:57:32     16s] Start delay calculation (fullDC) (1 T). (MEM=2800.64)
+[11/30 20:57:32     16s] End AAE Lib Interpolated Model. (MEM=2800.636719 CPU Time=0:00:00.0, Real Time=0:00:00.0)
+[11/30 20:57:32     16s] Total number of fetched objects 4345
+[11/30 20:57:32     16s] AAE_INFO-618: Total number of nets in the design is 4349,  100.0 percent of the nets selected for SI analysis
+[11/30 20:57:32     16s] Total number of fetched objects 4345
+[11/30 20:57:32     16s] AAE_INFO-618: Total number of nets in the design is 4349,  100.0 percent of the nets selected for SI analysis
+[11/30 20:57:32     16s] Total number of fetched objects 4345
+[11/30 20:57:32     16s] AAE_INFO-618: Total number of nets in the design is 4349,  100.0 percent of the nets selected for SI analysis
+[11/30 20:57:33     17s] Total number of fetched objects 4345
+[11/30 20:57:33     17s] AAE_INFO-618: Total number of nets in the design is 4349,  100.0 percent of the nets selected for SI analysis
+[11/30 20:57:33     17s] End Timing Check Calculation. (CPU Time=0:00:00.0, Real Time=0:00:00.0)
+[11/30 20:57:33     17s] End Timing Check Calculation. (CPU Time=0:00:00.0, Real Time=0:00:00.0)
+[11/30 20:57:33     17s] End Timing Check Calculation. (CPU Time=0:00:00.0, Real Time=0:00:00.0)
+[11/30 20:57:33     17s] End Timing Check Calculation. (CPU Time=0:00:00.0, Real Time=0:00:00.0)
+[11/30 20:57:33     17s] End delay calculation. (MEM=2846.75 CPU=0:00:01.2 REAL=0:00:01.0)
+[11/30 20:57:33     17s] End delay calculation (fullDC). (MEM=2846.75 CPU=0:00:01.2 REAL=0:00:01.0)
+[11/30 20:57:33     17s] esiiDumpWaveformsThread is successfull 1 
+[11/30 20:57:33     17s] Save waveform /tmp/ssv_tmpdir_317435_cbf55a3a-42e1-4115-b731-d345b632ad21_BcqAkF/.AAE_xiYy5a/.AAE_317435_cbf55a3a-42e1-4115-b731-d345b632ad21/waveform.data in separate thread...
+[11/30 20:57:33     17s] Finish pthread dumping compressed waveforms.
+[11/30 20:57:33     17s] *** CDM Built up (cpu=0:00:02.2  real=0:00:02.0  mem= 3686.4M) ***
+[11/30 20:57:33     17s] Loading CTE timing window with TwFlowType 0...(CPU = 0:00:00.0, REAL = 0:00:00.0, MEM = 2825.1M)
+[11/30 20:57:33     17s] Loading CTE timing window is completed (CPU = 0:00:00.0, REAL = 0:00:00.0, MEM = 2825.1M)
+[11/30 20:57:33     17s] Starting SI iteration 2
+[11/30 20:57:33     17s] Start delay calculation (fullDC) (1 T). (MEM=2774.62)
+[11/30 20:57:33     17s] End AAE Lib Interpolated Model. (MEM=2774.621094 CPU Time=0:00:00.0, Real Time=0:00:00.0)
+[11/30 20:57:33     17s] Glitch Analysis: View AV1 -- Total Number of Nets Skipped = 0. 
+[11/30 20:57:33     17s] Glitch Analysis: View AV1 -- Total Number of Nets Analyzed = 0. 
+[11/30 20:57:33     17s] Total number of fetched objects 4345
+[11/30 20:57:33     17s] AAE_INFO-618: Total number of nets in the design is 4349,  0.8 percent of the nets selected for SI analysis
+[11/30 20:57:33     17s] Glitch Analysis: View AV2 -- Total Number of Nets Skipped = 0. 
+[11/30 20:57:33     17s] Glitch Analysis: View AV2 -- Total Number of Nets Analyzed = 0. 
+[11/30 20:57:33     17s] Total number of fetched objects 4345
+[11/30 20:57:33     17s] AAE_INFO-618: Total number of nets in the design is 4349,  0.9 percent of the nets selected for SI analysis
+[11/30 20:57:33     17s] Glitch Analysis: View AV3 -- Total Number of Nets Skipped = 0. 
+[11/30 20:57:33     17s] Glitch Analysis: View AV3 -- Total Number of Nets Analyzed = 0. 
+[11/30 20:57:33     17s] Total number of fetched objects 4345
+[11/30 20:57:33     17s] AAE_INFO-618: Total number of nets in the design is 4349,  0.8 percent of the nets selected for SI analysis
+[11/30 20:57:33     17s] Glitch Analysis: View AV4 -- Total Number of Nets Skipped = 0. 
+[11/30 20:57:33     17s] Glitch Analysis: View AV4 -- Total Number of Nets Analyzed = 4345. 
+[11/30 20:57:33     17s] Total number of fetched objects 4345
+[11/30 20:57:33     17s] AAE_INFO-618: Total number of nets in the design is 4349,  0.9 percent of the nets selected for SI analysis
+[11/30 20:57:33     17s] End delay calculation. (MEM=2780.79 CPU=0:00:00.1 REAL=0:00:00.0)
+[11/30 20:57:33     18s] End delay calculation (fullDC). (MEM=2771.93 CPU=0:00:00.2 REAL=0:00:00.0)
+[11/30 20:57:33     18s] Swap out waveforms (MEM=2750.98 CPU=0:00:00.0 REAL=0:00:00.0) 
+[11/30 20:57:33     18s] Save and delete waveform data /tmp/ssv_tmpdir_317435_cbf55a3a-42e1-4115-b731-d345b632ad21_BcqAkF/.AAE_xiYy5a/.AAE_317435_cbf55a3a-42e1-4115-b731-d345b632ad21/waveform.data ...
+[11/30 20:57:33     18s] Finish pthread dumping timing data and compressed waveforms.
+[11/30 20:57:34     18s] *** CDM Built up (cpu=0:00:00.4  real=0:00:01.0  mem= 3598.4M) ***
+[11/30 20:57:34     18s] <CMD> report_timing -view $v -early -max_paths 5  > rpt/hold_${v}_SI.rpt
+[11/30 20:57:34     18s] <CMD> report_timing -view $v -max_paths 5  > rpt/setup_${v}_SI.rpt
+[11/30 20:57:34     18s] <CMD> report_timing -view $v -early -max_paths 5  > rpt/hold_${v}_SI.rpt
+[11/30 20:57:34     18s] <CMD> report_timing -view $v -max_paths 5  > rpt/setup_${v}_SI.rpt
+[11/30 20:57:34     18s] <CMD> report_timing -view $v -early -max_paths 5  > rpt/hold_${v}_SI.rpt
+[11/30 20:57:34     18s] <CMD> report_timing -view $v -max_paths 5  > rpt/setup_${v}_SI.rpt
+[11/30 20:57:34     18s] <CMD> report_timing -view $v -early -max_paths 5  > rpt/hold_${v}_SI.rpt
+[11/30 20:57:34     18s] <CMD> report_analysis_summary > rpt/resumo_SI.rpt
+[11/30 20:57:34     18s] <CMD> get_global report_timing_format
+[11/30 20:57:34     18s] <CMD> set_si_mode -separate_delta_delay_on_data true
+[11/30 20:57:34     18s] <CMD> set_global report_timing_format {
+[11/30 20:57:34     18s] <CMD> report_timing -view AV1 -net -max_paths 5 \
+    > rpt/setup_AV1_delta_delay.rpt
+[11/30 20:57:34     18s] AAE_INFO: opIsDesignInPostRouteState() is 1
+[11/30 20:57:34     18s] AAE_INFO: resetNetProps viewIdx 0 
+[11/30 20:57:34     18s] AAE_INFO: resetNetProps viewIdx 1 
+[11/30 20:57:34     18s] AAE_INFO: resetNetProps viewIdx 2 
+[11/30 20:57:34     18s] AAE_INFO: resetNetProps viewIdx 3 
+[11/30 20:57:34     18s] Starting SI iteration 1 using Infinite Timing Windows
+[11/30 20:57:34     18s] Start slew iteration 
+[11/30 20:57:34     18s] #################################################################################
+[11/30 20:57:34     18s] # Design Name: rsa_apb
+[11/30 20:57:34     18s] # Design Mode: 65nm
+[11/30 20:57:34     18s] # Analysis Mode: MMMC OCV 
+[11/30 20:57:34     18s] # Parasitics Mode: SPEF/RCDB 
+[11/30 20:57:34     18s] # Signoff Settings: SI On 
+[11/30 20:57:34     18s] #################################################################################
+[11/30 20:57:34     19s] AAE_INFO: 1 threads acquired from CTE.
+[11/30 20:57:34     19s] AAE_INFO: 1 threads acquired from CTE.
+[11/30 20:57:34     19s] Start delay calculation (fullDC) (1 T). (MEM=2783.3)
+[11/30 20:57:34     19s] End AAE Lib Interpolated Model. (MEM=2786.566406 CPU Time=0:00:00.0, Real Time=0:00:00.0)
+[11/30 20:57:35     19s] End delay calculation. (MEM=2789.9 CPU=0:00:00.3 REAL=0:00:00.0)
+[11/30 20:57:35     19s] End delay calculation (fullDC). (MEM=2789.9 CPU=0:00:00.4 REAL=0:00:01.0)
+[11/30 20:57:35     19s] update aggressor slew in non distributed run
+[11/30 20:57:35     19s] End Slew iteration 
+[11/30 20:57:35     19s] Setting infinite Tws ...
+[11/30 20:57:35     19s] First Iteration Infinite Tw... 
+[11/30 20:57:35     19s] Start delay calculation (fullDC) (1 T). (MEM=2787.98)
+[11/30 20:57:35     19s] End AAE Lib Interpolated Model. (MEM=2787.976562 CPU Time=0:00:00.0, Real Time=0:00:00.0)
+[11/30 20:57:35     19s] Total number of fetched objects 4345
+[11/30 20:57:35     19s] AAE_INFO-618: Total number of nets in the design is 4349,  100.0 percent of the nets selected for SI analysis
+[11/30 20:57:35     19s] Total number of fetched objects 4345
+[11/30 20:57:35     19s] AAE_INFO-618: Total number of nets in the design is 4349,  100.0 percent of the nets selected for SI analysis
+[11/30 20:57:36     20s] Total number of fetched objects 4345
+[11/30 20:57:36     20s] AAE_INFO-618: Total number of nets in the design is 4349,  100.0 percent of the nets selected for SI analysis
+[11/30 20:57:36     20s] Total number of fetched objects 4345
+[11/30 20:57:36     20s] AAE_INFO-618: Total number of nets in the design is 4349,  100.0 percent of the nets selected for SI analysis
+[11/30 20:57:36     20s] End Timing Check Calculation. (CPU Time=0:00:00.0, Real Time=0:00:00.0)
+[11/30 20:57:36     20s] End Timing Check Calculation. (CPU Time=0:00:00.0, Real Time=0:00:00.0)
+[11/30 20:57:36     20s] End Timing Check Calculation. (CPU Time=0:00:00.0, Real Time=0:00:00.0)
+[11/30 20:57:36     20s] End Timing Check Calculation. (CPU Time=0:00:00.0, Real Time=0:00:00.0)
+[11/30 20:57:36     20s] End delay calculation. (MEM=2825.55 CPU=0:00:01.2 REAL=0:00:01.0)
+[11/30 20:57:36     20s] End delay calculation (fullDC). (MEM=2825.55 CPU=0:00:01.2 REAL=0:00:01.0)
+[11/30 20:57:36     20s] esiiDumpWaveformsThread is successfull 1 
+[11/30 20:57:36     20s] Save waveform /tmp/ssv_tmpdir_317435_cbf55a3a-42e1-4115-b731-d345b632ad21_BcqAkF/.AAE_xiYy5a/.AAE_317435_cbf55a3a-42e1-4115-b731-d345b632ad21/waveform.data in separate thread...
+[11/30 20:57:36     20s] Finish pthread dumping compressed waveforms.
+[11/30 20:57:36     20s] *** CDM Built up (cpu=0:00:02.1  real=0:00:02.0  mem= 3706.4M) ***
+[11/30 20:57:37     21s] Loading CTE timing window with TwFlowType 0...(CPU = 0:00:00.0, REAL = 0:00:00.0, MEM = 2804.5M)
+[11/30 20:57:37     21s] Loading CTE timing window is completed (CPU = 0:00:00.0, REAL = 0:00:00.0, MEM = 2804.5M)
+[11/30 20:57:37     21s] Starting SI iteration 2
+[11/30 20:57:37     21s] Start delay calculation (fullDC) (1 T). (MEM=2791.23)
+[11/30 20:57:37     21s] End AAE Lib Interpolated Model. (MEM=2791.230469 CPU Time=0:00:00.0, Real Time=0:00:00.0)
+[11/30 20:57:37     21s] Glitch Analysis: View AV1 -- Total Number of Nets Skipped = 0. 
+[11/30 20:57:37     21s] Glitch Analysis: View AV1 -- Total Number of Nets Analyzed = 0. 
+[11/30 20:57:37     21s] Total number of fetched objects 4345
+[11/30 20:57:37     21s] AAE_INFO-618: Total number of nets in the design is 4349,  0.8 percent of the nets selected for SI analysis
+[11/30 20:57:37     21s] Glitch Analysis: View AV2 -- Total Number of Nets Skipped = 0. 
+[11/30 20:57:37     21s] Glitch Analysis: View AV2 -- Total Number of Nets Analyzed = 0. 
+[11/30 20:57:37     21s] Total number of fetched objects 4345
+[11/30 20:57:37     21s] AAE_INFO-618: Total number of nets in the design is 4349,  0.9 percent of the nets selected for SI analysis
+[11/30 20:57:37     21s] Glitch Analysis: View AV3 -- Total Number of Nets Skipped = 0. 
+[11/30 20:57:37     21s] Glitch Analysis: View AV3 -- Total Number of Nets Analyzed = 0. 
+[11/30 20:57:37     21s] Total number of fetched objects 4345
+[11/30 20:57:37     21s] AAE_INFO-618: Total number of nets in the design is 4349,  0.8 percent of the nets selected for SI analysis
+[11/30 20:57:37     21s] Glitch Analysis: View AV4 -- Total Number of Nets Skipped = 0. 
+[11/30 20:57:37     21s] Glitch Analysis: View AV4 -- Total Number of Nets Analyzed = 4345. 
+[11/30 20:57:37     21s] Total number of fetched objects 4345
+[11/30 20:57:37     21s] AAE_INFO-618: Total number of nets in the design is 4349,  0.9 percent of the nets selected for SI analysis
+[11/30 20:57:37     21s] End delay calculation. (MEM=2794.73 CPU=0:00:00.1 REAL=0:00:00.0)
+[11/30 20:57:37     21s] End delay calculation (fullDC). (MEM=2788.39 CPU=0:00:00.3 REAL=0:00:00.0)
+[11/30 20:57:37     21s] Swap out waveforms (MEM=2772.21 CPU=0:00:00.0 REAL=0:00:00.0) 
+[11/30 20:57:37     21s] Save and delete waveform data /tmp/ssv_tmpdir_317435_cbf55a3a-42e1-4115-b731-d345b632ad21_BcqAkF/.AAE_xiYy5a/.AAE_317435_cbf55a3a-42e1-4115-b731-d345b632ad21/waveform.data ...
+[11/30 20:57:37     21s] Finish pthread dumping timing data and compressed waveforms.
+[11/30 20:57:37     21s] *** CDM Built up (cpu=0:00:00.5  real=0:00:00.0  mem= 3618.4M) ***
+[11/30 20:57:37     21s] <CMD> report_timing -view AV1 -net \
+    -from [get_ports {PADDR[11]}] \
+    -to [get_ports {PRDATA[23]}] \
+    -max_paths 1 \
+    > rpt/setup_AV1_delta_delay_path.rpt
+[11/30 20:57:37     21s] <CMD> set_global report_timing_format $original_timing_format
+[11/30 20:57:37     21s] <CMD> set_si_mode -separate_delta_delay_on_data false
+[11/30 20:57:37     21s] <CMD> all_constraint_modes -active
+[11/30 20:57:37     21s] <CMD> set_interactive_constraint_modes [all_constraint_modes -active]
+[11/30 20:57:37     21s] <CMD> set_case_analysis 0 [get_ports scan_en]
+[11/30 20:57:37     21s] <CMD> set_interactive_constraint_modes {}
+[11/30 20:57:37     21s] <CMD> report_timing -view $v -max_paths 5  > rpt/setup_${v}_func.rpt
+[11/30 20:57:37     21s] AAE_INFO: opIsDesignInPostRouteState() is 1
+[11/30 20:57:37     21s] AAE_INFO: resetNetProps viewIdx 0 
+[11/30 20:57:37     21s] AAE_INFO: resetNetProps viewIdx 1 
+[11/30 20:57:37     21s] AAE_INFO: resetNetProps viewIdx 2 
+[11/30 20:57:37     21s] AAE_INFO: resetNetProps viewIdx 3 
+[11/30 20:57:37     21s] Starting SI iteration 1 using Infinite Timing Windows
+[11/30 20:57:37     21s] Start slew iteration 
+[11/30 20:57:37     21s] #################################################################################
+[11/30 20:57:37     21s] # Design Name: rsa_apb
+[11/30 20:57:37     21s] # Design Mode: 65nm
+[11/30 20:57:37     21s] # Analysis Mode: MMMC OCV 
+[11/30 20:57:37     21s] # Parasitics Mode: SPEF/RCDB 
+[11/30 20:57:37     21s] # Signoff Settings: SI On 
+[11/30 20:57:37     21s] #################################################################################
+[11/30 20:57:38     22s] AAE_INFO: 1 threads acquired from CTE.
+[11/30 20:57:38     22s] AAE_INFO: 1 threads acquired from CTE.
+[11/30 20:57:38     22s] Start delay calculation (fullDC) (1 T). (MEM=2803.08)
+[11/30 20:57:38     22s] End AAE Lib Interpolated Model. (MEM=2806.515625 CPU Time=0:00:00.0, Real Time=0:00:00.0)
+[11/30 20:57:38     22s] End delay calculation. (MEM=2811.66 CPU=0:00:00.3 REAL=0:00:00.0)
+[11/30 20:57:38     22s] End delay calculation (fullDC). (MEM=2811.66 CPU=0:00:00.4 REAL=0:00:00.0)
+[11/30 20:57:38     22s] update aggressor slew in non distributed run
+[11/30 20:57:38     22s] End Slew iteration 
+[11/30 20:57:38     22s] Setting infinite Tws ...
+[11/30 20:57:38     22s] First Iteration Infinite Tw... 
+[11/30 20:57:38     22s] Start delay calculation (fullDC) (1 T). (MEM=2809.73)
+[11/30 20:57:38     22s] End AAE Lib Interpolated Model. (MEM=2809.734375 CPU Time=0:00:00.0, Real Time=0:00:00.0)
+[11/30 20:57:38     22s] Total number of fetched objects 4345
+[11/30 20:57:38     22s] AAE_INFO-618: Total number of nets in the design is 4349,  100.0 percent of the nets selected for SI analysis
+[11/30 20:57:39     23s] Total number of fetched objects 4345
+[11/30 20:57:39     23s] AAE_INFO-618: Total number of nets in the design is 4349,  100.0 percent of the nets selected for SI analysis
+[11/30 20:57:39     23s] Total number of fetched objects 4345
+[11/30 20:57:39     23s] AAE_INFO-618: Total number of nets in the design is 4349,  100.0 percent of the nets selected for SI analysis
+[11/30 20:57:39     23s] Total number of fetched objects 4345
+[11/30 20:57:39     23s] AAE_INFO-618: Total number of nets in the design is 4349,  100.0 percent of the nets selected for SI analysis
+[11/30 20:57:39     23s] End Timing Check Calculation. (CPU Time=0:00:00.0, Real Time=0:00:00.0)
+[11/30 20:57:39     23s] End Timing Check Calculation. (CPU Time=0:00:00.0, Real Time=0:00:00.0)
+[11/30 20:57:39     23s] End Timing Check Calculation. (CPU Time=0:00:00.0, Real Time=0:00:00.0)
+[11/30 20:57:39     23s] End Timing Check Calculation. (CPU Time=0:00:00.0, Real Time=0:00:00.0)
+[11/30 20:57:39     23s] End delay calculation. (MEM=2843.13 CPU=0:00:01.2 REAL=0:00:01.0)
+[11/30 20:57:39     23s] End delay calculation (fullDC). (MEM=2843.13 CPU=0:00:01.2 REAL=0:00:01.0)
+[11/30 20:57:39     23s] esiiDumpWaveformsThread is successfull 1 
+[11/30 20:57:39     23s] Save waveform /tmp/ssv_tmpdir_317435_cbf55a3a-42e1-4115-b731-d345b632ad21_BcqAkF/.AAE_xiYy5a/.AAE_317435_cbf55a3a-42e1-4115-b731-d345b632ad21/waveform.data in separate thread...
+[11/30 20:57:39     23s] Finish pthread dumping compressed waveforms.
+[11/30 20:57:40     24s] *** CDM Built up (cpu=0:00:02.1  real=0:00:03.0  mem= 3730.4M) ***
+[11/30 20:57:40     24s] Loading CTE timing window with TwFlowType 0...(CPU = 0:00:00.0, REAL = 0:00:00.0, MEM = 2821.3M)
+[11/30 20:57:40     24s] Loading CTE timing window is completed (CPU = 0:00:00.0, REAL = 0:00:00.0, MEM = 2821.3M)
+[11/30 20:57:40     24s] Starting SI iteration 2
+[11/30 20:57:40     24s] Start delay calculation (fullDC) (1 T). (MEM=2787.37)
+[11/30 20:57:40     24s] End AAE Lib Interpolated Model. (MEM=2787.367188 CPU Time=0:00:00.0, Real Time=0:00:00.0)
+[11/30 20:57:40     24s] Glitch Analysis: View AV1 -- Total Number of Nets Skipped = 0. 
+[11/30 20:57:40     24s] Glitch Analysis: View AV1 -- Total Number of Nets Analyzed = 0. 
+[11/30 20:57:40     24s] Total number of fetched objects 4345
+[11/30 20:57:40     24s] AAE_INFO-618: Total number of nets in the design is 4349,  0.8 percent of the nets selected for SI analysis
+[11/30 20:57:40     24s] Glitch Analysis: View AV2 -- Total Number of Nets Skipped = 0. 
+[11/30 20:57:40     24s] Glitch Analysis: View AV2 -- Total Number of Nets Analyzed = 0. 
+[11/30 20:57:40     24s] Total number of fetched objects 4345
+[11/30 20:57:40     24s] AAE_INFO-618: Total number of nets in the design is 4349,  0.8 percent of the nets selected for SI analysis
+[11/30 20:57:40     24s] Glitch Analysis: View AV3 -- Total Number of Nets Skipped = 0. 
+[11/30 20:57:40     24s] Glitch Analysis: View AV3 -- Total Number of Nets Analyzed = 0. 
+[11/30 20:57:40     24s] Total number of fetched objects 4345
+[11/30 20:57:40     24s] AAE_INFO-618: Total number of nets in the design is 4349,  0.8 percent of the nets selected for SI analysis
+[11/30 20:57:40     24s] Glitch Analysis: View AV4 -- Total Number of Nets Skipped = 0. 
+[11/30 20:57:40     24s] Glitch Analysis: View AV4 -- Total Number of Nets Analyzed = 4345. 
+[11/30 20:57:40     24s] Total number of fetched objects 4345
+[11/30 20:57:40     24s] AAE_INFO-618: Total number of nets in the design is 4349,  0.8 percent of the nets selected for SI analysis
+[11/30 20:57:40     24s] End delay calculation. (MEM=2790.63 CPU=0:00:00.1 REAL=0:00:00.0)
+[11/30 20:57:40     24s] End delay calculation (fullDC). (MEM=2784.28 CPU=0:00:00.2 REAL=0:00:00.0)
+[11/30 20:57:40     24s] Swap out waveforms (MEM=2777.71 CPU=0:00:00.0 REAL=0:00:00.0) 
+[11/30 20:57:40     24s] Save and delete waveform data /tmp/ssv_tmpdir_317435_cbf55a3a-42e1-4115-b731-d345b632ad21_BcqAkF/.AAE_xiYy5a/.AAE_317435_cbf55a3a-42e1-4115-b731-d345b632ad21/waveform.data ...
+[11/30 20:57:40     24s] Finish pthread dumping timing data and compressed waveforms.
+[11/30 20:57:40     24s] *** CDM Built up (cpu=0:00:00.5  real=0:00:00.0  mem= 3642.4M) ***
+[11/30 20:57:40     24s] <CMD> report_timing -view $v -early -max_paths 20  > rpt/hold_${v}_func.rpt
+[11/30 20:57:40     24s] <CMD> report_timing -view $v -max_paths 5  > rpt/setup_${v}_func.rpt
+[11/30 20:57:40     24s] <CMD> report_timing -view $v -early -max_paths 20  > rpt/hold_${v}_func.rpt
+[11/30 20:57:40     24s] <CMD> report_timing -view $v -max_paths 5  > rpt/setup_${v}_func.rpt
+[11/30 20:57:40     24s] <CMD> report_timing -view $v -early -max_paths 20  > rpt/hold_${v}_func.rpt
+[11/30 20:57:40     24s] <CMD> report_timing -view $v -max_paths 5  > rpt/setup_${v}_func.rpt
+[11/30 20:57:40     24s] <CMD> report_timing -view $v -early -max_paths 20  > rpt/hold_${v}_func.rpt
+[11/30 20:57:40     24s] <CMD> report_analysis_summary > rpt/resumo_func.rpt
+[11/30 20:57:40     24s] <CMD> report_constraint -all_violators -early > rpt/violadores_func.rpt
+[12/01 11:06:01   1809s] <CMD> exit
+[12/01 11:06:01   1809s] 
+[12/01 11:06:01   1809s] *** Memory Usage v#2 (Current mem = 3650.375M, initial mem = 844.434M) ***
+[12/01 11:06:01   1809s] 
+[12/01 11:06:01   1809s] *** Summary of all messages that are not suppressed in this session:
+[12/01 11:06:01   1809s] Severity  ID               Count  Summary                                  
+[12/01 11:06:01   1809s] WARNING   IMPEXT-3423          1  Detected %d nets with incomplete RC netw...
+[12/01 11:06:01   1809s] WARNING   SPEF-1152           69  Net '%s' is not fully specified as per i...
+[12/01 11:06:01   1809s] ERROR     SPEF-1127           69  Invalid CONN connection found (%s) for D...
+[12/01 11:06:01   1809s] ERROR     SPEF-1134           69  Invalid resistor node (%s) does not belo...
+[12/01 11:06:01   1809s] WARNING   TCLCMD-1461          4  Skipped unsupported command: %s          
+[12/01 11:06:01   1809s] WARNING   TECHLIB-302         20  No function defined for cell '%s'. The c...
+[12/01 11:06:01   1809s] *** Message Summary: 94 warning(s), 138 error(s)
+[12/01 11:06:01   1809s] 
+[12/01 11:06:01   1809s] --- Ending "Tempus Timing Solution" (totcpu=0:30:09, real=14:08:48, mem=3650.4M) ---

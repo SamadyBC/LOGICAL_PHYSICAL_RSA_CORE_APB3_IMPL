@@ -1,0 +1,27 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
+-XLMODE
+./xcelium.d/run.lnx8664.24.03.d
+-RUNMODE
+-sv
+-NOCOPYRIGHT
+-DEFINE
+INICIA_SCAN
+-DEFINE
+USE_NETLIST
+../../gpdk045_workspace/gsclib045_all_v4.4/gsclib045/verilog/slow_vdd1v0_basicCells.v
+../genus/outputs/rsa_apb_netlist.v
+../tb/top_apb_rsa_tb.sv
+-CDSLIB
+./xcelium.d/run.lnx8664.24.03.d/cdsrun.lib
+-HDLVAR
+./xcelium.d/run.lnx8664.24.03.d/hdlrun.var
+-no_analogsolver
+-MESSAGES
+-UPDATE
+-XLLIBSTORE
+./xcelium.d/run.lnx8664.24.03.d/xllibs
+-ALLOWUNBOUND
+-hastop

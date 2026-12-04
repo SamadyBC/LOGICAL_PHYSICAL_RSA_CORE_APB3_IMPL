@@ -1,0 +1,392 @@
+
+Cadence Tempus(TM) Timing Solution.
+Copyright 2024 Cadence Design Systems, Inc. All rights reserved worldwide.
+
+Version:	v23.14-s089_1, built Fri Mar 7 10:32:07 PST 2025
+Options:	-files ../scripts/12_sta_tempus_case_analysis.tcl 
+Date:		Mon Nov 30 15:46:50 2026
+Host:		rock8 (x86_64 w/Linux 4.18.0-553.189.1.el8_10.x86_64) (14cores*20cpus*Intel(R) Core(TM) i5-14500 24576KB)
+OS:		Rocky Linux 8.10 (Green Obsidian)
+
+License:
+		[15:46:50.130986] Configured Lic search path (23.02-s006): 5280@logus.unisinos.br:27020@modelab.unisinos.br
+
+		tpsxl	Tempus Timing Signoff Solution XL	23.1	checkout succeeded
+		16 CPU jobs allowed with the current license(s). Use set_multi_cpu_usage to set your required CPU count.
+Change the soft stacksize limit to 0.2%RAM (63 mbytes). Set global soft_stack_size_limit to change the value.
+environment variable TMPDIR is '/tmp/ssv_tmpdir_92128_076f2d7c-4fc7-4a6e-bbf4-02c5ba74b4b2_ws6lOC'.
+#@ Processing -files option
+Sourcing tcl/tk file '../scripts/12_sta_tempus_case_analysis.tcl' ...
+<CMD> read_view_definition ../innovus/genus_db/cmn/rsa_apb.mmmc.tcl
+<CMD> read_verilog ../innovus/outputs/rsa_apb_postroute.v
+<CMD> set_top_module rsa_apb
+#% Begin Load MMMC data ... (date=11/30 15:47:00, mem=1780.1M)
+Number of views requested 4 are allowed with the current licenses... continuing with set_analysis_view.
+#% End Load MMMC data ... (date=11/30 15:47:00, total cpu=0:00:00.0, real=0:00:00.0, peak res=1780.8M, current mem=1780.8M)
+QX
+Loading view definition file from ../innovus/genus_db/cmn/rsa_apb.mmmc.tcl
+Reading Slow1.0 timing library '/home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib' ...
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP9'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP8'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP7'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP6'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP5'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP4'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP3'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP2'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP10'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'ANTENNA'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+Read 489 cells in library 'slow_vdd1v0' 
+*** End library_loading (cpu=0.01min, real=0.00min, mem=70.5M, fe_cpu=0.18min, fe_real=0.17min, fe_mem=1732.9M) ***
+#% Begin Load netlist data ... (date=11/30 15:47:00, mem=1790.9M)
+*** Begin netlist parsing (mem=1732.9M) ***
+Reading verilog netlist '../innovus/outputs/rsa_apb_postroute.v'
+
+*** Memory Usage v#2 (Current mem = 2080.859M, initial mem = 844.434M) ***
+*** End netlist parsing (cpu=0:00:00.1, real=0:00:00.0, mem=2080.9M) ***
+#% End Load netlist data ... (date=11/30 15:47:01, total cpu=0:00:00.3, real=0:00:01.0, peak res=1920.4M, current mem=1911.3M)
+Set top cell to rsa_apb.
+Building hierarchical netlist for Cell rsa_apb ...
+***** UseNewTieNetMode *****.
+*** Netlist is unique.
+** info: there are 490 modules.
+** info: there are 4173 stdCell insts.
+** info: there are 4173 stdCell insts with at least one signal pin.
+
+*** Memory Usage v#2 (Current mem = 2499.906M, initial mem = 844.434M) ***
+Set Default Input Pin Transition as 0.1 ps.
+../innovus/genus_db/cmn/rsa_apb.mmmc/modes/Functional/Functional.sdc.gz
+Extraction setup Started for TopCell rsa_apb 
+Summary of Active RC-Corners : 
+ 
+ Analysis View: AV1
+    RC-Corner Name        : QX
+    RC-Corner Index       : 0
+    RC-Corner Temperature : 25 Celsius
+    RC-Corner Cap Table   : ''
+    RC-Corner PostRoute Res Factor        : 1
+    RC-Corner PostRoute Cap Factor        : 1
+    RC-Corner PostRoute XCap Factor       : 1
+    RC-Corner Technology file: '/home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045_tech/qrc/qx/gpdk045.tch'
+ 
+ Analysis View: AV2
+    RC-Corner Name        : QX
+    RC-Corner Index       : 0
+    RC-Corner Temperature : 25 Celsius
+    RC-Corner Cap Table   : ''
+    RC-Corner PostRoute Res Factor        : 1
+    RC-Corner PostRoute Cap Factor        : 1
+    RC-Corner PostRoute XCap Factor       : 1
+    RC-Corner Technology file: '/home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045_tech/qrc/qx/gpdk045.tch'
+ 
+ Analysis View: AV3
+    RC-Corner Name        : QX
+    RC-Corner Index       : 0
+    RC-Corner Temperature : 25 Celsius
+    RC-Corner Cap Table   : ''
+    RC-Corner PostRoute Res Factor        : 1
+    RC-Corner PostRoute Cap Factor        : 1
+    RC-Corner PostRoute XCap Factor       : 1
+    RC-Corner Technology file: '/home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045_tech/qrc/qx/gpdk045.tch'
+ 
+ Analysis View: AV4
+    RC-Corner Name        : QX
+    RC-Corner Index       : 0
+    RC-Corner Temperature : 25 Celsius
+    RC-Corner Cap Table   : ''
+    RC-Corner PostRoute Res Factor        : 1
+    RC-Corner PostRoute Cap Factor        : 1
+    RC-Corner PostRoute XCap Factor       : 1
+    RC-Corner Technology file: '/home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045_tech/qrc/qx/gpdk045.tch'
+Reading Fast1.0 timing library '/home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_basicCells.lib' ...
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP9'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP8'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP7'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP6'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP5'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP4'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP3'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP2'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP10'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'ANTENNA'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_basicCells.lib)
+Read 489 cells in library 'fast_vdd1v0' 
+Reading timing constraints file '../innovus/genus_db/cmn/rsa_apb.mmmc/modes/Functional/Functional.sdc.gz' ...
+Current (total cpu=0:00:11.9, real=0:00:11.0, peak res=2638.1M, current mem=2638.1M)
+**WARN: (TCLCMD-1461):	Skipped unsupported command: set_units (File ../innovus/genus_db/cmn/rsa_apb.mmmc/modes/Functional/Functional.sdc.gz, Line 9).
+
+**WARN: (TCLCMD-1461):	Skipped unsupported command: set_units (File ../innovus/genus_db/cmn/rsa_apb.mmmc/modes/Functional/Functional.sdc.gz, Line 10).
+
+rsa_apb
+------------------------------------------------------------------------------------
+CONSTRAINT READING SUMMARY                                                          
+------------------------------------------------------------------------------------
+Constraint                                        | Success        | Fail           
+------------------------------------------------------------------------------------
+set_clock_uncertainty                             | 2              | 0              
+set_output_delay                                  | 70             | 0              
+set_input_delay                                   | 96             | 0              
+get_clocks                                        | 168            | 0              
+set_input_transition                              | 48             | 0              
+create_clock                                      | 1              | 0              
+set_clock_gating_check                            | 1              | 0              
+get_ports                                         | 250            | 0              
+current_design                                    | 1              | 0              
+set_load                                          | 35             | 0              
+set_units                                         | 2              | 0              
+------------------------------------------------------------------------------------
+INFO (CTE): Reading of timing constraints file ../innovus/genus_db/cmn/rsa_apb.mmmc/modes/Functional/Functional.sdc.gz completed, with 2 WARNING
+Ending "Constraint file reading stats" (total cpu=0:00:00.0, real=0:00:00.0, peak res=2652.7M, current mem=2652.7M)
+Current (total cpu=0:00:11.9, real=0:00:11.0, peak res=2652.7M, current mem=2652.7M)
+Reading timing constraints file '../innovus/genus_db/cmn/rsa_apb.mmmc/modes/Redu_clock/Redu_clock.sdc.gz' ...
+Current (total cpu=0:00:11.9, real=0:00:11.0, peak res=2652.9M, current mem=2652.9M)
+**WARN: (TCLCMD-1461):	Skipped unsupported command: set_units (File ../innovus/genus_db/cmn/rsa_apb.mmmc/modes/Redu_clock/Redu_clock.sdc.gz, Line 9).
+
+**WARN: (TCLCMD-1461):	Skipped unsupported command: set_units (File ../innovus/genus_db/cmn/rsa_apb.mmmc/modes/Redu_clock/Redu_clock.sdc.gz, Line 10).
+
+rsa_apb
+------------------------------------------------------------------------------------
+CONSTRAINT READING SUMMARY                                                          
+------------------------------------------------------------------------------------
+Constraint                                        | Success        | Fail           
+------------------------------------------------------------------------------------
+set_clock_uncertainty                             | 2              | 0              
+set_output_delay                                  | 70             | 0              
+set_input_delay                                   | 96             | 0              
+get_clocks                                        | 168            | 0              
+set_input_transition                              | 48             | 0              
+create_clock                                      | 1              | 0              
+set_clock_gating_check                            | 1              | 0              
+get_ports                                         | 250            | 0              
+current_design                                    | 1              | 0              
+set_load                                          | 35             | 0              
+set_units                                         | 2              | 0              
+------------------------------------------------------------------------------------
+INFO (CTE): Reading of timing constraints file ../innovus/genus_db/cmn/rsa_apb.mmmc/modes/Redu_clock/Redu_clock.sdc.gz completed, with 2 WARNING
+Ending "Constraint file reading stats" (total cpu=0:00:00.0, real=0:00:00.0, peak res=2653.2M, current mem=2653.2M)
+Current (total cpu=0:00:11.9, real=0:00:11.0, peak res=2653.2M, current mem=2653.2M)
+Reading latency file '../innovus/genus_db/cmn/rsa_apb.mmmc/views/AV1/latency.sdc.gz' ...
+Reading latency file '../innovus/genus_db/cmn/rsa_apb.mmmc/views/AV2/latency.sdc.gz' ...
+Reading latency file '../innovus/genus_db/cmn/rsa_apb.mmmc/views/AV3/latency.sdc.gz' ...
+Reading latency file '../innovus/genus_db/cmn/rsa_apb.mmmc/views/AV4/latency.sdc.gz' ...
+Total number of combinational cells: 316
+Total number of sequential cells: 152
+Total number of tristate cells: 10
+Total number of level shifter cells: 0
+Total number of power gating cells: 0
+Total number of isolation cells: 0
+Total number of power switch cells: 0
+Total number of pulse generator cells: 0
+Total number of always on buffers: 0
+Total number of retention cells: 0
+Total number of physical cells: 0
+List of usable buffers: BUFX12 BUFX16 BUFX2 BUFX20 BUFX3 BUFX4 BUFX6 BUFX8 CLKBUFX12 CLKBUFX16 CLKBUFX2 CLKBUFX20 CLKBUFX3 CLKBUFX4 CLKBUFX6 CLKBUFX8
+Total number of usable buffers: 16
+List of unusable buffers:
+Total number of unusable buffers: 0
+List of usable inverters: CLKINVX1 CLKINVX12 CLKINVX16 CLKINVX2 CLKINVX20 CLKINVX3 CLKINVX4 CLKINVX6 CLKINVX8 INVX1 INVX12 INVX16 INVX2 INVX20 INVX3 INVX4 INVX6 INVXL INVX8
+Total number of usable inverters: 19
+List of unusable inverters:
+Total number of unusable inverters: 0
+List of identified usable delay cells: DLY1X1 DLY1X4 DLY2X1 DLY2X4 DLY3X1 DLY3X4 DLY4X4 DLY4X1
+Total number of identified usable delay cells: 8
+List of identified unusable delay cells:
+Total number of identified unusable delay cells: 0
+#% Begin Load MMMC data post ... (date=11/30 15:47:01, mem=2674.2M)
+#% End Load MMMC data post ... (date=11/30 15:47:01, total cpu=0:00:00.0, real=0:00:01.0, peak res=2674.2M, current mem=2674.2M)
+<CMD> all_rc_corners
+QX
+<CMD> read_spef -rc_corner QX ../innovus/outputs/spef/rsa_apb_quantus_typical.spef
+
+SPEF files for RC Corner QX:
+Top-level spef file '../innovus/outputs/spef/rsa_apb_quantus_typical.spef'.
+Start spef parsing (MEM=2942.9).
+The SPEF file, '../innovus/outputs/spef/rsa_apb_quantus_typical.spef', has encountered the error/warning message(s) during its reading.
+**WARN: (SPEF-1152):	Net 'PADDR[1] ( having pins PADDR[1] )' is not fully specified as per its connectivity in design netlist. Missing ports have been added to the net using low RC values. The timing accuracy is not reliable for such nets.
+**WARN: (SPEF-1152):	Net 'PADDR[0] ( having pins PADDR[0] )' is not fully specified as per its connectivity in design netlist. Missing ports have been added to the net using low RC values. The timing accuracy is not reliable for such nets.
+SPEF file ../innovus/outputs/spef/rsa_apb_quantus_typical.spef.
+Number of Resistors     : 59523
+Number of Ground Caps   : 43591
+Number of Coupling Caps : 170
+
+End spef parsing (MEM=2982.9 CPU=0:00:00.2 REAL=0:00:00.0).
+<CMD> all_constraint_modes -active
+Functional Redu_clock
+<CMD> set_interactive_constraint_modes [all_constraint_modes -active]
+<CMD> set_propagated_clock [all_clocks]
+<CMD> set_interactive_constraint_modes {}
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> report_timing -view $v -max_paths 5 > rpt/setup_${v}_semSI.rpt
+AAE_INFO: opIsDesignInPostRouteState() is 1
+AAE DB initialization (MEM=2674.945312 CPU=0:00:00.0 REAL=0:00:00.0) 
+#################################################################################
+# Design Name: rsa_apb
+# Design Mode: 65nm
+# Analysis Mode: MMMC OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Start delay calculation (fullDC) (1 T). (MEM=2614.1)
+../innovus/genus_db/cmn/rsa_apb.mmmc/modes/Functional/Functional.sdc.gz
+End delay calculation. (MEM=2747.86 CPU=0:00:01.2 REAL=0:00:01.0)
+Begin loading slews from CTE ...
+Loading slews from CTE completed...
+End delay calculation (fullDC). (MEM=2746.02 CPU=0:00:01.4 REAL=0:00:02.0)
+<CMD> report_timing -view $v -early -max_paths 5 > rpt/hold_${v}_semSI.rpt
+<CMD> report_timing -view $v -max_paths 5 > rpt/setup_${v}_semSI.rpt
+<CMD> report_timing -view $v -early -max_paths 5 > rpt/hold_${v}_semSI.rpt
+<CMD> report_timing -view $v -max_paths 5 > rpt/setup_${v}_semSI.rpt
+<CMD> report_timing -view $v -early -max_paths 5 > rpt/hold_${v}_semSI.rpt
+<CMD> report_timing -view $v -max_paths 5 > rpt/setup_${v}_semSI.rpt
+<CMD> report_timing -view $v -early -max_paths 5 > rpt/hold_${v}_semSI.rpt
+<CMD> report_analysis_summary > rpt/resumo_semSI.rpt
+AAE_INFO: switching setDelayCal -siAware from false to true ...
+AAE_INFO: The setting is changed from false to true in setDelayCalMode -SIAware
+<CMD> report_timing -view $v -max_paths 5 > rpt/setup_${v}_SI.rpt
+AAE_INFO: opIsDesignInPostRouteState() is 1
+AAE_INFO: resetNetProps viewIdx 0 
+AAE_INFO: resetNetProps viewIdx 1 
+AAE_INFO: resetNetProps viewIdx 2 
+AAE_INFO: resetNetProps viewIdx 3 
+Starting SI iteration 1 using Infinite Timing Windows
+Start slew iteration 
+#################################################################################
+# Design Name: rsa_apb
+# Design Mode: 65nm
+# Analysis Mode: MMMC OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI On 
+#################################################################################
+Start delay calculation (fullDC) (1 T). (MEM=2777.38)
+End delay calculation. (MEM=2781.36 CPU=0:00:00.3 REAL=0:00:00.0)
+End delay calculation (fullDC). (MEM=2781.36 CPU=0:00:00.3 REAL=0:00:00.0)
+update aggressor slew in non distributed run
+End Slew iteration 
+Start delay calculation (fullDC) (1 T). (MEM=2781.34)
+Total number of fetched objects 4278
+AAE_INFO-618: Total number of nets in the design is 4282,  100.0 percent of the nets selected for SI analysis
+Total number of fetched objects 4278
+AAE_INFO-618: Total number of nets in the design is 4282,  100.0 percent of the nets selected for SI analysis
+Total number of fetched objects 4278
+AAE_INFO-618: Total number of nets in the design is 4282,  100.0 percent of the nets selected for SI analysis
+Total number of fetched objects 4278
+AAE_INFO-618: Total number of nets in the design is 4282,  100.0 percent of the nets selected for SI analysis
+End delay calculation. (MEM=2826.57 CPU=0:00:01.2 REAL=0:00:01.0)
+End delay calculation (fullDC). (MEM=2826.57 CPU=0:00:01.2 REAL=0:00:01.0)
+esiiDumpWaveformsThread is successfull 1 
+Save waveform /tmp/ssv_tmpdir_92128_076f2d7c-4fc7-4a6e-bbf4-02c5ba74b4b2_ws6lOC/.AAE_xvXKGA/.AAE_92128_076f2d7c-4fc7-4a6e-bbf4-02c5ba74b4b2/waveform.data in separate thread...
+Finish pthread dumping compressed waveforms.
+Loading CTE timing window with TwFlowType 0...(CPU = 0:00:00.0, REAL = 0:00:00.0, MEM = 2804.9M)
+Loading CTE timing window is completed (CPU = 0:00:00.0, REAL = 0:00:00.0, MEM = 2804.9M)
+Starting SI iteration 2
+Start delay calculation (fullDC) (1 T). (MEM=2758.97)
+Glitch Analysis: View AV1 -- Total Number of Nets Skipped = 0. 
+Glitch Analysis: View AV1 -- Total Number of Nets Analyzed = 0. 
+Total number of fetched objects 4278
+AAE_INFO-618: Total number of nets in the design is 4282,  0.8 percent of the nets selected for SI analysis
+Glitch Analysis: View AV2 -- Total Number of Nets Skipped = 0. 
+Glitch Analysis: View AV2 -- Total Number of Nets Analyzed = 0. 
+Total number of fetched objects 4278
+AAE_INFO-618: Total number of nets in the design is 4282,  1.2 percent of the nets selected for SI analysis
+Glitch Analysis: View AV3 -- Total Number of Nets Skipped = 0. 
+Glitch Analysis: View AV3 -- Total Number of Nets Analyzed = 0. 
+Total number of fetched objects 4278
+AAE_INFO-618: Total number of nets in the design is 4282,  0.8 percent of the nets selected for SI analysis
+Glitch Analysis: View AV4 -- Total Number of Nets Skipped = 0. 
+Glitch Analysis: View AV4 -- Total Number of Nets Analyzed = 4278. 
+Total number of fetched objects 4278
+AAE_INFO-618: Total number of nets in the design is 4282,  1.2 percent of the nets selected for SI analysis
+End delay calculation. (MEM=2763.77 CPU=0:00:00.1 REAL=0:00:00.0)
+End delay calculation (fullDC). (MEM=2757.51 CPU=0:00:00.2 REAL=0:00:00.0)
+Swap out waveforms (MEM=2738.22 CPU=0:00:00.0 REAL=0:00:00.0) 
+Save and delete waveform data /tmp/ssv_tmpdir_92128_076f2d7c-4fc7-4a6e-bbf4-02c5ba74b4b2_ws6lOC/.AAE_xvXKGA/.AAE_92128_076f2d7c-4fc7-4a6e-bbf4-02c5ba74b4b2/waveform.data ...
+Finish pthread dumping timing data and compressed waveforms.
+<CMD> report_timing -view $v -early -max_paths 5 > rpt/hold_${v}_SI.rpt
+<CMD> report_timing -view $v -max_paths 5 > rpt/setup_${v}_SI.rpt
+<CMD> report_timing -view $v -early -max_paths 5 > rpt/hold_${v}_SI.rpt
+<CMD> report_timing -view $v -max_paths 5 > rpt/setup_${v}_SI.rpt
+<CMD> report_timing -view $v -early -max_paths 5 > rpt/hold_${v}_SI.rpt
+<CMD> report_timing -view $v -max_paths 5 > rpt/setup_${v}_SI.rpt
+<CMD> report_timing -view $v -early -max_paths 5 > rpt/hold_${v}_SI.rpt
+<CMD> report_analysis_summary > rpt/resumo_SI.rpt
+<CMD> all_constraint_modes -active
+Functional Redu_clock
+<CMD> set_interactive_constraint_modes [all_constraint_modes -active]
+<CMD> set_case_analysis 0 [get_ports scan_en]
+<CMD> set_interactive_constraint_modes {}
+<CMD> report_timing -view $v -early -max_paths 20 > rpt/hold_${v}_func.rpt
+AAE_INFO: opIsDesignInPostRouteState() is 1
+AAE_INFO: resetNetProps viewIdx 0 
+AAE_INFO: resetNetProps viewIdx 1 
+AAE_INFO: resetNetProps viewIdx 2 
+AAE_INFO: resetNetProps viewIdx 3 
+Starting SI iteration 1 using Infinite Timing Windows
+Start slew iteration 
+#################################################################################
+# Design Name: rsa_apb
+# Design Mode: 65nm
+# Analysis Mode: MMMC OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI On 
+#################################################################################
+Start delay calculation (fullDC) (1 T). (MEM=2773.71)
+End delay calculation. (MEM=2781.14 CPU=0:00:00.3 REAL=0:00:00.0)
+End delay calculation (fullDC). (MEM=2781.14 CPU=0:00:00.3 REAL=0:00:00.0)
+update aggressor slew in non distributed run
+End Slew iteration 
+Start delay calculation (fullDC) (1 T). (MEM=2781.12)
+Total number of fetched objects 4278
+AAE_INFO-618: Total number of nets in the design is 4282,  100.0 percent of the nets selected for SI analysis
+Total number of fetched objects 4278
+AAE_INFO-618: Total number of nets in the design is 4282,  100.0 percent of the nets selected for SI analysis
+Total number of fetched objects 4278
+AAE_INFO-618: Total number of nets in the design is 4282,  100.0 percent of the nets selected for SI analysis
+Total number of fetched objects 4278
+AAE_INFO-618: Total number of nets in the design is 4282,  100.0 percent of the nets selected for SI analysis
+End delay calculation. (MEM=2821.93 CPU=0:00:01.2 REAL=0:00:01.0)
+End delay calculation (fullDC). (MEM=2821.93 CPU=0:00:01.2 REAL=0:00:01.0)
+esiiDumpWaveformsThread is successfull 1 
+Save waveform /tmp/ssv_tmpdir_92128_076f2d7c-4fc7-4a6e-bbf4-02c5ba74b4b2_ws6lOC/.AAE_xvXKGA/.AAE_92128_076f2d7c-4fc7-4a6e-bbf4-02c5ba74b4b2/waveform.data in separate thread...
+Finish pthread dumping compressed waveforms.
+Loading CTE timing window with TwFlowType 0...(CPU = 0:00:00.0, REAL = 0:00:00.0, MEM = 2800.7M)
+Loading CTE timing window is completed (CPU = 0:00:00.0, REAL = 0:00:00.0, MEM = 2800.7M)
+Starting SI iteration 2
+Start delay calculation (fullDC) (1 T). (MEM=2786.02)
+Glitch Analysis: View AV1 -- Total Number of Nets Skipped = 0. 
+Glitch Analysis: View AV1 -- Total Number of Nets Analyzed = 0. 
+Total number of fetched objects 4278
+AAE_INFO-618: Total number of nets in the design is 4282,  0.8 percent of the nets selected for SI analysis
+Glitch Analysis: View AV2 -- Total Number of Nets Skipped = 0. 
+Glitch Analysis: View AV2 -- Total Number of Nets Analyzed = 0. 
+Total number of fetched objects 4278
+AAE_INFO-618: Total number of nets in the design is 4282,  0.8 percent of the nets selected for SI analysis
+Glitch Analysis: View AV3 -- Total Number of Nets Skipped = 0. 
+Glitch Analysis: View AV3 -- Total Number of Nets Analyzed = 0. 
+Total number of fetched objects 4278
+AAE_INFO-618: Total number of nets in the design is 4282,  0.8 percent of the nets selected for SI analysis
+Glitch Analysis: View AV4 -- Total Number of Nets Skipped = 0. 
+Glitch Analysis: View AV4 -- Total Number of Nets Analyzed = 4278. 
+Total number of fetched objects 4278
+AAE_INFO-618: Total number of nets in the design is 4282,  0.8 percent of the nets selected for SI analysis
+End delay calculation. (MEM=2790.05 CPU=0:00:00.1 REAL=0:00:00.0)
+End delay calculation (fullDC). (MEM=2783.71 CPU=0:00:00.3 REAL=0:00:00.0)
+Swap out waveforms (MEM=2763.13 CPU=0:00:00.0 REAL=0:00:00.0) 
+Save and delete waveform data /tmp/ssv_tmpdir_92128_076f2d7c-4fc7-4a6e-bbf4-02c5ba74b4b2_ws6lOC/.AAE_xvXKGA/.AAE_92128_076f2d7c-4fc7-4a6e-bbf4-02c5ba74b4b2/waveform.data ...
+Finish pthread dumping timing data and compressed waveforms.
+<CMD> report_timing -view $v -early -max_paths 20 > rpt/hold_${v}_func.rpt
+<CMD> report_timing -view $v -early -max_paths 20 > rpt/hold_${v}_func.rpt
+<CMD> report_timing -view $v -early -max_paths 20 > rpt/hold_${v}_func.rpt
+<CMD> report_analysis_summary > rpt/resumo_func.rpt
+<CMD> report_constraint -all_violators -early > rpt/violadores_func.rpt
+<CMD> exit
+
+*** Memory Usage v#2 (Current mem = 3620.125M, initial mem = 844.434M) ***
+
+*** Summary of all messages that are not suppressed in this session:
+Severity  ID               Count  Summary                                  
+WARNING   SPEF-1152            2  Net '%s' is not fully specified as per i...
+WARNING   TCLCMD-1461          4  Skipped unsupported command: %s          
+WARNING   TECHLIB-302         20  No function defined for cell '%s'. The c...
+*** Message Summary: 26 warning(s), 0 error(s)
+
+--- Ending "Tempus Timing Solution" (totcpu=0:02:05, real=0:48:41, mem=3620.1M) ---

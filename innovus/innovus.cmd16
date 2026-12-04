@@ -1,0 +1,75 @@
+#######################################################
+#                                                     
+#  Innovus Command Logging File                     
+#  Created on Mon Nov 23 12:15:09 2026                
+#                                                     
+#######################################################
+
+#@(#)CDS: Innovus v22.18-s118_1 (64bit) 04/28/2025 11:32 (Linux 3.10.0-693.el7.x86_64)
+#@(#)CDS: NanoRoute 22.18-s118_1 NR250220-2048/22_18-UB (database version 18.20.629) {superthreading v2.20}
+#@(#)CDS: AAE 22.18-s011 (64bit) 04/28/2025 (Linux 3.10.0-693.el7.x86_64)
+#@(#)CDS: CTE 22.18-s039_1 () Feb 18 2025 04:04:55 ( )
+#@(#)CDS: SYNTECH 22.18-s005_1 () Nov 27 2024 22:27:27 ( )
+#@(#)CDS: CPE v22.18-s071
+#@(#)CDS: IQuantus/TQuantus 21.2.2-s369 (64bit) Tue May 7 14:30:42 PDT 2024 (Linux 3.10.0-693.el7.x86_64)
+
+set_global _enable_mmmc_by_default_flow      $CTE::mmmc_default
+suppressMessage ENCEXT-2799
+win
+set enc_check_rename_command_name 1
+restoreDesign db/L06_cts.enc.dat/ rsa_apb
+ctd_win -side none -id ctd_window
+ctd_win
+report_ccopt_clock_trees -file f_rpt_L06/1_clock_trees.txt
+report_ccopt_skew_groups -file f_rpt_L06/2_skew_groups.txt
+timeDesign -postCTS -expandedViews -outDir f_rpt_L06/3_setup
+timeDesign -postCTS -hold -expandedViews -outDir f_rpt_L06/3_hold
+report_timing -early -view $v -path_type full_clock > f_rpt_L06/3_hold_pior_$v.txt
+report_timing -early -view $v -path_type full_clock > f_rpt_L06/3_hold_pior_$v.txt
+report_timing -early -view $v -path_type full_clock > f_rpt_L06/3_hold_pior_$v.txt
+report_timing -early -view $v -path_type full_clock > f_rpt_L06/3_hold_pior_$v.txt
+report_timing -early -view $v -from [all_registers] -to [all_registers] -path_type full_clock > f_rpt_L06/3_hold_r2r_$v.txt
+report_timing -early -view $v -from [all_registers] -to [all_registers] -path_type full_clock > f_rpt_L06/3_hold_r2r_$v.txt
+report_timing -early -view $v -from [all_registers] -to [all_registers] -path_type full_clock > f_rpt_L06/3_hold_r2r_$v.txt
+report_timing -early -view $v -from [all_registers] -to [all_registers] -path_type full_clock > f_rpt_L06/3_hold_r2r_$v.txt
+report_timing -early -view $v -max_paths 1450 -max_slack 0 -path_type full_clock > f_rpt_L06/3_hold_violados_$v.txt
+report_timing -early -view $v -max_paths 1450 -max_slack 0 -path_type full_clock > f_rpt_L06/3_hold_violados_$v.txt
+report_timing -early -view $v -max_paths 1450 -max_slack 0 -path_type full_clock > f_rpt_L06/3_hold_violados_$v.txt
+report_timing -early -view $v -max_paths 1450 -max_slack 0 -path_type full_clock > f_rpt_L06/3_hold_violados_$v.txt
+report_timing -early -view $v -max_paths 2299 -path_type full_clock > f_rpt_L06/3_hold_todos_$v.txt
+report_timing -early -view $v -max_paths 2299 -path_type full_clock > f_rpt_L06/3_hold_todos_$v.txt
+report_timing -early -view $v -max_paths 2299 -path_type full_clock > f_rpt_L06/3_hold_todos_$v.txt
+report_timing -early -view $v -max_paths 2299 -path_type full_clock > f_rpt_L06/3_hold_todos_$v.txt
+ctd_win
+saveDesign db/L06_cts_antes_opt.enc
+redirect -file f_rpt_L06/4_opt_hold/innovus_opt_hold.log {
+    optDesign -postCTS -hold
+}
+timeDesign -postCTS -expandedViews -outDir f_rpt_L06/4_setup
+timeDesign -postCTS -hold -expandedViews -outDir rpt_L06/4_hold
+timeDesign -postCTS -hold -expandedViews -outDir f_rpt_L06/4_hold
+report_timing  -early  -view $v  -path_type full_clock  > f_rpt_L06/4_hold_pior_$v.txt
+report_timing  -early  -view $v  -path_type full_clock  > f_rpt_L06/4_hold_pior_$v.txt
+report_timing  -early  -view $v  -path_type full_clock  > f_rpt_L06/4_hold_pior_$v.txt
+report_timing  -early  -view $v  -path_type full_clock  > f_rpt_L06/4_hold_pior_$v.txt
+report_timing  -early  -view $v  -from [all_registers]  -to [all_registers]  -path_type full_clock  > f_rpt_L06/4_hold_r2r_$v.txt
+report_timing  -early  -view $v  -from [all_registers]  -to [all_registers]  -path_type full_clock  > f_rpt_L06/4_hold_r2r_$v.txt
+report_timing  -early  -view $v  -from [all_registers]  -to [all_registers]  -path_type full_clock  > f_rpt_L06/4_hold_r2r_$v.txt
+report_timing  -early  -view $v  -from [all_registers]  -to [all_registers]  -path_type full_clock  > f_rpt_L06/4_hold_r2r_$v.txt
+report_timing  -early  -view $v  -max_paths 1450  -max_slack 0  -path_type full_clock  > rpt_L06/4_hold_violados_$v.txt
+report_timing  -early  -view $v  -max_paths 1450  -max_slack 0  -path_type full_clock  > rpt_L06/4_hold_violados_$v.txt
+report_timing  -early  -view $v  -max_paths 1450  -max_slack 0  -path_type full_clock  > rpt_L06/4_hold_violados_$v.txt
+report_timing  -early  -view $v  -max_paths 1450  -max_slack 0  -path_type full_clock  > rpt_L06/4_hold_violados_$v.txt
+report_timing  -late  -view $v  -path_type full_clock  > rpt_L06/4_setup_pior_$v.txt
+report_timing  -late  -view $v  -path_type full_clock  > rpt_L06/4_setup_pior_$v.txt
+report_timing  -late  -view $v  -path_type full_clock  > rpt_L06/4_setup_pior_$v.txt
+report_timing  -late  -view $v  -path_type full_clock  > rpt_L06/4_setup_pior_$v.txt
+saveDesign db/L06_cts_pos_opt_hold.enc
+report_timing  -early  -view $v  -max_paths 1450  -max_slack 0  -path_type full_clock  > f_rpt_L06/4_hold_violados_$v.txt
+report_timing  -early  -view $v  -max_paths 1450  -max_slack 0  -path_type full_clock  > f_rpt_L06/4_hold_violados_$v.txt
+report_timing  -early  -view $v  -max_paths 1450  -max_slack 0  -path_type full_clock  > f_rpt_L06/4_hold_violados_$v.txt
+report_timing  -early  -view $v  -max_paths 1450  -max_slack 0  -path_type full_clock  > f_rpt_L06/4_hold_violados_$v.txt
+report_timing  -late  -view $v  -path_type full_clock  > f_rpt_L06/4_setup_pior_$v.txt
+report_timing  -late  -view $v  -path_type full_clock  > f_rpt_L06/4_setup_pior_$v.txt
+report_timing  -late  -view $v  -path_type full_clock  > f_rpt_L06/4_setup_pior_$v.txt
+report_timing  -late  -view $v  -path_type full_clock  > f_rpt_L06/4_setup_pior_$v.txt

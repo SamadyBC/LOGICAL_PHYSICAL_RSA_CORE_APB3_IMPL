@@ -1,0 +1,1 @@
+../../ilf_fluxo/scripts/setup_paths.tcl

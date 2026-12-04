@@ -1,0 +1,148 @@
+Cadence Genus(TM) Synthesis Solution.
+Copyright 2025 Cadence Design Systems, Inc. All rights reserved worldwide.
+Cadence and the Cadence logo are registered trademarks and Genus is a trademark
+of Cadence Design Systems, Inc. in the United States and other countries.
+
+[14:09:35.048050] Configured Lic search path (22.01-s003): 5280@logus.unisinos.br:27020@modelab.unisinos.br
+
+Version: 22.18-s061_1, built Fri Apr 25 06:12:05 PDT 2025
+Options: 
+Date:    Wed Nov 04 14:09:35 2026
+Host:    rock8 (x86_64 w/Linux 4.18.0-553.182.1.el8_10.x86_64) (14cores*20cpus*1physical cpu*Intel(R) Core(TM) i5-14500 24576KB) (32331732KB)
+PID:     70275
+OS:      Rocky Linux 8.10 (Green Obsidian)
+
+Checking out license: Genus_Synthesis
+[14:09:35.244746] Periodic Lic check successful
+[14:09:35.244746] Feature usage summary:
+[14:09:35.244746] Genus_Synthesis
+
+
+
+***********************************************************************************************************
+***********************************************************************************************************
+
+
+
+Finished executable startup (0 seconds elapsed).
+
+Loading tool scripts...
+Finished loading tool scripts (6 seconds elapsed).
+
+WARNING: This version of the tool is 558 days old.
+@genus:root: 1> set_db init_lib_search_path $LIB_DIR/gsclib045/timing
+can't read "LIB_DIR": no such variable
+@genus:root: 2> set_db init_lib_search_path $LIB_DIR/gsclib045/timing
+can't read "LIB_DIR": no such variable
+@genus:root: 3> set_db init_hdl_search_path ../rtl/rsa_apb
+  Setting attribute of root '/': 'init_hdl_search_path' = ../rtl/rsa_apb
+1 ../rtl/rsa_apb
+@genus:root: 4> read_libs slow_vdd1v0_basicCells.lib
+Error   : File error. [FILE-100] [::legacy::set_attribute]
+        : Cannot open file 'slow_vdd1v0_basicCells.lib'
+        : Make sure that the file is a readable regular file and has the specified name.
+Error   : A library file does not exist. [LBR-68] [::legacy::set_attribute]
+        : File 'slow_vdd1v0_basicCells.lib' could not be found. File '<none>' was the last file that was successfully read in.
+        : Make sure that the library file exists or check for a typo in the file name.
+Error   : The data value for this attribute is invalid. [TUI-24] [::legacy::set_attribute]
+        : The value '  { slow_vdd1v0_basicCells.lib } ' cannot be set for attribute 'library'.
+        : To see the usage/description for this attribute, type '::legacy::set_attribute -h <attr_name> *' (in legacy UI mode) or 'help * <attr_name> -detail' (in CUI mode).
+1
+@genus:root: 5> source ../scripts/setup_paths.tcl
+Sourcing '../scripts/setup_paths.tcl' (Wed Nov 04 14:11:17 -03 2026)...
+#@ Begin verbose source ../scripts/setup_paths.tcl
+@file(setup_paths.tcl) 6: set PDK_DIR ../../gpdk045_workspace
+@file(setup_paths.tcl) 7: set LIB_DIR $PDK_DIR/gsclib045_all_v4.4
+@file(setup_paths.tcl) 10: if {![file exists ../design.tcl]} {
+    error "design.tcl nao encontrado em [file normalize ..]: rode a ferramenta de dentro de uma pasta de execucao do projeto (por exemplo, ~/ILF/rsa/innovus)"
+}
+@file(setup_paths.tcl) 13: source ../design.tcl
+Sourcing '../design.tcl' (Wed Nov 04 14:11:17 -03 2026)...
+#@ Begin verbose source ../design.tcl
+@file(design.tcl) 10: set DESIGN     rsa_apb
+@file(design.tcl) 11: set HDL_DIR    ../rtl/rsa_apb
+@file(design.tcl) 12: set HDL_FILES  {rsa_core.sv rsa_apb.sv}
+@file(design.tcl) 13: set CLK_PERIOD 10.0
+#@ End verbose source ../design.tcl
+@file(setup_paths.tcl) 20: if {![info exists DFT]}          { set DFT 1 }
+@file(setup_paths.tcl) 21: if {![info exists CLOCK_GATING]} { set CLOCK_GATING 0 }
+@file(setup_paths.tcl) 22: if {![info exists MACROS]}       { set MACROS {} }
+@file(setup_paths.tcl) 24: if {![info exists RING_LAYERS]}  { set RING_LAYERS {top Metal4 bottom Metal4 left Metal5 right Metal5} }
+@file(setup_paths.tcl) 25: set IP_DIR ../../ilf_fluxo/ip
+@file(setup_paths.tcl) 26: foreach m $MACROS {
+    if {![file exists $IP_DIR/$m/$m.lef]} {
+        error "macro $m nao encontrada em [file normalize $IP_DIR/$m]: rode ilf_atualiza (o fluxo traz as macros em ip/)"
+    }
+}
+@file(setup_paths.tcl) 34: if {[info exists PADS] && $PADS} {
+    set TOPO ${DESIGN}_TOP
+} else {
+    set TOPO $DESIGN
+}
+#@ End verbose source ../scripts/setup_paths.tcl
+rsa_apb
+@genus:root: 6> read_libs slow_vdd1v0_basicCells.lib
+Error   : File error. [FILE-100] [::legacy::set_attribute]
+        : Cannot open file 'slow_vdd1v0_basicCells.lib'
+Error   : A library file does not exist. [LBR-68] [::legacy::set_attribute]
+        : File 'slow_vdd1v0_basicCells.lib' could not be found. File '<none>' was the last file that was successfully read in.
+Error   : The data value for this attribute is invalid. [TUI-24] [::legacy::set_attribute]
+        : The value '  { slow_vdd1v0_basicCells.lib } ' cannot be set for attribute 'library'.
+1
+@genus:root: 7> read_hdl -sv [lsort [glob ../rtl/rsa_apb/*.sv]]
+@genus:root: 8> elaborate top_apb_rsa
+Warning : Invalid library establishment. [LBR-168]
+        : Default library domain is not set.
+        : Establish library after setting the default library domain.
+UM:   flow.cputime  flow.realtime  timing.setup.tns  timing.setup.wns  snapshot
+UM:*                                                                   elaborate
+1
+@genus:root: 9> source ../scripts/setup_paths.tcl
+Sourcing '../scripts/setup_paths.tcl' (Wed Nov 04 14:12:33 -03 2026)...
+#@ Begin verbose source ../scripts/setup_paths.tcl
+@file(setup_paths.tcl) 6: set PDK_DIR ../../gpdk045_workspace
+@file(setup_paths.tcl) 7: set LIB_DIR $PDK_DIR/gsclib045_all_v4.4
+@file(setup_paths.tcl) 10: if {![file exists ../design.tcl]} {
+    error "design.tcl nao encontrado em [file normalize ..]: rode a ferramenta de dentro de uma pasta de execucao do projeto (por exemplo, ~/ILF/rsa/innovus)"
+}
+@file(setup_paths.tcl) 13: source ../design.tcl
+Sourcing '../design.tcl' (Wed Nov 04 14:12:33 -03 2026)...
+#@ Begin verbose source ../design.tcl
+@file(design.tcl) 10: set DESIGN     rsa_apb
+@file(design.tcl) 11: set HDL_DIR    ../rtl/rsa_apb
+@file(design.tcl) 12: set HDL_FILES  {rsa_core.sv rsa_apb.sv}
+@file(design.tcl) 13: set CLK_PERIOD 10.0
+#@ End verbose source ../design.tcl
+@file(setup_paths.tcl) 20: if {![info exists DFT]}          { set DFT 1 }
+@file(setup_paths.tcl) 21: if {![info exists CLOCK_GATING]} { set CLOCK_GATING 0 }
+@file(setup_paths.tcl) 22: if {![info exists MACROS]}       { set MACROS {} }
+@file(setup_paths.tcl) 24: if {![info exists RING_LAYERS]}  { set RING_LAYERS {top Metal4 bottom Metal4 left Metal5 right Metal5} }
+@file(setup_paths.tcl) 25: set IP_DIR ../../ilf_fluxo/ip
+@file(setup_paths.tcl) 26: foreach m $MACROS {
+    if {![file exists $IP_DIR/$m/$m.lef]} {
+        error "macro $m nao encontrada em [file normalize $IP_DIR/$m]: rode ilf_atualiza (o fluxo traz as macros em ip/)"
+    }
+}
+@file(setup_paths.tcl) 34: if {[info exists PADS] && $PADS} {
+    set TOPO ${DESIGN}_TOP
+} else {
+    set TOPO $DESIGN
+}
+#@ End verbose source ../scripts/setup_paths.tcl
+rsa_apb
+@genus:root: 10> read_libs slow_vdd1v0_basicCells.lib
+Error   : File error. [FILE-100] [::legacy::set_attribute]
+        : Cannot open file 'slow_vdd1v0_basicCells.lib'
+Error   : A library file does not exist. [LBR-68] [::legacy::set_attribute]
+        : File 'slow_vdd1v0_basicCells.lib' could not be found. File '<none>' was the last file that was successfully read in.
+Error   : The data value for this attribute is invalid. [TUI-24] [::legacy::set_attribute]
+        : The value '  { slow_vdd1v0_basicCells.lib } ' cannot be set for attribute 'library'.
+1
+@genus:root: 11> exit
+
+Lic Summary:
+[14:13:02.300994] Cdslmd servers: Logus
+[14:13:02.301000] Feature usage summary:
+[14:13:02.301000] Genus_Synthesis
+
+Normal exit.

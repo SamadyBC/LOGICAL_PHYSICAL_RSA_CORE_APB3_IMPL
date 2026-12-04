@@ -1,0 +1,1 @@
+create_clock -name PCLK -period 5.0 [get_ports PCLK]

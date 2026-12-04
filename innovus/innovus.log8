@@ -1,0 +1,1052 @@
+
+Cadence Innovus(TM) Implementation System.
+Copyright 2022 Cadence Design Systems, Inc. All rights reserved worldwide.
+
+Version:	v22.18-s118_1, built Mon Apr 28 11:32:56 PDT 2025
+Options:	
+Date:		Wed Nov 18 14:19:45 2026
+Host:		rock8 (x86_64 w/Linux 4.18.0-553.184.1.el8_10.x86_64) (14cores*20cpus*Intel(R) Core(TM) i5-14500 24576KB)
+OS:		Rocky Linux 8.10 (Green Obsidian)
+
+License:
+		[14:19:45.048066] Configured Lic search path (22.01-s003): 5280@logus.unisinos.br:27020@modelab.unisinos.br
+
+		invs	Innovus Implementation System	22.1	checkout succeeded
+		8 CPU jobs allowed with the current license(s). Use setMultiCpuUsage to set your required CPU count.
+Change the soft stacksize limit to 0.2%RAM (63 mbytes). Set global soft_stack_size_limit to change the value.
+
+**INFO:  MMMC transition support version v31-84 
+
+<CMD> set_global _enable_mmmc_by_default_flow      $CTE::mmmc_default
+<CMD> suppressMessage ENCEXT-2799
+<CMD> win
+<CMD> set enc_check_rename_command_name 1
+<CMD> restoreDesign db/L04_power.enc.dat rsa_apb
+#% Begin load design ... (date=11/18 14:20:23, mem=1547.3M)
+Loading design 'rsa_apb' saved by 'Innovus' '22.18-s118_1' on 'Wed Nov 11 17:51:38 2026'.
+% Begin Load MMMC data ... (date=11/18 14:20:23, mem=1549.7M)
+% End Load MMMC data ... (date=11/18 14:20:23, total cpu=0:00:00.0, real=0:00:00.0, peak res=1551.0M, current mem=1551.0M)
+QX
+
+Loading LEF file /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L04_power.enc.dat/libs/lef/gsclib045_tech.lef ...
+Set DBUPerIGU to M2 pitch 400.
+
+Loading LEF file /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L04_power.enc.dat/libs/lef/gsclib045_macro.lef ...
+**WARN: (IMPLF-200):	Pin 'A' in macro 'ANTENNA' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+
+##  Check design process and node:  
+##  Both design process and tech node are not set.
+
+Loading view definition file from /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L04_power.enc.dat/viewDefinition.tcl
+Reading Slow1.0 timing library '/home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib' ...
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP9'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP8'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP7'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP6'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP5'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP4'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP3'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP2'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP10'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'ANTENNA'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+Read 489 cells in library 'slow_vdd1v0' 
+*** End library_loading (cpu=0.01min, real=0.02min, mem=72.5M, fe_cpu=0.24min, fe_real=0.65min, fe_mem=1629.5M) ***
+% Begin Load netlist data ... (date=11/18 14:20:24, mem=1572.4M)
+*** Begin netlist parsing (mem=1629.5M) ***
+Created 489 new cells from 1 timing libraries.
+Reading netlist ...
+Backslashed names will retain backslash and a trailing blank character.
+Reading verilogBinary netlist '/home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L04_power.enc.dat/rsa_apb.v.bin'
+
+*** Memory Usage v#2 (Current mem = 1629.484M, initial mem = 653.535M) ***
+*** End netlist parsing (cpu=0:00:00.0, real=0:00:00.0, mem=1629.5M) ***
+% End Load netlist data ... (date=11/18 14:20:24, total cpu=0:00:00.0, real=0:00:00.0, peak res=1581.9M, current mem=1581.9M)
+Set top cell to rsa_apb.
+Hooked 489 DB cells to tlib cells.
+Starting recursive module instantiation check.
+No recursion found.
+Building hierarchical netlist for Cell rsa_apb ...
+***** UseNewTieNetMode *****.
+*** Netlist is unique.
+** info: there are 584 modules.
+** info: there are 3339 stdCell insts.
+** info: there are 3339 stdCell insts with at least one signal pin.
+
+*** Memory Usage v#2 (Current mem = 1658.484M, initial mem = 653.535M) ***
+*info: set bottom ioPad orient R0
+**WARN: (IMPFP-3961):	The techSite 'CornerSite' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+Type 'man IMPFP-3961' for more detail.
+**WARN: (IMPFP-3961):	The techSite 'IOSite' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+Type 'man IMPFP-3961' for more detail.
+Start create_tracks
+Loading preference file /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L04_power.enc.dat/gui.pref.tcl ...
+Change floorplan default-technical-site to 'CoreSite'.
+*Info: initialize multi-corner CTS.
+Reading Fast1.0 timing library '/home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_basicCells.lib' ...
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP9'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP8'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP7'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP6'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP5'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP4'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP3'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP2'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP10'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'ANTENNA'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_basicCells.lib)
+Read 489 cells in library 'fast_vdd1v0' 
+Total number of combinational cells: 318
+Total number of sequential cells: 152
+Total number of tristate cells: 10
+Total number of level shifter cells: 0
+Total number of power gating cells: 0
+Total number of isolation cells: 0
+Total number of power switch cells: 0
+Total number of pulse generator cells: 0
+Total number of always on buffers: 0
+Total number of retention cells: 0
+Total number of physical cells: 9
+List of usable buffers: BUFX2 BUFX12 BUFX16 BUFX20 CLKBUFX2 BUFX3 BUFX4 BUFX6 BUFX8 CLKBUFX12 CLKBUFX16 CLKBUFX20 CLKBUFX3 CLKBUFX4 CLKBUFX6 CLKBUFX8
+Total number of usable buffers: 16
+List of unusable buffers:
+Total number of unusable buffers: 0
+List of usable inverters: CLKINVX1 CLKINVX2 CLKINVX12 CLKINVX16 CLKINVX20 CLKINVX4 CLKINVX3 CLKINVX6 CLKINVX8 INVX1 INVX2 INVX12 INVX16 INVX20 INVXL INVX3 INVX4 INVX6 INVX8
+Total number of usable inverters: 19
+List of unusable inverters:
+Total number of unusable inverters: 0
+List of identified usable delay cells: DLY1X1 DLY1X4 DLY2X1 DLY2X4 DLY3X1 DLY3X4 DLY4X1 DLY4X4
+Total number of identified usable delay cells: 8
+List of identified unusable delay cells:
+Total number of identified unusable delay cells: 0
+Reading floorplan file - /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L04_power.enc.dat/rsa_apb.fp.gz (mem = 1927.2M).
+% Begin Load floorplan data ... (date=11/18 14:20:24, mem=1905.4M)
+*info: reset 3474 existing net BottomPreferredLayer and AvoidDetour
+Deleting old partition specification.
+Set FPlanBox to (0 0 277200 273600)
+**WARN: (IMPFP-3961):	The techSite 'CornerSite' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+Type 'man IMPFP-3961' for more detail.
+**WARN: (IMPFP-3961):	The techSite 'IOSite' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+Type 'man IMPFP-3961' for more detail.
+Start create_tracks
+ ... processed partition successfully.
+Reading binary special route file /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L04_power.enc.dat/rsa_apb.fp.spr.gz (Created by Innovus v22.18-s118_1 on Wed Nov 11 17:51:37 2026, version: 1)
+Convert 0 swires and 0 svias from compressed groups
+20 swires and 36 svias were compressed
+20 swires and 36 svias were decompressed from small or sparse groups
+Ending "Read special route file" (total cpu=0:00:00.0, real=0:00:00.0, peak res=1906.9M, current mem=1906.9M)
+Extracting standard cell pins and blockage ...... 
+Pin and blockage extraction finished
+% End Load floorplan data ... (date=11/18 14:20:24, total cpu=0:00:00.0, real=0:00:00.0, peak res=1908.5M, current mem=1908.5M)
+Reading congestion map file /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L04_power.enc.dat/rsa_apb.route.congmap.gz ...
+% Begin Load SymbolTable ... (date=11/18 14:20:24, mem=1908.8M)
+% End Load SymbolTable ... (date=11/18 14:20:24, total cpu=0:00:00.0, real=0:00:00.0, peak res=1909.8M, current mem=1909.8M)
+Loading place ...
+% Begin Load placement data ... (date=11/18 14:20:24, mem=1909.8M)
+Reading placement file - /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L04_power.enc.dat/rsa_apb.place.gz.
+** Reading stdCellPlacement_binary (Created by Innovus v22.18-s118_1 on Wed Nov 11 17:51:37 2026, version# 2) ...
+Read Views for adaptive view pruning ...
+Read 0 views from Binary DB for adaptive view pruning
+*** Completed restorePlace (cpu=0:00:00.0 real=0:00:00.0 mem=1927.2M) ***
+Total net length = 3.384e+00 (1.692e+00 1.692e+00) (ext = 0.000e+00)
+% End Load placement data ... (date=11/18 14:20:24, total cpu=0:00:00.0, real=0:00:00.0, peak res=1910.0M, current mem=1910.0M)
+Reading PG file /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L04_power.enc.dat/rsa_apb.pg.gz, version#2, (Created by Innovus v22.18-s118_1 on       Wed Nov 11 17:51:37 2026)
+*** Completed restorePGFile (cpu=0:00:00.0 real=0:00:00.0 mem=1927.2M) ***
+% Begin Load routing data ... (date=11/18 14:20:24, mem=1910.4M)
+Reading routing file - /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L04_power.enc.dat/rsa_apb.route.gz.
+Reading Innovus routing data (Created by Innovus v22.18-s118_1 on Wed Nov 11 17:51:37 2026 Format: 20.1) ...
+*** Total 3473 nets are successfully restored.
+*** Completed restoreRoute (cpu=0:00:00.0 real=0:00:00.0 mem=1927.2M) ***
+% End Load routing data ... (date=11/18 14:20:24, total cpu=0:00:00.0, real=0:00:00.0, peak res=1911.6M, current mem=1910.8M)
+% Begin Load DEF data ... (date=11/18 14:20:24, mem=1910.8M)
+Reading DEF file '/home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L04_power.enc.dat/rsa_apb.scandef.gz', current time is Wed Nov 18 14:20:24 2026 ...
+--- DIVIDERCHAR '/'
+--- UnitsPerDBU = 1.0000
+DEF file '/home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L04_power.enc.dat/rsa_apb.scandef.gz' is parsed, current time is Wed Nov 18 14:20:24 2026.
+% End Load DEF data ... (date=11/18 14:20:24, total cpu=0:00:00.0, real=0:00:00.0, peak res=1912.2M, current mem=1912.2M)
+TAT_INFO: restoreCongMap REAL = 0 : CPU = 0 : MEM = 0.
+Reading property file /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L04_power.enc.dat/rsa_apb.prop
+*** Completed restoreProperty (cpu=0:00:00.0 real=0:00:00.0 mem=1927.2M) ***
+Loading preRoute extraction data from directory '/home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L04_power.enc.dat/extraction/' ...
+Extraction setup Started 
+Initializing multi-corner RC extraction with 1 active RC Corners ...
+Captable file(s) not specified in multi-corner setup. PreRoute extraction will use technology file. For postRoute extraction, default value for effort level would be 'medium' and effort level 'low' would not be allowed.
+Generating auto layer map file.
+Loading preRoute extracted patterns from file '/home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L04_power.enc.dat/rsa_apb.techData.gz' ...
+Completed (cpu: 0:00:00.3 real: 0:00:00.0)
+Set Shrink Factor to 1.00000
+Summary of Active RC-Corners : 
+ 
+ Analysis View: AV1
+    RC-Corner Name        : QX
+    RC-Corner Index       : 0
+    RC-Corner Temperature : 25 Celsius
+    RC-Corner Cap Table   : ''
+    RC-Corner PreRoute Res Factor         : 1
+    RC-Corner PreRoute Cap Factor         : 1
+    RC-Corner PostRoute Res Factor        : 1 {1 1 1}
+    RC-Corner PostRoute Cap Factor        : 1 {1 1 1}
+    RC-Corner PostRoute XCap Factor       : 1 {1 1 1}
+    RC-Corner PreRoute Clock Res Factor   : 1	[Derived from postRoute_res (effortLevel low)]
+    RC-Corner PreRoute Clock Cap Factor   : 1	[Derived from postRoute_cap (effortLevel low)]
+    RC-Corner PostRoute Clock Cap Factor  : 1 {1 1 1} 
+    RC-Corner PostRoute Clock Res Factor  : 1 {1 1 1} 
+    RC-Corner PostRoute Clock coupling capacitance Factor : 1 {1 1 1} 
+    RC-Corner Technology file: '/home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L04_power.enc.dat/libs/mmmc/QX/gpdk045.tch'
+ 
+ Analysis View: AV2
+    RC-Corner Name        : QX
+    RC-Corner Index       : 0
+    RC-Corner Temperature : 25 Celsius
+    RC-Corner Cap Table   : ''
+    RC-Corner PreRoute Res Factor         : 1
+    RC-Corner PreRoute Cap Factor         : 1
+    RC-Corner PostRoute Res Factor        : 1 {1 1 1}
+    RC-Corner PostRoute Cap Factor        : 1 {1 1 1}
+    RC-Corner PostRoute XCap Factor       : 1 {1 1 1}
+    RC-Corner PreRoute Clock Res Factor   : 1	[Derived from postRoute_res (effortLevel low)]
+    RC-Corner PreRoute Clock Cap Factor   : 1	[Derived from postRoute_cap (effortLevel low)]
+    RC-Corner PostRoute Clock Cap Factor  : 1 {1 1 1} 
+    RC-Corner PostRoute Clock Res Factor  : 1 {1 1 1} 
+    RC-Corner PostRoute Clock coupling capacitance Factor : 1 {1 1 1} 
+    RC-Corner Technology file: '/home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L04_power.enc.dat/libs/mmmc/QX/gpdk045.tch'
+ 
+ Analysis View: AV3
+    RC-Corner Name        : QX
+    RC-Corner Index       : 0
+    RC-Corner Temperature : 25 Celsius
+    RC-Corner Cap Table   : ''
+    RC-Corner PreRoute Res Factor         : 1
+    RC-Corner PreRoute Cap Factor         : 1
+    RC-Corner PostRoute Res Factor        : 1 {1 1 1}
+    RC-Corner PostRoute Cap Factor        : 1 {1 1 1}
+    RC-Corner PostRoute XCap Factor       : 1 {1 1 1}
+    RC-Corner PreRoute Clock Res Factor   : 1	[Derived from postRoute_res (effortLevel low)]
+    RC-Corner PreRoute Clock Cap Factor   : 1	[Derived from postRoute_cap (effortLevel low)]
+    RC-Corner PostRoute Clock Cap Factor  : 1 {1 1 1} 
+    RC-Corner PostRoute Clock Res Factor  : 1 {1 1 1} 
+    RC-Corner PostRoute Clock coupling capacitance Factor : 1 {1 1 1} 
+    RC-Corner Technology file: '/home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L04_power.enc.dat/libs/mmmc/QX/gpdk045.tch'
+ 
+ Analysis View: AV4
+    RC-Corner Name        : QX
+    RC-Corner Index       : 0
+    RC-Corner Temperature : 25 Celsius
+    RC-Corner Cap Table   : ''
+    RC-Corner PreRoute Res Factor         : 1
+    RC-Corner PreRoute Cap Factor         : 1
+    RC-Corner PostRoute Res Factor        : 1 {1 1 1}
+    RC-Corner PostRoute Cap Factor        : 1 {1 1 1}
+    RC-Corner PostRoute XCap Factor       : 1 {1 1 1}
+    RC-Corner PreRoute Clock Res Factor   : 1	[Derived from postRoute_res (effortLevel low)]
+    RC-Corner PreRoute Clock Cap Factor   : 1	[Derived from postRoute_cap (effortLevel low)]
+    RC-Corner PostRoute Clock Cap Factor  : 1 {1 1 1} 
+    RC-Corner PostRoute Clock Res Factor  : 1 {1 1 1} 
+    RC-Corner PostRoute Clock coupling capacitance Factor : 1 {1 1 1} 
+    RC-Corner Technology file: '/home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L04_power.enc.dat/libs/mmmc/QX/gpdk045.tch'
+Restored Grid density data
+Initializing multi-corner resistance tables ...
+Default value for postRoute extraction mode's effortLevel (-effortLevel option of setExtractRCMode) changed to 'medium'.
+Start generating vias ..
+#Skip building auto via since it is not turned on.
+Extracting standard cell pins and blockage ...... 
+Pin and blockage extraction finished
+Via generation completed.
+% Begin Load power constraints ... (date=11/18 14:20:25, mem=1958.2M)
+% End Load power constraints ... (date=11/18 14:20:25, total cpu=0:00:00.0, real=0:00:00.0, peak res=1958.2M, current mem=1958.2M)
+Corner1 Corner2
+% Begin load AAE data ... (date=11/18 14:20:25, mem=1982.8M)
+% End load AAE data ... (date=11/18 14:20:25, total cpu=0:00:00.0, real=0:00:00.0, peak res=1982.8M, current mem=1982.8M)
+Total number of combinational cells: 318
+Total number of sequential cells: 152
+Total number of tristate cells: 10
+Total number of level shifter cells: 0
+Total number of power gating cells: 0
+Total number of isolation cells: 0
+Total number of power switch cells: 0
+Total number of pulse generator cells: 0
+Total number of always on buffers: 0
+Total number of retention cells: 0
+Total number of physical cells: 9
+List of usable buffers: BUFX2 BUFX12 BUFX16 BUFX20 CLKBUFX2 BUFX3 BUFX4 BUFX6 BUFX8 CLKBUFX12 CLKBUFX16 CLKBUFX20 CLKBUFX3 CLKBUFX4 CLKBUFX6 CLKBUFX8
+Total number of usable buffers: 16
+List of unusable buffers:
+Total number of unusable buffers: 0
+List of usable inverters: CLKINVX1 CLKINVX2 CLKINVX12 CLKINVX16 CLKINVX20 CLKINVX4 CLKINVX3 CLKINVX6 CLKINVX8 INVX1 INVX2 INVX12 INVX16 INVX20 INVXL INVX3 INVX4 INVX6 INVX8
+Total number of usable inverters: 19
+List of unusable inverters:
+Total number of unusable inverters: 0
+List of identified usable delay cells: DLY1X1 DLY1X4 DLY2X1 DLY2X4 DLY3X1 DLY3X4 DLY4X1 DLY4X4
+Total number of identified usable delay cells: 8
+List of identified unusable delay cells:
+Total number of identified unusable delay cells: 0
+#% End load design ... (date=11/18 14:20:25, total cpu=0:00:02.2, real=0:00:02.0, peak res=2013.3M, current mem=1983.1M)
+
+*** Summary of all messages that are not suppressed in this session:
+Severity  ID               Count  Summary                                  
+WARNING   IMPLF-200            1  Pin '%s' in macro '%s' has no ANTENNAGAT...
+WARNING   IMPFP-3961           4  The techSite '%s' has no related standar...
+WARNING   TECHLIB-302         20  No function defined for cell '%s'. The c...
+*** Message Summary: 25 warning(s), 0 error(s)
+
+<CMD> setDesignMode -topRoutingLayer 4
+<CMD> setDesignMode -bottomRoutingLayer 1
+<CMD> place_design
+*** placeDesign #1 [begin] () : totSession cpu/real = 0:00:16.7/0:00:49.2 (0.3), mem = 2201.0M
+*** Scan Trace Summary (runtime: cpu: 0:00:00.0 , real: 0:00:00.0): 
+Successfully traced 1 scan chain  (total 708 scan bits).
+Start applying DEF ordered sections ...
+Successfully applied all DEF ordered sections.
+*** Scan Sanity Check Summary:
+*** 1 scan chain  passed sanity check.
+*** Starting placeDesign default flow ***
+*** Start deleteBufferTree ***
+Info: Detect buffers to remove automatically.
+Analyzing netlist ...
+Updating netlist
+
+*summary: 82 instances (buffers/inverters) removed
+*** Finish deleteBufferTree (0:00:00.4) ***
+**INFO: Enable pre-place timing setting for timing analysis
+Set Using Default Delay Limit as 101.
+**WARN: (IMPDC-1629):	The default delay limit was set to 101. This is less than the default of 1000 and may result in inaccurate delay calculation for nets with a fanout higher than the setting.  If needed, the default delay limit may be adjusted by running the command 'set delaycal_use_default_delay_limit'.
+Set Default Net Delay as 0 ps.
+Set Default Net Load as 0 pF. 
+Set Default Input Pin Transition as 1 ps.
+**INFO: Analyzing IO path groups for slack adjustment
+Effort level <high> specified for reg2reg_tmp.202445 path_group
+AAE_INFO: opIsDesignInPostRouteState() is 0
+AAE DB initialization (MEM=2374.89 CPU=0:00:00.0 REAL=0:00:00.0) 
+#################################################################################
+# Design Stage: PreRoute
+# Design Name: rsa_apb
+# Design Mode: 90nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: No SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Calculate delays in Single mode...
+Calculate delays in Single mode...
+Calculate delays in Single mode...
+Calculate delays in Single mode...
+Start delay calculation (fullDC) (1 T). (MEM=2386.69)
+siFlow : Timing analysis mode is single, using late cdB files
+Total number of fetched objects 3388
+Total number of fetched objects 3388
+End delay calculation. (MEM=2798.08 CPU=0:00:00.3 REAL=0:00:01.0)
+End delay calculation (fullDC). (MEM=2798.08 CPU=0:00:00.5 REAL=0:00:01.0)
+**INFO: Disable pre-place timing setting for timing analysis
+Set Using Default Delay Limit as 1000.
+Set Default Net Delay as 1000 ps.
+Set Default Input Pin Transition as 0.1 ps.
+Set Default Net Load as 0.5 pF. 
+**INFO: Pre-place timing setting for timing analysis already disabled
+Deleted 0 physical inst  (cell - / prefix -).
+INFO: #ExclusiveGroups=0
+INFO: There are no Exclusive Groups.
+*** Starting "NanoPlace(TM) placement v#3 (mem=2780.3M)" ...
+Estimated loop count for BSM: 26272
+*** Build Buffered Sizing Timing Model
+(cpu=0:00:00.4 mem=2788.3M) ***
+*** Build Virtual Sizing Timing Model
+(cpu=0:00:00.5 mem=2788.3M) ***
+No user-set net weight.
+Net fanout histogram:
+2		: 2019 (59.6%) nets
+3		: 314 (9.3%) nets
+4     -	14	: 1014 (29.9%) nets
+15    -	39	: 26 (0.8%) nets
+40    -	79	: 7 (0.2%) nets
+80    -	159	: 5 (0.1%) nets
+160   -	319	: 0 (0.0%) nets
+320   -	639	: 0 (0.0%) nets
+640   -	1279	: 2 (0.1%) nets
+1280  -	2559	: 0 (0.0%) nets
+2560  -	5119	: 0 (0.0%) nets
+5120+		: 0 (0.0%) nets
+Options: timingDriven clkGateAware ignoreScan pinGuide congEffort=auto gpeffort=medium 
+*** Scan Trace Summary (runtime: cpu: 0:00:00.0 , real: 0:00:00.0): 
+Successfully traced 1 scan chain  (total 708 scan bits).
+Start applying DEF ordered sections ...
+Successfully applied all DEF ordered sections.
+*** Scan Sanity Check Summary:
+*** 1 scan chain  passed sanity check.
+#std cell=3259 (0 fixed + 3259 movable) #buf cell=0 #inv cell=206 #block=0 (0 floating + 0 preplaced)
+#ioInst=0 #net=3385 #term=12689 #term/net=3.75, #fixedIo=0, #floatIo=0, #fixedPin=0, #floatPin=84
+stdCell: 3259 single + 0 double + 0 multi
+Total standard cell length = 6.5672 (mm), area = 0.0112 (mm^2)
+Estimated cell power/ground rail width = 0.160 um
+Average module density = 0.690.
+Density for the design = 0.690.
+       = stdcell_area 32836 sites (11230 um^2) / alloc_area 47582 sites (16273 um^2).
+Pin Density = 0.2667.
+            = total # of pins 12689 / total area 47582.
+=== lastAutoLevel = 7 
+[spp] 0
+Clock gating cells determined by native netlist tracing.
+Iteration  1: Total net bbox = 1.472e+04 (1.15e+04 3.19e+03)
+              Est.  stn bbox = 1.635e+04 (1.26e+04 3.75e+03)
+              cpu = 0:00:00.0 real = 0:00:00.0 mem = 3150.4M
+Iteration  2: Total net bbox = 1.472e+04 (1.15e+04 3.19e+03)
+              Est.  stn bbox = 1.635e+04 (1.26e+04 3.75e+03)
+              cpu = 0:00:00.0 real = 0:00:00.0 mem = 3150.4M
+Iteration  3: Total net bbox = 1.348e+04 (1.01e+04 3.36e+03)
+              Est.  stn bbox = 1.601e+04 (1.18e+04 4.17e+03)
+              cpu = 0:00:00.1 real = 0:00:00.0 mem = 3166.4M
+Active setup views:
+    AV1
+Iteration  4: Total net bbox = 2.366e+04 (1.10e+04 1.27e+04)
+              Est.  stn bbox = 3.035e+04 (1.33e+04 1.71e+04)
+              cpu = 0:00:00.5 real = 0:00:01.0 mem = 3166.4M
+Active setup views:
+    AV1
+Iteration  5: Total net bbox = 2.535e+04 (1.14e+04 1.39e+04)
+              Est.  stn bbox = 3.341e+04 (1.39e+04 1.95e+04)
+              cpu = 0:00:00.3 real = 0:00:00.0 mem = 3166.4M
+Active setup views:
+    AV1
+Iteration  6: Total net bbox = 2.705e+04 (1.26e+04 1.45e+04)
+              Est.  stn bbox = 3.560e+04 (1.54e+04 2.02e+04)
+              cpu = 0:00:00.3 real = 0:00:00.0 mem = 3182.4M
+[NR-eGR] Started Early Global Route kernel ( Curr Mem: 2.92 MB )
+Active setup views:
+    AV1
+Iteration  7: Total net bbox = 2.825e+04 (1.36e+04 1.47e+04)
+              Est.  stn bbox = 3.683e+04 (1.64e+04 2.04e+04)
+              cpu = 0:00:00.1 real = 0:00:01.0 mem = 3182.4M
+Iteration  8: Total net bbox = 2.825e+04 (1.36e+04 1.47e+04)
+              Est.  stn bbox = 3.683e+04 (1.64e+04 2.04e+04)
+              cpu = 0:00:00.4 real = 0:00:00.0 mem = 3182.4M
+Active setup views:
+    AV1
+Active setup views:
+    AV1
+Active setup views:
+    AV1
+Iteration  9: Total net bbox = 2.832e+04 (1.33e+04 1.50e+04)
+              Est.  stn bbox = 3.674e+04 (1.60e+04 2.07e+04)
+              cpu = 0:00:00.4 real = 0:00:01.0 mem = 3198.4M
+Iteration 10: Total net bbox = 2.974e+04 (1.42e+04 1.55e+04)
+              Est.  stn bbox = 3.821e+04 (1.70e+04 2.12e+04)
+              cpu = 0:00:01.7 real = 0:00:02.0 mem = 3182.4M
+Iteration 11: Total net bbox = 2.974e+04 (1.42e+04 1.55e+04)
+              Est.  stn bbox = 3.821e+04 (1.70e+04 2.12e+04)
+              cpu = 0:00:00.0 real = 0:00:00.0 mem = 3182.4M
+Iteration 12: Total net bbox = 2.974e+04 (1.42e+04 1.55e+04)
+              Est.  stn bbox = 3.821e+04 (1.70e+04 2.12e+04)
+              cpu = 0:00:00.0 real = 0:00:00.0 mem = 3182.4M
+*** cost = 2.974e+04 (1.42e+04 1.55e+04) (cpu for global=0:00:03.6) real=0:00:05.0***
+Info: 0 clock gating cells identified, 0 (on average) moved 0/3
+Solver runtime cpu: 0:00:02.7 real: 0:00:02.7
+Core Placement runtime cpu: 0:00:03.0 real: 0:00:04.0
+Begin: Reorder Scan Chains
+*** Scan Trace Summary (runtime: cpu: 0:00:00.0 , real: 0:00:00.0): 
+Successfully traced 1 scan chain  (total 708 scan bits).
+Found 0 hierarchical instance(s) in the file.
+*** Scan Skip Mode Summary:
+Start flexRegrouping ...
+SC-INFO: saving current scan group ...
+*** Scan Trace Summary (runtime: cpu: 0:00:00.0 , real: 0:00:00.0): 
+Successfully traced 1 scan chain  (total 708 scan bits).
+Start applying DEF ordered sections ...
+Successfully applied all DEF ordered sections.
+*** Scan Sanity Check Summary:
+*** 1 scan chain  passed sanity check.
+SC-INFO: saving current scan group ...
+*** Scan Trace Summary (runtime: cpu: 0:00:00.0 , real: 0:00:00.0): 
+Successfully traced 1 scan chain  (total 708 scan bits).
+Start applying DEF ordered sections ...
+Successfully applied all DEF ordered sections.
+*** Scan Sanity Check Summary:
+*** 1 scan chain  passed sanity check.
+*** Scan Trace Summary (runtime: cpu: 0:00:00.0 , real: 0:00:00.0): 
+Successfully traced 1 scan chain  (total 708 scan bits).
+Start applying DEF ordered sections ...
+Successfully applied all DEF ordered sections.
+*** Scan Sanity Check Summary:
+*** 1 scan chain  passed sanity check.
+Start wep ...
+*** Scan Trace Summary (runtime: cpu: 0:00:00.0 , real: 0:00:00.0): 
+Successfully traced 1 scan chain  (total 708 scan bits).
+Start applying DEF ordered sections ...
+Successfully applied all DEF ordered sections.
+*** Scan Sanity Check Summary:
+*** 1 scan chain  passed sanity check.
+Finished flexRegrouping
+*** Summary: Scan Reorder within scan chain
+Initial total scan wire length:     9149.678 (floating:     9134.395)
+Final   total scan wire length:     4867.121 (floating:     4851.838)
+Improvement:     4282.557   percent 46.81 (floating improvement:     4282.557   percent 46.88)
+Initial scan reorder max long connection:      164.284
+Final   scan reorder max long connection:       25.882
+Improvement:      138.402   percent 84.25
+Total net length = 2.974e+04 (1.422e+04 1.552e+04) (ext = 3.082e+03)
+*** End of ScanReorder (cpu=0:00:00.2, real=0:00:00.0, mem=3246.4M) ***
+End: Reorder Scan Chains
+*** Starting refinePlace (0:00:23.4 mem=3246.4M) ***
+Total net bbox length = 3.183e+04 (1.541e+04 1.642e+04) (ext = 1.983e+03)
+Move report: Detail placement moves 3259 insts, mean move: 0.32 um, max move: 5.68 um 
+	Max move on inst (g31980__2398): (68.17, 71.81) --> (64.20, 70.11)
+	Runtime: CPU: 0:00:00.1 REAL: 0:00:00.0 MEM: 3984.4MB
+Summary Report:
+Instances move: 3259 (out of 3259 movable)
+Instances flipped: 0
+Mean displacement: 0.32 um
+Max displacement: 5.68 um (Instance: g31980__2398) (68.1745, 71.8115) -> (64.2, 70.11)
+	Length: 7 sites, height: 1 rows, site name: CoreSite, cell type: MX2X1
+Total net bbox length = 3.268e+04 (1.584e+04 1.684e+04) (ext = 1.971e+03)
+Runtime: CPU: 0:00:00.1 REAL: 0:00:00.0 MEM: 3984.4MB
+*** Finished refinePlace (0:00:23.5 mem=3984.4M) ***
+*** End of Placement (cpu=0:00:05.0, real=0:00:06.0, mem=3984.4M) ***
+default core: bins with density > 0.750 = 29.69 % ( 19 / 64 )
+Density distribution unevenness ratio = 5.931%
+*** Free Virtual Timing Model ...(mem=3984.4M)
+**INFO: Enable pre-place timing setting for timing analysis
+Set Using Default Delay Limit as 101.
+**WARN: (IMPDC-1629):	The default delay limit was set to 101. This is less than the default of 1000 and may result in inaccurate delay calculation for nets with a fanout higher than the setting.  If needed, the default delay limit may be adjusted by running the command 'set delaycal_use_default_delay_limit'.
+Set Default Net Delay as 0 ps.
+Set Default Net Load as 0 pF. 
+**INFO: Analyzing IO path groups for slack adjustment
+Effort level <high> specified for reg2reg_tmp.202445 path_group
+AAE_INFO: opIsDesignInPostRouteState() is 0
+#################################################################################
+# Design Stage: PreRoute
+# Design Name: rsa_apb
+# Design Mode: 90nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: No SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Calculate delays in Single mode...
+Start delay calculation (fullDC) (1 T). (MEM=3984.36)
+Total number of fetched objects 3388
+End delay calculation. (MEM=3984.36 CPU=0:00:00.1 REAL=0:00:00.0)
+End delay calculation (fullDC). (MEM=3984.36 CPU=0:00:00.2 REAL=0:00:00.0)
+**INFO: Disable pre-place timing setting for timing analysis
+Set Using Default Delay Limit as 1000.
+Set Default Net Delay as 1000 ps.
+Set Default Net Load as 0.5 pF. 
+Info: Disable timing driven in postCTS congRepair.
+
+Starting congRepair ...
+**WARN: (IMPPTN-1250):	Pin placement has been enabled on metal layer 1.
+Type 'man IMPPTN-1250' for more detail.
+[NR-eGR] Early global route reroute all routable nets
+[NR-eGR] Track table information for default rule: 
+[NR-eGR] Metal1 has single uniform track structure
+[NR-eGR] Metal2 has single uniform track structure
+[NR-eGR] Metal3 has single uniform track structure
+[NR-eGR] Metal4 has single uniform track structure
+[NR-eGR] Metal5 has single uniform track structure
+[NR-eGR] Metal6 has single uniform track structure
+[NR-eGR] Metal7 has single uniform track structure
+[NR-eGR] Metal8 has single uniform track structure
+[NR-eGR] Metal9 has single uniform track structure
+[NR-eGR] Metal10 has single uniform track structure
+[NR-eGR] Metal11 has single uniform track structure
+[NR-eGR] Read 2961 PG shapes
+[NR-eGR] Read 0 clock shapes
+[NR-eGR] Read 0 other shapes
+[NR-eGR] #Routing Blockages  : 0
+[NR-eGR] #Bump Blockages     : 0
+[NR-eGR] #Instance Blockages : 148451
+[NR-eGR] #PG Blockages       : 2961
+[NR-eGR] #Halo Blockages     : 0
+[NR-eGR] #Boundary Blockages : 0
+[NR-eGR] #Clock Blockages    : 0
+[NR-eGR] #Other Blockages    : 0
+[NR-eGR] Num Prerouted Nets = 0  Num Prerouted Wires = 0
+[NR-eGR] Read 3387 nets ( ignored 0 )
+[NR-eGR] There are 1 clock nets ( 0 with NDR ).
+[NR-eGR] ============ Routing rule table ============
+[NR-eGR] Rule id: 0  Rule name: (Default)  Nets: 3387
+[NR-eGR] ========================================
+[NR-eGR] 
+[NR-eGR] Layer group 1: route 3387 net(s) in layer range [1, 4]
+[NR-eGR] Early Global Route overflow of layer group 1: 0.00% H + 0.00% V. EstWL: 4.207284e+04um
+[NR-eGR] Congestion Analysis By layer: (blocked Gcells are excluded) 
+[NR-eGR]                        OverCon            
+[NR-eGR]                         #Gcell     %Gcell
+[NR-eGR]        Layer               (1)    OverCon
+[NR-eGR] ----------------------------------------------
+[NR-eGR]  Metal1 ( 1)        17( 0.97%)   ( 0.97%) 
+[NR-eGR]  Metal2 ( 2)         0( 0.00%)   ( 0.00%) 
+[NR-eGR]  Metal3 ( 3)         0( 0.00%)   ( 0.00%) 
+[NR-eGR]  Metal4 ( 4)         0( 0.00%)   ( 0.00%) 
+[NR-eGR] ----------------------------------------------
+[NR-eGR]        Total        17( 0.08%)   ( 0.08%) 
+[NR-eGR] 
+[NR-eGR] Overflow after Early Global Route 0.00% H + 0.00% V
+[NR-eGR] Finished Early Global Route kernel ( CPU: 0.06 sec, Real: 0.06 sec, Curr Mem: 2.85 MB )
+Early Global Route congestion estimation runtime: 0.06 seconds, mem = 3974.6M
+Local HotSpot Analysis: normalized max congestion hotspot area = 0.00, normalized total congestion hotspot area = 0.00 (area is in unit of 4 std-cell row bins)
+Skipped repairing congestion.
+[NR-eGR] Connected 0 must-join pins/ports (post-process)
+[NR-eGR] Total eGR-routed clock nets wire length: 2702um, number of vias: 1571
+[NR-eGR] --------------------------------------------------------------------------
+[NR-eGR]                  Length (um)   Vias 
+[NR-eGR] ------------------------------------
+[NR-eGR]  Metal1   (1H)          5811  14158 
+[NR-eGR]  Metal2   (2V)         20774   8694 
+[NR-eGR]  Metal3   (3H)         16954    456 
+[NR-eGR]  Metal4   (4V)          1612      0 
+[NR-eGR]  Metal5   (5H)             0      0 
+[NR-eGR]  Metal6   (6V)             0      0 
+[NR-eGR]  Metal7   (7H)             0      0 
+[NR-eGR]  Metal8   (8V)             0      0 
+[NR-eGR]  Metal9   (9H)             0      0 
+[NR-eGR]  Metal10  (10V)            0      0 
+[NR-eGR]  Metal11  (11H)            0      0 
+[NR-eGR] ------------------------------------
+[NR-eGR]           Total        45150  23308 
+[NR-eGR] --------------------------------------------------------------------------
+[NR-eGR] Total half perimeter of net bounding box: 32684um
+[NR-eGR] Total length: 45150um, number of vias: 23308
+[NR-eGR] --------------------------------------------------------------------------
+Early Global Route wiring runtime: 0.04 seconds, mem = 3990.6M
+Tdgp not enabled or already been cleared! skip clearing
+End of congRepair (cpu=0:00:00.1, real=0:00:01.0)
+*** Finishing placeDesign default flow ***
+**placeDesign ... cpu = 0: 0: 7, real = 0: 0: 9, mem = 3990.6M **
+
+Optimization is working on the following views:
+  Setup views: AV1 AV2 AV3 AV4 
+  Hold  views: AV1 AV2 AV3 AV4 
+Tdgp not enabled or already been cleared! skip clearing
+
+*** Summary of all messages that are not suppressed in this session:
+Severity  ID               Count  Summary                                  
+WARNING   IMPPTN-1250          1  Pin placement has been enabled on metal ...
+WARNING   IMPDC-1629           2  The default delay limit was set to %d. T...
+*** Message Summary: 3 warning(s), 0 error(s)
+
+*** placeDesign #1 [finish] () : cpu/real = 0:00:07.4/0:00:08.4 (0.9), totSession cpu/real = 0:00:24.1/0:00:57.7 (0.4), mem = 3990.6M
+<CMD> scanReorder
+Begin: Reorder Scan Chains
+*** Scan Trace Summary (runtime: cpu: 0:00:00.0 , real: 0:00:00.0): 
+Successfully traced 1 scan chain  (total 708 scan bits).
+Start applying DEF ordered sections ...
+Successfully applied all DEF ordered sections.
+*** Scan Sanity Check Summary:
+*** 1 scan chain  passed sanity check.
+*** Summary: Scan Reorder within scan chain
+Initial total scan wire length:     4925.345 (floating:     4910.095)
+Final   total scan wire length:     4845.775 (floating:     4830.525)
+Improvement:       79.570   percent  1.62 (floating improvement:       79.570   percent  1.62)
+Initial scan reorder max long connection: not available for -stitchChainsAfterFreeMerging
+Final   scan reorder max long connection:       20.325
+Total net length = 3.371e+04 (1.631e+04 1.739e+04) (ext = 3.118e+03)
+*** End of ScanReorder (cpu=0:00:00.0, real=0:00:00.0, mem=3990.6M) ***
+End: Reorder Scan Chains
+<CMD> assignIoPins
+#% Begin assignIoPins (date=11/18 14:20:44, mem=2365.0M)
+Starting IO pin assignment...
+The design is routed. Using routing cross-point as seed point for pin assignment.
+Completed IO pin assignment.
+#% End assignIoPins (date=11/18 14:20:44, total cpu=0:00:00.0, real=0:00:00.0, peak res=2370.5M, current mem=2370.5M)
+**INFO (INTERRUPT): One more Ctrl-C to exit Innovus ...
+<CMD> timeDesign -preCTS
+AAE DB initialization (MEM=3689.56 CPU=0:00:00.0 REAL=0:00:00.0) 
+*** timeDesign #1 [begin] () : totSession cpu/real = 0:00:49.3/0:07:28.9 (0.1), mem = 3689.6M
+Start to check current routing status for nets...
+Early Global Route is going to be called for routing.
+End to check current routing status for nets (mem=3689.6M)
+Updating RC Grid density data for preRoute extraction ...
+Initializing multi-corner resistance tables ...
+**WARN: (IMPPTN-1250):	Pin placement has been enabled on metal layer 1.
+Type 'man IMPPTN-1250' for more detail.
+[NR-eGR] Started Early Global Route kernel ( Curr Mem: 2.57 MB )
+[NR-eGR] Early global route reroute all routable nets
+[NR-eGR] Track table information for default rule: 
+[NR-eGR] Metal1 has single uniform track structure
+[NR-eGR] Metal2 has single uniform track structure
+[NR-eGR] Metal3 has single uniform track structure
+[NR-eGR] Metal4 has single uniform track structure
+[NR-eGR] Metal5 has single uniform track structure
+[NR-eGR] Metal6 has single uniform track structure
+[NR-eGR] Metal7 has single uniform track structure
+[NR-eGR] Metal8 has single uniform track structure
+[NR-eGR] Metal9 has single uniform track structure
+[NR-eGR] Metal10 has single uniform track structure
+[NR-eGR] Metal11 has single uniform track structure
+[NR-eGR] Read 2961 PG shapes
+[NR-eGR] Read 0 clock shapes
+[NR-eGR] Read 0 other shapes
+[NR-eGR] #Routing Blockages  : 0
+[NR-eGR] #Bump Blockages     : 0
+[NR-eGR] #Instance Blockages : 148451
+[NR-eGR] #PG Blockages       : 2961
+[NR-eGR] #Halo Blockages     : 0
+[NR-eGR] #Boundary Blockages : 0
+[NR-eGR] #Clock Blockages    : 0
+[NR-eGR] #Other Blockages    : 0
+[NR-eGR] Num Prerouted Nets = 0  Num Prerouted Wires = 0
+[NR-eGR] Read 3387 nets ( ignored 0 )
+[NR-eGR] There are 1 clock nets ( 0 with NDR ).
+[NR-eGR] ============ Routing rule table ============
+[NR-eGR] Rule id: 0  Rule name: (Default)  Nets: 3387
+[NR-eGR] ========================================
+[NR-eGR] 
+[NR-eGR] Layer group 1: route 3387 net(s) in layer range [1, 4]
+[NR-eGR] Early Global Route overflow of layer group 1: 0.00% H + 0.00% V. EstWL: 4.203351e+04um
+[NR-eGR] Congestion Analysis By layer: (blocked Gcells are excluded) 
+[NR-eGR]                        OverCon            
+[NR-eGR]                         #Gcell     %Gcell
+[NR-eGR]        Layer               (1)    OverCon
+[NR-eGR] ----------------------------------------------
+[NR-eGR]  Metal1 ( 1)        18( 1.03%)   ( 1.03%) 
+[NR-eGR]  Metal2 ( 2)         0( 0.00%)   ( 0.00%) 
+[NR-eGR]  Metal3 ( 3)         0( 0.00%)   ( 0.00%) 
+[NR-eGR]  Metal4 ( 4)         0( 0.00%)   ( 0.00%) 
+[NR-eGR] ----------------------------------------------
+[NR-eGR]        Total        18( 0.09%)   ( 0.09%) 
+[NR-eGR] 
+[NR-eGR] Overflow after Early Global Route 0.00% H + 0.00% V
+[NR-eGR] Connected 0 must-join pins/ports (post-process)
+[NR-eGR] Total eGR-routed clock nets wire length: 2703um, number of vias: 1577
+[NR-eGR] --------------------------------------------------------------------------
+[NR-eGR]                  Length (um)   Vias 
+[NR-eGR] ------------------------------------
+[NR-eGR]  Metal1   (1H)          5836  14154 
+[NR-eGR]  Metal2   (2V)         20789   8673 
+[NR-eGR]  Metal3   (3H)         16953    462 
+[NR-eGR]  Metal4   (4V)          1547      0 
+[NR-eGR]  Metal5   (5H)             0      0 
+[NR-eGR]  Metal6   (6V)             0      0 
+[NR-eGR]  Metal7   (7H)             0      0 
+[NR-eGR]  Metal8   (8V)             0      0 
+[NR-eGR]  Metal9   (9H)             0      0 
+[NR-eGR]  Metal10  (10V)            0      0 
+[NR-eGR]  Metal11  (11H)            0      0 
+[NR-eGR] ------------------------------------
+[NR-eGR]           Total        45125  23289 
+[NR-eGR] --------------------------------------------------------------------------
+[NR-eGR] Total half perimeter of net bounding box: 32651um
+[NR-eGR] Total length: 45125um, number of vias: 23289
+[NR-eGR] --------------------------------------------------------------------------
+[NR-eGR] Finished Early Global Route kernel ( CPU: 0.10 sec, Real: 0.10 sec, Curr Mem: 2.57 MB )
+Extraction called for design 'rsa_apb' of instances=3259 and nets=3394 using extraction engine 'preRoute' .
+**WARN: (IMPEXT-3530):	The process node is not set. Use the command setDesignMode -process <process node> prior to extraction for maximum accuracy and optimal automatic threshold setting.
+Type 'man IMPEXT-3530' for more detail.
+PreRoute RC Extraction called for design rsa_apb.
+RC Extraction called in multi-corner(1) mode.
+RCMode: PreRoute
+      RC Corner Indexes            0   
+Capacitance Scaling Factor   : 1.00000 
+Resistance Scaling Factor    : 1.00000 
+Clock Cap. Scaling Factor    : 1.00000 
+Clock Res. Scaling Factor    : 1.00000 
+Shrink Factor                : 1.00000
+PreRoute extraction is honoring NDR/Shielding/ExtraSpace for clock nets.
+Using Quantus QRC technology file ...
+Updating RC Grid density data for preRoute extraction ...
+Initializing multi-corner resistance tables ...
+PreRoute RC Extraction DONE (CPU Time: 0:00:00.0  Real Time: 0:00:00.0  MEM: 3697.559M)
+Starting delay calculation for Setup views
+AAE_INFO: opIsDesignInPostRouteState() is 0
+#################################################################################
+# Design Stage: PreRoute
+# Design Name: rsa_apb
+# Design Mode: 90nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: No SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Calculate delays in Single mode...
+Calculate delays in Single mode...
+Calculate delays in Single mode...
+Calculate delays in Single mode...
+Start delay calculation (fullDC) (1 T). (MEM=3707.36)
+siFlow : Timing analysis mode is single, using late cdB files
+Total number of fetched objects 3388
+Total number of fetched objects 3388
+End delay calculation. (MEM=4008.36 CPU=0:00:00.4 REAL=0:00:01.0)
+End delay calculation (fullDC). (MEM=4008.36 CPU=0:00:00.7 REAL=0:00:01.0)
+*** Done Building Timing Graph (cpu=0:00:00.9 real=0:00:01.0 totSessionCpu=0:00:50.4 mem=4000.4M)
+
+------------------------------------------------------------------
+          timeDesign Summary
+------------------------------------------------------------------
+
+Setup views included:
+ AV1 AV2 AV3 AV4 
+
++--------------------+---------+---------+---------+
+|     Setup mode     |   all   | reg2reg | default |
++--------------------+---------+---------+---------+
+|           WNS (ns):|  1.124  |  2.510  |  1.124  |
+|           TNS (ns):|  0.000  |  0.000  |  0.000  |
+|    Violating Paths:|    0    |    0    |    0    |
+|          All Paths:|  2300   |  1414   |  1022   |
++--------------------+---------+---------+---------+
+
++----------------+-------------------------------+------------------+
+|                |              Real             |       Total      |
+|    DRVs        +------------------+------------+------------------|
+|                |  Nr nets(terms)  | Worst Vio  |  Nr nets(terms)  |
++----------------+------------------+------------+------------------+
+|   max_cap      |      0 (0)       |   0.000    |      0 (0)       |
+|   max_tran     |    85 (1049)     |   -1.074   |    87 (1051)     |
+|   max_fanout   |      0 (0)       |     0      |      0 (0)       |
+|   max_length   |      0 (0)       |     0      |      0 (0)       |
++----------------+------------------+------------+------------------+
+
+Density: 69.009%
+Routing Overflow: 0.00% H and 0.00% V
+------------------------------------------------------------------
+Reported timing to dir ./timingReports
+Total CPU time: 1.38 sec
+Total Real time: 1.0 sec
+Total Memory Usage: 4016.355469 Mbytes
+*** timeDesign #1 [finish] () : cpu/real = 0:00:01.3/0:00:01.5 (0.9), totSession cpu/real = 0:00:50.6/0:07:30.3 (0.1), mem = 4016.4M
+**INFO (INTERRUPT): One more Ctrl-C to exit Innovus ...
+<CMD> timeDesign -preCTS -expandedViews
+*** timeDesign #2 [begin] () : totSession cpu/real = 0:01:33.4/0:18:40.8 (0.1), mem = 4016.4M
+Start to check current routing status for nets...
+All nets are already routed correctly.
+End to check current routing status for nets (mem=4016.4M)
+
+------------------------------------------------------------------
+          timeDesign Summary
+------------------------------------------------------------------
+
+Setup views included:
+ AV1 AV2 AV3 AV4 
+
++--------------------+---------+---------+---------+
+|     Setup mode     |   all   | reg2reg | default |
++--------------------+---------+---------+---------+
+|           WNS (ns):|  1.124  |  2.510  |  1.124  |
+|           TNS (ns):|  0.000  |  0.000  |  0.000  |
+|    Violating Paths:|    0    |    0    |    0    |
+|          All Paths:|  2300   |  1414   |  1022   |
++--------------------+---------+---------+---------+
+|AV1                 |  1.124  |  2.510  |  1.124  |
+|                    |  0.000  |  0.000  |  0.000  |
+|                    |    0    |    0    |    0    |
+|                    |  2300   |  1414   |  1022   |
++--------------------+---------+---------+---------+
+|AV2                 |  2.206  |  8.254  |  2.206  |
+|                    |  0.000  |  0.000  |  0.000  |
+|                    |    0    |    0    |    0    |
+|                    |  2300   |  1414   |  1022   |
++--------------------+---------+---------+---------+
+|AV3                 | 11.124  | 12.510  | 11.124  |
+|                    |  0.000  |  0.000  |  0.000  |
+|                    |    0    |    0    |    0    |
+|                    |  2300   |  1414   |  1022   |
++--------------------+---------+---------+---------+
+|AV4                 | 12.237  | 18.254  | 12.237  |
+|                    |  0.000  |  0.000  |  0.000  |
+|                    |    0    |    0    |    0    |
+|                    |  2300   |  1414   |  1022   |
++--------------------+---------+---------+---------+
+
++----------------+-------------------------------+------------------+
+|                |              Real             |       Total      |
+|    DRVs        +------------------+------------+------------------|
+|                |  Nr nets(terms)  | Worst Vio  |  Nr nets(terms)  |
++----------------+------------------+------------+------------------+
+|   max_cap      |      0 (0)       |   0.000    |      0 (0)       |
+|   max_tran     |    85 (1049)     |   -1.074   |    87 (1051)     |
+|   max_fanout   |      0 (0)       |     0      |      0 (0)       |
+|   max_length   |      0 (0)       |     0      |      0 (0)       |
++----------------+------------------+------------+------------------+
+
+Density: 69.009%
+Routing Overflow: 0.00% H and 0.00% V
+------------------------------------------------------------------
+Reported timing to dir ./timingReports
+Total CPU time: 0.67 sec
+Total Real time: 0.0 sec
+Total Memory Usage: 4016.355469 Mbytes
+*** timeDesign #2 [finish] () : cpu/real = 0:00:00.7/0:00:00.8 (0.9), totSession cpu/real = 0:01:34.1/0:18:41.5 (0.1), mem = 4016.4M
+**INFO (INTERRUPT): One more Ctrl-C to exit Innovus ...
+**INFO (INTERRUPT): One more Ctrl-C to exit Innovus ...
+<CMD> reportCongestion -hotSpot
+[hotspot] +------------+---------------+---------------+
+[hotspot] |            |   max hotspot | total hotspot |
+[hotspot] +------------+---------------+---------------+
+[hotspot] | normalized |          0.00 |          0.00 |
+[hotspot] +------------+---------------+---------------+
+Local HotSpot Analysis: normalized max congestion hotspot area = 0.00, normalized total congestion hotspot area = 0.00 (area is in unit of 4 std-cell row bins)
+<CMD> setLayerPreference routeCongest -isVisible 1
+<CMD> setLayerPreference congestH -color {#000066 #0000c9 #0053ff #00fcfa #00a953 #53a900 #f9fc00 #ff5300 #ff5858 #ffffff}
+<CMD> setLayerPreference congestV -color {#000066 #0000c9 #0053ff #00fcfa #00a953 #53a900 #f9fc00 #ff5300 #ff5858 #ffffff}
+<CMD> setLayerPreference congChan -isVisible 1
+<CMD> setLayerPreference routeCongest -isVisible 0
+<CMD> setLayerPreference routeCongest -isVisible 1
+<CMD> setLayerPreference groupmain_Congestion -isVisible 1
+<CMD> setLayerPreference routeCongest -isVisible 0
+<CMD> setLayerPreference routeCongest -isVisible 1
+<CMD> setLayerPreference groupmain_Congestion -isVisible 1
+<CMD> setLayerPreference routeCongest -isVisible 0
+<CMD> setLayerPreference routeCongest -isVisible 1
+<CMD> setLayerPreference groupmain_Congestion -isVisible 1
+<CMD> setLayerPreference groupmain_Congestion -isVisible 0
+<CMD> setLayerPreference groupmain_Congestion -isVisible 1
+<CMD> setLayerPreference groupmain_Congestion -isVisible 0
+<CMD> setLayerPreference groupmain_Congestion -isVisible 1
+<CMD> fit
+<CMD> setLayerPreference groupmain_Congestion -isVisible 0
+<CMD> setLayerPreference groupmain_Congestion -isVisible 1
+<CMD> setLayerPreference node_track -isVisible 1
+<CMD> setLayerPreference node_track -isVisible 0
+<CMD> setLayerPreference congChan -isVisible 0
+<CMD> setLayerPreference routeCongest -isVisible 0
+<CMD> setLayerPreference groupmain_Congestion -isVisible 0
+<CMD> setLayerPreference groupmain_Congestion -isVisible 1
+<CMD> setLayerPreference node_overlay -isVisible 1
+<CMD> fit
+<CMD> setLayerPreference densityMap -isVisible 0
+<CMD> setLayerPreference densityMap -isVisible 1
+<CMD> setLayerPreference densityMap -isVisible 0
+<CMD> setLayerPreference densityMap -isVisible 1
+<CMD> setLayerPreference densityMap -isVisible 0
+<CMD> setLayerPreference pinDensityMap -isVisible 0
+<CMD> setLayerPreference pinDensityMap -isVisible 1
+<CMD> setLayerPreference pinDensityMap -isVisible 0
+<CMD> setLayerPreference pinDensityMap -isVisible 1
+<CMD> setLayerPreference pinDensityMap -isVisible 0
+<CMD> setLayerPreference pinDensityMap -isVisible 1
+<CMD> setLayerPreference pinDensityMap -isVisible 0
+<CMD> setLayerPreference pinDensityMap -isVisible 1
+<CMD> setLayerPreference groupmain_Congestion -isVisible 0
+<CMD> setLayerPreference groupmain_Congestion -isVisible 1
+<CMD> setLayerPreference groupmain_Congestion -isVisible 0
+<CMD> setLayerPreference groupmain_Congestion -isVisible 1
+<CMD> setLayerPreference groupmain_Congestion -isVisible 0
+<CMD> setLayerPreference groupmain_Congestion -isVisible 1
+<CMD> setLayerPreference routeCongest -color cyan -stipple horizontal
+<CMD> setLayerPreference groupmain_Congestion -isVisible 0
+<CMD> setLayerPreference groupmain_Congestion -isVisible 1
+<CMD> getDesignMode -user -bottomRoutingLayer
+<CMD> getDesignMode -quiet -bottomRoutingLayer
+<CMD> getDesignMode -user -topRoutingLayer
+<CMD> getDesignMode -quiet -topRoutingLayer
+<CMD> reportCongestion -hotSpot -expandedViews -late
+
+Usage: reportCongestion [-help] [-3d] [-hotSpot] [-includeBlockage] [-num_hotspot <integer>] [-overflow]
+
+**ERROR: (IMPTCM-48):	"-expandedViews" is not a legal option for command "reportCongestion". Either the current option or an option prior to it is not specified correctly.
+
+<CMD> report_timing -late -view AV1 -max_paths 1 
+Path 1: MET Late External Delay Assertion 
+Endpoint:   PRDATA[0] (v) checked with  leading edge of 'PCLK'
+Beginpoint: PADDR[5]  (^) triggered by  leading edge of 'PCLK'
+Path Groups: {PCLK}
+Analysis View: AV1
+Other End Arrival Time          0.000
+- External Delay                3.000
++ Phase Shift                  10.000
+- Uncertainty                   0.200
+= Required Time                 6.800
+- Arrival Time                  5.676
+= Slack Time                    1.124
+     Clock Rise Edge                      0.000
+     + Input Delay                        4.000
+     = Beginpoint Arrival Time            4.000
+     +-------------------------------------------------------------------------+ 
+     |     Instance     |     Arc     |   Cell    | Delay | Arrival | Required | 
+     |                  |             |           |       |  Time   |   Time   | 
+     |------------------+-------------+-----------+-------+---------+----------| 
+     |                  | PADDR[5] ^  |           |       |   4.000 |    5.124 | 
+     | g17674__2883_dup | A ^ -> Y v  | NOR2X8    | 0.503 |   4.503 |    5.627 | 
+     | fopt33867        | A v -> Y ^  | CLKINVX8  | 0.102 |   4.605 |    5.729 | 
+     | g17618__34985    | C ^ -> Y v  | NOR4X6    | 0.063 |   4.668 |    5.792 | 
+     | g17596__34602    | B v -> Y v  | CLKAND2X6 | 0.290 |   4.958 |    6.082 | 
+     | g17521__34592    | B1 v -> Y ^ | AOI221X4  | 0.232 |   5.190 |    6.314 | 
+     | g17451__6260     | A ^ -> Y v  | NAND2X4   | 0.484 |   5.674 |    6.798 | 
+     |                  | PRDATA[0] v |           | 0.002 |   5.676 |    6.800 | 
+     +-------------------------------------------------------------------------+ 
+
+<CMD> report_timing -late -view AV2 -max_paths 1 
+Path 1: MET Late External Delay Assertion 
+Endpoint:   PSLVERR   (v) checked with  leading edge of 'PCLK'
+Beginpoint: PWDATA[1] (^) triggered by  leading edge of 'PCLK'
+Path Groups: {PCLK}
+Analysis View: AV2
+Other End Arrival Time          0.000
+- External Delay                3.000
++ Phase Shift                  10.000
+- Uncertainty                   0.200
+= Required Time                 6.800
+- Arrival Time                  4.594
+= Slack Time                    2.206
+     Clock Rise Edge                      0.000
+     + Input Delay                        4.000
+     = Beginpoint Arrival Time            4.000
+     +--------------------------------------------------------------------+ 
+     |   Instance   |     Arc     |   Cell   | Delay | Arrival | Required | 
+     |              |             |          |       |  Time   |   Time   | 
+     |--------------+-------------+----------+-------+---------+----------| 
+     |              | PWDATA[1] ^ |          |       |   4.000 |    6.206 | 
+     | g17668__5115 | B ^ -> Y v  | NOR2BX1  | 0.319 |   4.319 |    6.525 | 
+     | g124         | B v -> Y ^  | NAND2BX1 | 0.073 |   4.392 |    6.598 | 
+     | g123         | B0 ^ -> Y v | OAI221X4 | 0.199 |   4.591 |    6.796 | 
+     |              | PSLVERR v   |          | 0.004 |   4.594 |    6.800 | 
+     +--------------------------------------------------------------------+ 
+
+<CMD> report_timing -late -view AV3 -max_paths 1 
+Path 1: MET Late External Delay Assertion 
+Endpoint:   PRDATA[0] (v) checked with  leading edge of 'PCLK'
+Beginpoint: PADDR[5]  (^) triggered by  leading edge of 'PCLK'
+Path Groups: {PCLK}
+Analysis View: AV3
+Other End Arrival Time          0.000
+- External Delay                3.000
++ Phase Shift                  20.000
+- Uncertainty                   0.200
+= Required Time                16.800
+- Arrival Time                  5.676
+= Slack Time                   11.124
+     Clock Rise Edge                      0.000
+     + Input Delay                        4.000
+     = Beginpoint Arrival Time            4.000
+     +-------------------------------------------------------------------------+ 
+     |     Instance     |     Arc     |   Cell    | Delay | Arrival | Required | 
+     |                  |             |           |       |  Time   |   Time   | 
+     |------------------+-------------+-----------+-------+---------+----------| 
+     |                  | PADDR[5] ^  |           |       |   4.000 |   15.124 | 
+     | g17674__2883_dup | A ^ -> Y v  | NOR2X8    | 0.503 |   4.503 |   15.627 | 
+     | fopt33867        | A v -> Y ^  | CLKINVX8  | 0.102 |   4.605 |   15.730 | 
+     | g17618__34985    | C ^ -> Y v  | NOR4X6    | 0.063 |   4.668 |   15.792 | 
+     | g17596__34602    | B v -> Y v  | CLKAND2X6 | 0.290 |   4.958 |   16.082 | 
+     | g17521__34592    | B1 v -> Y ^ | AOI221X4  | 0.232 |   5.190 |   16.314 | 
+     | g17451__6260     | A ^ -> Y v  | NAND2X4   | 0.484 |   5.674 |   16.798 | 
+     |                  | PRDATA[0] v |           | 0.002 |   5.676 |   16.800 | 
+     +-------------------------------------------------------------------------+ 
+
+<CMD> report_timing -late -view AV4 -max_paths 1 
+Path 1: MET Late External Delay Assertion 
+Endpoint:   PRDATA[0] (v) checked with  leading edge of 'PCLK'
+Beginpoint: PADDR[6]  (^) triggered by  leading edge of 'PCLK'
+Path Groups: {PCLK}
+Analysis View: AV4
+Other End Arrival Time          0.000
+- External Delay                3.000
++ Phase Shift                  20.000
+- Uncertainty                   0.200
+= Required Time                16.800
+- Arrival Time                  4.563
+= Slack Time                   12.237
+     Clock Rise Edge                      0.000
+     + Input Delay                        4.000
+     = Beginpoint Arrival Time            4.000
+     +-------------------------------------------------------------------------------+ 
+     |        Instance        |     Arc     |   Cell    | Delay | Arrival | Required | 
+     |                        |             |           |       |  Time   |   Time   | 
+     |------------------------+-------------+-----------+-------+---------+----------| 
+     |                        | PADDR[6] ^  |           |       |   4.000 |   16.237 | 
+     | g34784                 | A ^ -> Y v  | NOR4X8    | 0.251 |   4.251 |   16.488 | 
+     | g17636__33884_dup34587 | B v -> Y v  | CLKAND2X6 | 0.063 |   4.314 |   16.552 | 
+     | g17596__34602          | A v -> Y v  | CLKAND2X6 | 0.072 |   4.386 |   16.624 | 
+     | g17521__34592          | B1 v -> Y ^ | AOI221X4  | 0.057 |   4.443 |   16.681 | 
+     | g17451__6260           | A ^ -> Y v  | NAND2X4   | 0.117 |   4.561 |   16.798 | 
+     |                        | PRDATA[0] v |           | 0.002 |   4.563 |   16.800 | 
+     +-------------------------------------------------------------------------------+ 
+
+
+*** Memory Usage v#2 (Current mem = 4016.355M, initial mem = 653.535M) ***
+*** Message Summary: 30 warning(s), 1 error(s)
+
+--- Ending "Innovus" (totcpu=0:04:28, real=1:05:30, mem=4016.4M) ---

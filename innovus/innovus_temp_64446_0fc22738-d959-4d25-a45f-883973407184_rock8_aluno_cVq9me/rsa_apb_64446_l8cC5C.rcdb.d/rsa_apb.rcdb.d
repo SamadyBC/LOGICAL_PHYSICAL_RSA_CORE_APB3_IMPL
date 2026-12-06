@@ -1,1 +1,0 @@
-/home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/innovus_temp_64446_0fc22738-d959-4d25-a45f-883973407184_rock8_aluno_cVq9me/nr64446_CxFVED.rcdb.d

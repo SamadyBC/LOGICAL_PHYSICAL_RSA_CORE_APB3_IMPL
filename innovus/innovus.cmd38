@@ -1,0 +1,63 @@
+#######################################################
+#                                                     
+#  Innovus Command Logging File                     
+#  Created on Mon Dec  7 14:18:34 2026                
+#                                                     
+#######################################################
+
+#@(#)CDS: Innovus v22.18-s118_1 (64bit) 04/28/2025 11:32 (Linux 3.10.0-693.el7.x86_64)
+#@(#)CDS: NanoRoute 22.18-s118_1 NR250220-2048/22_18-UB (database version 18.20.629) {superthreading v2.20}
+#@(#)CDS: AAE 22.18-s011 (64bit) 04/28/2025 (Linux 3.10.0-693.el7.x86_64)
+#@(#)CDS: CTE 22.18-s039_1 () Feb 18 2025 04:04:55 ( )
+#@(#)CDS: SYNTECH 22.18-s005_1 () Nov 27 2024 22:27:27 ( )
+#@(#)CDS: CPE v22.18-s071
+#@(#)CDS: IQuantus/TQuantus 21.2.2-s369 (64bit) Tue May 7 14:30:42 PDT 2024 (Linux 3.10.0-693.el7.x86_64)
+
+set_global _enable_mmmc_by_default_flow      $CTE::mmmc_default
+suppressMessage ENCEXT-2799
+win
+set enc_check_rename_command_name 1
+restoreDesign db/L07_route.enc.dat rsa_apb
+timeDesign -postRoute -outDir rpt/L13_76/1_original
+update_constraint_mode -name Functional -sdc_files ../constraints/${DESIGN}_functional_apertado.sdc
+set_interactive_constraint_modes Functional
+set_propagated_clock [all_clocks]
+set_interactive_constraint_modes {}
+timeDesign -postRoute -outDir rpt/L13_76/2_apertado
+optDesign -postRoute -setup -hold -outDir rpt/L13_76/3_optDesign
+timeDesign -postRoute -outDir rpt/L13_76/4_final_setup
+timeDesign -postRoute -hold -outDir rpt/L13_76/4_final_hold
+ecoChangeCell -inst FE_PHC34_u_rsa_core_rsa_core_mod_blk_t_reg_57 -cell DLY1X1
+ecoRoute
+timeDesign -postRoute -hold -outDir rpt/L13_76/ECO_DLY/hold
+timeDesign -postRoute -outDir rpt/L13_76/ECO_DLY/setup
+report_timing -early -view AV4 \
+    -from [get_pins {u_rsa_core_rsa_core_mod_blk_t_reg_reg[57]/Q}] \
+    -to [get_pins {u_rsa_core_rsa_core_mod_blk_n_reg_reg[56]/SI}] \
+    -max_paths 1
+report_timing -early -view AV4 \
+    -to [get_pins {u_rsa_core_rsa_core_mod_blk_n_reg_reg[56]/SI}] \
+    -max_paths 1
+report_timing -early -view AV4 \
+    -through [get_pins {FE_PHC34_u_rsa_core_rsa_core_mod_blk_t_reg_57/Y}] \
+    -max_paths 5
+report_timing -early -view AV4 \
+    -to [get_pins {u_rsa_core_rsa_core_mod_blk_n_reg_reg[56]/SI}] \
+    -unconstrained \
+    -max_paths 1
+report_timing -early -view AV4 -max_paths 10
+report_analysis_views
+report_timing -early -max_paths 10
+report_timing -late -view AV1 -max_paths 1
+timeDesign -postRoute -hold -numPaths 100 -outDir rpt/L13_76/ECO_DLY/hold_extended
+set_default_view -setup AV1 -hold AV4
+report_timing -early -view AV4 -max_paths 5
+report_timing -early -view AV4 \
+    -through [get_pins {FE_PHC34_u_rsa_core_rsa_core_mod_blk_t_reg_57/Y}] \
+    -max_paths 1
+timeDesign -postRoute -hold -numPaths 100 -outDir rpt/L13_76/ECO_DLY/hold_extended
+saveDesign db/L13_76_ECO_DLY.enc
+report_timing -early -view AV4 \
+    -through [get_pins {FE_PHC34_u_rsa_core_rsa_core_mod_blk_t_reg_57/Y}] \
+    -max_paths 1 \
+    > rpt/L13_76/ECO_DLY/hold_path.rpt

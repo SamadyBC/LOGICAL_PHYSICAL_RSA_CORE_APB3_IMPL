@@ -1,0 +1,2603 @@
+
+Cadence Innovus(TM) Implementation System.
+Copyright 2022 Cadence Design Systems, Inc. All rights reserved worldwide.
+
+Version:	v22.18-s118_1, built Mon Apr 28 11:32:56 PDT 2025
+Options:	
+Date:		Mon Dec  7 12:13:57 2026
+Host:		rock8 (x86_64 w/Linux 4.18.0-553.193.1.el8_10.x86_64) (14cores*20cpus*Intel(R) Core(TM) i5-14500 24576KB)
+OS:		Rocky Linux 8.10 (Green Obsidian)
+
+License:
+		[12:13:57.048026] Configured Lic search path (22.01-s003): 5280@logus.unisinos.br:27020@modelab.unisinos.br
+
+		invs	Innovus Implementation System	22.1	checkout succeeded
+		8 CPU jobs allowed with the current license(s). Use setMultiCpuUsage to set your required CPU count.
+Change the soft stacksize limit to 0.2%RAM (63 mbytes). Set global soft_stack_size_limit to change the value.
+
+**INFO:  MMMC transition support version v31-84 
+
+<CMD> set_global _enable_mmmc_by_default_flow      $CTE::mmmc_default
+<CMD> suppressMessage ENCEXT-2799
+<CMD> win
+<CMD> set enc_check_rename_command_name 1
+<CMD> restoreDesign db/L07_route.enc.dat/ rs_apb
+#% Begin load design ... (date=12/07 12:14:39, mem=1555.0M)
+% Begin Load MMMC data ... (date=12/07 12:14:39, mem=1555.2M)
+% End Load MMMC data ... (date=12/07 12:14:39, total cpu=0:00:00.0, real=0:00:00.0, peak res=1556.4M, current mem=1556.4M)
+QX
+**ERROR: (IMPIMEX-3):	There is no verilog netlist found in init_verilog. The variable is either not specified or specified incorrectly. Check the location of Verilog file in the global file.
+
+
+ERROR: 
+
+
+    while executing
+"error $catchMsg"
+    (procedure "restoreDesign" line 33)
+
+ 
+
+<CMD> restoreDesign db/L07_route.enc.dat rs_apb
+% Begin load design ... (date=12/07 12:14:45, mem=1556.7M)
+% Begin Load MMMC data ... (date=12/07 12:14:45, mem=1556.7M)
+The existing analysis_view 'AV2' has been replaced with new attributes.
+The existing analysis_view 'AV3' has been replaced with new attributes.
+The existing analysis_view 'AV4' has been replaced with new attributes.
+The existing analysis_view 'AV1' has been replaced with new attributes.
+INFO: New setup and hold views overwrite old settings during design initialization
+% End Load MMMC data ... (date=12/07 12:14:45, total cpu=0:00:00.0, real=0:00:00.0, peak res=1557.4M, current mem=1557.4M)
+QX
+**ERROR: (IMPIMEX-3):	There is no verilog netlist found in init_verilog. The variable is either not specified or specified incorrectly. Check the location of Verilog file in the global file.
+
+
+ERROR: 
+
+
+    while executing
+"error $catchMsg"
+    (procedure "restoreDesign" line 33)
+
+ 
+
+<CMD> restoreDesign db/L07_route.enc.dat rsa_apb
+% Begin load design ... (date=12/07 12:14:54, mem=1557.4M)
+Set Default Input Pin Transition as 0.1 ps.
+Loading design 'rsa_apb' saved by 'Innovus' '22.18-s118_1' on 'Tue Nov 24 12:13:42 2026'.
+% Begin Load MMMC data ... (date=12/07 12:14:54, mem=1559.9M)
+The existing analysis_view 'AV2' has been replaced with new attributes.
+The existing analysis_view 'AV3' has been replaced with new attributes.
+The existing analysis_view 'AV4' has been replaced with new attributes.
+The existing analysis_view 'AV1' has been replaced with new attributes.
+INFO: New setup and hold views overwrite old settings during design initialization
+% End Load MMMC data ... (date=12/07 12:14:54, total cpu=0:00:00.0, real=0:00:00.0, peak res=1559.9M, current mem=1559.9M)
+QX
+
+Loading LEF file /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L07_route.enc.dat/libs/lef/gsclib045_tech.lef ...
+Set DBUPerIGU to M2 pitch 400.
+
+Loading LEF file /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L07_route.enc.dat/libs/lef/gsclib045_macro.lef ...
+**WARN: (IMPLF-200):	Pin 'A' in macro 'ANTENNA' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+
+##  Check design process and node:  
+##  Both design process and tech node are not set.
+
+Loading view definition file from /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L07_route.enc.dat/viewDefinition.tcl
+Reading Slow1.0 timing library '/home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib' ...
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP9'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP8'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP7'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP6'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP5'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP4'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP3'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP2'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP10'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'ANTENNA'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib)
+Read 489 cells in library 'slow_vdd1v0' 
+*** End library_loading (cpu=0.01min, real=0.00min, mem=72.5M, fe_cpu=0.27min, fe_real=0.95min, fe_mem=1629.9M) ***
+% Begin Load netlist data ... (date=12/07 12:14:54, mem=1585.8M)
+*** Begin netlist parsing (mem=1629.9M) ***
+Created 489 new cells from 1 timing libraries.
+Reading netlist ...
+Backslashed names will retain backslash and a trailing blank character.
+Reading verilogBinary netlist '/home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L07_route.enc.dat/rsa_apb.v.bin'
+
+*** Memory Usage v#2 (Current mem = 1629.891M, initial mem = 653.535M) ***
+*** End netlist parsing (cpu=0:00:00.0, real=0:00:00.0, mem=1629.9M) ***
+% End Load netlist data ... (date=12/07 12:14:54, total cpu=0:00:00.0, real=0:00:00.0, peak res=1595.5M, current mem=1595.5M)
+Set top cell to rsa_apb.
+Hooked 489 DB cells to tlib cells.
+Starting recursive module instantiation check.
+No recursion found.
+Building hierarchical netlist for Cell rsa_apb ...
+***** UseNewTieNetMode *****.
+*** Netlist is unique.
+** info: there are 584 modules.
+** info: there are 4173 stdCell insts.
+** info: there are 4173 stdCell insts with at least one signal pin.
+
+*** Memory Usage v#2 (Current mem = 1657.891M, initial mem = 653.535M) ***
+*info: set bottom ioPad orient R0
+**WARN: (IMPFP-3961):	The techSite 'CornerSite' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+Type 'man IMPFP-3961' for more detail.
+**WARN: (IMPFP-3961):	The techSite 'IOSite' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+Type 'man IMPFP-3961' for more detail.
+Start create_tracks
+Loading preference file /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L07_route.enc.dat/gui.pref.tcl ...
+**WARN: (IMPOPT-3602):	The specified path group name reg2reg is not defined.
+Type 'man IMPOPT-3602' for more detail.
+Effort level <high> specified for reg2reg path_group
+Slack adjustment of -0 applied on reg2reg path_group
+Slack adjustment of -0 applied on <default> path group
+**WARN: (IMPTCM-77):	Option "-drouteStartIteration" for command setNanoRouteMode is obsolete and will be removed in a future release. The obsolete option still works in this release but to avoid this warning and to ensure compatibility with future releases, remove the obsolete option from your script.
+AAE_INFO: switching -siAware from false to true ...
+AAE_INFO: The setting is changed from false to true in setDelayCalMode -SIAware
+Change floorplan default-technical-site to 'CoreSite'.
+*Info: initialize multi-corner CTS.
+Reading Fast1.0 timing library '/home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_basicCells.lib' ...
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP9'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP8'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP7'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP6'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP5'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP4'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP3'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP2'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DECAP10'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_basicCells.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'ANTENNA'. The cell will only be used for analysis. (File /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/timing/fast_vdd1v0_basicCells.lib)
+Read 489 cells in library 'fast_vdd1v0' 
+Total number of combinational cells: 318
+Total number of sequential cells: 152
+Total number of tristate cells: 10
+Total number of level shifter cells: 0
+Total number of power gating cells: 0
+Total number of isolation cells: 0
+Total number of power switch cells: 0
+Total number of pulse generator cells: 0
+Total number of always on buffers: 0
+Total number of retention cells: 0
+Total number of physical cells: 9
+List of usable buffers: BUFX2 BUFX12 BUFX16 BUFX20 CLKBUFX2 BUFX3 BUFX4 BUFX6 BUFX8 CLKBUFX12 CLKBUFX16 CLKBUFX20 CLKBUFX3 CLKBUFX4 CLKBUFX6 CLKBUFX8
+Total number of usable buffers: 16
+List of unusable buffers:
+Total number of unusable buffers: 0
+List of usable inverters: CLKINVX1 CLKINVX2 CLKINVX12 CLKINVX16 CLKINVX20 CLKINVX4 CLKINVX3 CLKINVX6 CLKINVX8 INVX1 INVX2 INVX12 INVX16 INVX20 INVXL INVX3 INVX4 INVX6 INVX8
+Total number of usable inverters: 19
+List of unusable inverters:
+Total number of unusable inverters: 0
+List of identified usable delay cells: DLY1X1 DLY1X4 DLY2X1 DLY2X4 DLY3X1 DLY3X4 DLY4X1 DLY4X4
+Total number of identified usable delay cells: 8
+List of identified unusable delay cells:
+Total number of identified unusable delay cells: 0
+% Begin Load MMMC data post ... (date=12/07 12:14:55, mem=1918.2M)
+% End Load MMMC data post ... (date=12/07 12:14:55, total cpu=0:00:00.0, real=0:00:00.0, peak res=1918.2M, current mem=1918.2M)
+Reading floorplan file - /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L07_route.enc.dat/rsa_apb.fp.gz (mem = 1929.9M).
+% Begin Load floorplan data ... (date=12/07 12:14:55, mem=1919.0M)
+*info: reset 4284 existing net BottomPreferredLayer and AvoidDetour
+Deleting old partition specification.
+Set FPlanBox to (0 0 269600 266800)
+**WARN: (IMPFP-3961):	The techSite 'CornerSite' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+Type 'man IMPFP-3961' for more detail.
+**WARN: (IMPFP-3961):	The techSite 'IOSite' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+Type 'man IMPFP-3961' for more detail.
+Start create_tracks
+ ... processed partition successfully.
+Reading binary special route file /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L07_route.enc.dat/rsa_apb.fp.spr.gz (Created by Innovus v22.18-s118_1 on Tue Nov 24 12:13:41 2026, version: 1)
+Ending "Read special route file" (total cpu=0:00:00.0, real=0:00:00.0, peak res=1919.0M, current mem=1919.0M)
+There are 35 nets with weight being set
+There are 35 nets with bottomPreferredRoutingLayer being set
+There are 35 nets with avoidDetour being set
+Extracting standard cell pins and blockage ...... 
+Pin and blockage extraction finished
+% End Load floorplan data ... (date=12/07 12:14:55, total cpu=0:00:00.0, real=0:00:00.0, peak res=1921.8M, current mem=1921.8M)
+Reading congestion map file /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L07_route.enc.dat/rsa_apb.route.congmap.gz ...
+% Begin Load SymbolTable ... (date=12/07 12:14:55, mem=1922.0M)
+Suppress "**WARN ..." messages.
+Un-suppress "**WARN ..." messages.
+% End Load SymbolTable ... (date=12/07 12:14:55, total cpu=0:00:00.0, real=0:00:00.0, peak res=1923.4M, current mem=1923.4M)
+Loading place ...
+% Begin Load placement data ... (date=12/07 12:14:55, mem=1923.4M)
+Reading placement file - /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L07_route.enc.dat/rsa_apb.place.gz.
+** Reading stdCellPlacement_binary (Created by Innovus v22.18-s118_1 on Tue Nov 24 12:13:41 2026, version# 2) ...
+Read Views for adaptive view pruning ...
+Read 0 views from Binary DB for adaptive view pruning
+*** Completed restorePlace (cpu=0:00:00.0 real=0:00:00.0 mem=1929.9M) ***
+Total net length = 4.170e+04 (2.066e+04 2.103e+04) (ext = 1.076e+03)
+% End Load placement data ... (date=12/07 12:14:55, total cpu=0:00:00.0, real=0:00:00.0, peak res=1925.0M, current mem=1924.9M)
+Reading PG file /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L07_route.enc.dat/rsa_apb.pg.gz, version#2, (Created by Innovus v22.18-s118_1 on       Tue Nov 24 12:13:41 2026)
+*** Completed restorePGFile (cpu=0:00:00.0 real=0:00:00.0 mem=1929.9M) ***
+% Begin Load routing data ... (date=12/07 12:14:55, mem=1925.3M)
+Reading routing file - /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L07_route.enc.dat/rsa_apb.route.gz.
+Reading Innovus routing data (Created by Innovus v22.18-s118_1 on Tue Nov 24 12:13:41 2026 Format: 20.1) ...
+*** Total 4283 nets are successfully restored.
+*** Completed restoreRoute (cpu=0:00:00.0 real=0:00:00.0 mem=1929.9M) ***
+% End Load routing data ... (date=12/07 12:14:55, total cpu=0:00:00.0, real=0:00:00.0, peak res=1932.2M, current mem=1931.3M)
+% Begin Load DEF data ... (date=12/07 12:14:55, mem=1931.3M)
+Reading DEF file '/home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L07_route.enc.dat/rsa_apb.scandef.gz', current time is Mon Dec  7 12:14:55 2026 ...
+--- DIVIDERCHAR '/'
+--- UnitsPerDBU = 1.0000
+DEF file '/home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L07_route.enc.dat/rsa_apb.scandef.gz' is parsed, current time is Mon Dec  7 12:14:55 2026.
+% End Load DEF data ... (date=12/07 12:14:55, total cpu=0:00:00.0, real=0:00:00.0, peak res=1933.0M, current mem=1933.0M)
+TAT_INFO: restoreCongMap REAL = 0 : CPU = 0 : MEM = 0.
+Reading property file /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L07_route.enc.dat/rsa_apb.prop
+*** Completed restoreProperty (cpu=0:00:00.0 real=0:00:00.0 mem=1934.9M) ***
+Reading dirtyarea snapshot file /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L07_route.enc.dat/rsa_apb.db.da.gz (Create by Innovus v22.18-s118_1 on Tue Nov 24 12:13:42 2026, version: 7).
+Set Default Input Pin Transition as 0.1 ps.
+Loading preRoute extraction data from directory '/home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L07_route.enc.dat/extraction/' ...
+Extraction setup Started 
+Initializing multi-corner RC extraction with 1 active RC Corners ...
+Captable file(s) not specified in multi-corner setup. PreRoute extraction will use technology file. For postRoute extraction, default value for effort level would be 'medium' and effort level 'low' would not be allowed.
+Generating auto layer map file.
+Loading preRoute extracted patterns from file '/home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L07_route.enc.dat/rsa_apb.techData.gz' ...
+Completed (cpu: 0:00:00.3 real: 0:00:00.0)
+Set Shrink Factor to 1.00000
+Summary of Active RC-Corners : 
+ 
+ Analysis View: AV1
+    RC-Corner Name        : QX
+    RC-Corner Index       : 0
+    RC-Corner Temperature : 25 Celsius
+    RC-Corner Cap Table   : ''
+    RC-Corner PreRoute Res Factor         : 1
+    RC-Corner PreRoute Cap Factor         : 1
+    RC-Corner PostRoute Res Factor        : 1 {1 1 1}
+    RC-Corner PostRoute Cap Factor        : 1 {1 1 1}
+    RC-Corner PostRoute XCap Factor       : 1 {1 1 1}
+    RC-Corner PreRoute Clock Res Factor   : 1	[Derived from postRoute_res (effortLevel low)]
+    RC-Corner PreRoute Clock Cap Factor   : 1	[Derived from postRoute_cap (effortLevel low)]
+    RC-Corner PostRoute Clock Cap Factor  : 1 {1 1 1} 
+    RC-Corner PostRoute Clock Res Factor  : 1 {1 1 1} 
+    RC-Corner PostRoute Clock coupling capacitance Factor : 1 {1 1 1} 
+    RC-Corner Technology file: '/home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L07_route.enc.dat/libs/mmmc/QX/gpdk045.tch'
+ 
+ Analysis View: AV2
+    RC-Corner Name        : QX
+    RC-Corner Index       : 0
+    RC-Corner Temperature : 25 Celsius
+    RC-Corner Cap Table   : ''
+    RC-Corner PreRoute Res Factor         : 1
+    RC-Corner PreRoute Cap Factor         : 1
+    RC-Corner PostRoute Res Factor        : 1 {1 1 1}
+    RC-Corner PostRoute Cap Factor        : 1 {1 1 1}
+    RC-Corner PostRoute XCap Factor       : 1 {1 1 1}
+    RC-Corner PreRoute Clock Res Factor   : 1	[Derived from postRoute_res (effortLevel low)]
+    RC-Corner PreRoute Clock Cap Factor   : 1	[Derived from postRoute_cap (effortLevel low)]
+    RC-Corner PostRoute Clock Cap Factor  : 1 {1 1 1} 
+    RC-Corner PostRoute Clock Res Factor  : 1 {1 1 1} 
+    RC-Corner PostRoute Clock coupling capacitance Factor : 1 {1 1 1} 
+    RC-Corner Technology file: '/home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L07_route.enc.dat/libs/mmmc/QX/gpdk045.tch'
+ 
+ Analysis View: AV3
+    RC-Corner Name        : QX
+    RC-Corner Index       : 0
+    RC-Corner Temperature : 25 Celsius
+    RC-Corner Cap Table   : ''
+    RC-Corner PreRoute Res Factor         : 1
+    RC-Corner PreRoute Cap Factor         : 1
+    RC-Corner PostRoute Res Factor        : 1 {1 1 1}
+    RC-Corner PostRoute Cap Factor        : 1 {1 1 1}
+    RC-Corner PostRoute XCap Factor       : 1 {1 1 1}
+    RC-Corner PreRoute Clock Res Factor   : 1	[Derived from postRoute_res (effortLevel low)]
+    RC-Corner PreRoute Clock Cap Factor   : 1	[Derived from postRoute_cap (effortLevel low)]
+    RC-Corner PostRoute Clock Cap Factor  : 1 {1 1 1} 
+    RC-Corner PostRoute Clock Res Factor  : 1 {1 1 1} 
+    RC-Corner PostRoute Clock coupling capacitance Factor : 1 {1 1 1} 
+    RC-Corner Technology file: '/home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L07_route.enc.dat/libs/mmmc/QX/gpdk045.tch'
+ 
+ Analysis View: AV4
+    RC-Corner Name        : QX
+    RC-Corner Index       : 0
+    RC-Corner Temperature : 25 Celsius
+    RC-Corner Cap Table   : ''
+    RC-Corner PreRoute Res Factor         : 1
+    RC-Corner PreRoute Cap Factor         : 1
+    RC-Corner PostRoute Res Factor        : 1 {1 1 1}
+    RC-Corner PostRoute Cap Factor        : 1 {1 1 1}
+    RC-Corner PostRoute XCap Factor       : 1 {1 1 1}
+    RC-Corner PreRoute Clock Res Factor   : 1	[Derived from postRoute_res (effortLevel low)]
+    RC-Corner PreRoute Clock Cap Factor   : 1	[Derived from postRoute_cap (effortLevel low)]
+    RC-Corner PostRoute Clock Cap Factor  : 1 {1 1 1} 
+    RC-Corner PostRoute Clock Res Factor  : 1 {1 1 1} 
+    RC-Corner PostRoute Clock coupling capacitance Factor : 1 {1 1 1} 
+    RC-Corner Technology file: '/home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L07_route.enc.dat/libs/mmmc/QX/gpdk045.tch'
+Initializing multi-corner resistance tables ...
+Default value for postRoute extraction mode's effortLevel (-effortLevel option of setExtractRCMode) changed to 'medium'.
+Start generating vias ..
+#Skip building auto via since it is not turned on.
+Extracting standard cell pins and blockage ...... 
+Pin and blockage extraction finished
+Via generation completed.
+% Begin Load power constraints ... (date=12/07 12:14:56, mem=1983.0M)
+'set_default_switching_activity' finished successfully.
+% End Load power constraints ... (date=12/07 12:14:56, total cpu=0:00:00.0, real=0:00:00.0, peak res=1989.2M, current mem=1989.2M)
+Corner1 Corner2
+% Begin load AAE data ... (date=12/07 12:14:56, mem=2013.2M)
+**WARN: (IMPESI-3505):	setDelayCalMode -eng_enablePrePlacedFlow false (default=false) will be obsoleted along with its sgs2set equivalent.  This parameter will continue to be supported in the current release, but will be removed in the next major release of the software.
+AAE DB initialization (MEM=2047.01 CPU=0:00:00.0 REAL=0:00:00.0) 
+% End load AAE data ... (date=12/07 12:14:56, total cpu=0:00:00.4, real=0:00:00.0, peak res=2026.5M, current mem=2026.5M)
+Restoring CCOpt config...
+  Extracting original clock gating for PCLK...
+    clock_tree PCLK contains 708 sinks and 0 clock gates.
+  Extracting original clock gating for PCLK done.
+  The skew group PCLK/Functional was created. It contains 708 sinks and 1 sources.
+  The skew group PCLK/Redu_clock was created. It contains 708 sinks and 1 sources.
+  The skew group PCLK/Functional was created. It contains 708 sinks and 1 sources.
+Restoring CCOpt config done.
+Total number of combinational cells: 318
+Total number of sequential cells: 152
+Total number of tristate cells: 10
+Total number of level shifter cells: 0
+Total number of power gating cells: 0
+Total number of isolation cells: 0
+Total number of power switch cells: 0
+Total number of pulse generator cells: 0
+Total number of always on buffers: 0
+Total number of retention cells: 0
+Total number of physical cells: 9
+List of usable buffers: BUFX2 BUFX12 BUFX16 BUFX20 CLKBUFX2 BUFX3 BUFX4 BUFX6 BUFX8 CLKBUFX12 CLKBUFX16 CLKBUFX20 CLKBUFX3 CLKBUFX4 CLKBUFX6 CLKBUFX8
+Total number of usable buffers: 16
+List of unusable buffers:
+Total number of unusable buffers: 0
+List of usable inverters: CLKINVX1 CLKINVX2 CLKINVX12 CLKINVX16 CLKINVX20 CLKINVX4 CLKINVX3 CLKINVX6 CLKINVX8 INVX1 INVX2 INVX12 INVX16 INVX20 INVXL INVX3 INVX4 INVX6 INVX8
+Total number of usable inverters: 19
+List of unusable inverters:
+Total number of unusable inverters: 0
+List of identified usable delay cells: DLY1X1 DLY1X4 DLY2X1 DLY2X4 DLY3X1 DLY3X4 DLY4X1 DLY4X4
+Total number of identified usable delay cells: 8
+List of identified unusable delay cells:
+Total number of identified unusable delay cells: 0
+**WARN: (IMPCTE-107):	The following globals have been obsoleted since version (null). They will be removed in the next release. 
+timing_enable_separate_device_slew_effect_sensitivities
+% End load design ... (date=12/07 12:14:56, total cpu=0:00:02.7, real=0:00:02.0, peak res=2043.7M, current mem=2031.2M)
+<CMD> timeDesign -postRoute -outDir rpt/L13_72/1_original
+*** timeDesign #1 [begin] () : totSession cpu/real = 0:00:24.3/0:02:36.7 (0.2), mem = 2254.5M
+ Reset EOS DB
+Ignoring AAE DB Resetting ...
+#Extract in post route mode
+#Finish check_net_pin_list step Enter extract_rc_in_nr_cmd
+#Fast data preparation for tQuantus.
+#Start routing data preparation on Mon Dec  7 12:16:34 2026
+#
+# Metal1       H   Track-Pitch = 0.19000    Line-2-Via Pitch = 0.13000
+# Metal2       V   Track-Pitch = 0.20000    Line-2-Via Pitch = 0.15000
+# Metal3       H   Track-Pitch = 0.19000    Line-2-Via Pitch = 0.15000
+# Metal4       V   Track-Pitch = 0.20000    Line-2-Via Pitch = 0.15000
+# Metal5       H   Track-Pitch = 0.19000    Line-2-Via Pitch = 0.15000
+# Metal6       V   Track-Pitch = 0.20000    Line-2-Via Pitch = 0.15000
+# Metal7       H   Track-Pitch = 0.19000    Line-2-Via Pitch = 0.15000
+# Metal8       V   Track-Pitch = 0.20000    Line-2-Via Pitch = 0.15000
+# Metal9       H   Track-Pitch = 0.19000    Line-2-Via Pitch = 0.15000
+# Metal10      V   Track-Pitch = 0.50000    Line-2-Via Pitch = 0.42000
+# Metal11      H   Track-Pitch = 0.47500    Line-2-Via Pitch = 0.43000
+#Regenerating Ggrids automatically.
+#Auto generating G-grids with size=15 tracks, using layer Metal2's pitch = 0.20000.
+#Using automatically generated G-grids.
+#Done routing data preparation.
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 2170.36 (MB), peak = 2171.23 (MB)
+#Start routing data preparation on Mon Dec  7 12:16:34 2026
+#
+#Bottom routing layer index=1(Metal1), bottom routing layer for shielding=1(Metal1), bottom shield layer=1(Metal1)
+#shield_bottom_stripe_layer=1(Metal1), shield_top_stripe_layer=4(Metal4)
+#pin_access_rlayer=2(Metal2)
+#shield_top_dpt_rlayer=-1 top_rlayer=4 top_trim_metal_rlayer=-1 rlayer_lowest=1 bottom_rlayer=1
+#enable_trim_layer_shield=F enable_dpt_layer_shield=F has_line_end_grid=F
+#enable_dpt_layer_shield=F
+#has_line_end_grid=F
+#Regenerating Ggrids automatically.
+#Auto generating G-grids with size=15 tracks, using layer Metal2's pitch = 0.20000.
+#Using automatically generated G-grids.
+#Done routing data preparation.
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 2223.05 (MB), peak = 2223.05 (MB)
+#
+#Start tQuantus RC extraction...
+#Start building rc corner(s)...
+#Number of RC Corner = 1
+#Corner QX /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045_tech/qrc/qx/gpdk045.tch 25.000000 (real) 
+#(i=11, n=11 2000)
+#METAL_1 -> Metal1 (1)
+#METAL_2 -> Metal2 (2)
+#METAL_3 -> Metal3 (3)
+#METAL_4 -> Metal4 (4)
+#METAL_5 -> Metal5 (5)
+#METAL_6 -> Metal6 (6)
+#METAL_7 -> Metal7 (7)
+#METAL_8 -> Metal8 (8)
+#METAL_9 -> Metal9 (9)
+#METAL_10 -> Metal10 (10)
+#METAL_11 -> Metal11 (11)
+#SADV-On
+# Corner(s) : 
+#QX [25.00]
+# Corner id: 0
+# Layout Scale: 1.000000
+# Has Metal Fill model: yes
+# Temperature was set
+# Temperature : 25.000000
+# Ref. Temp   : 25.000000
+#SADV-Off
+#total pattern=286 [11, 792]
+#Reading previously stored rc_model file ( /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L07_route.enc.dat/libs/misc/rc_model.bin ) ...
+#found CAPMODEL /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045_tech/qrc/qx/gpdk045.tch
+#found RESMODEL /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045_tech/qrc/qx/gpdk045.tch 25.000000 
+#number model r/c [1,1] [11,792] read
+#0 rcmodel(s) requires rebuild
+#Build RC corners: cpu time = 00:00:00, elapsed time = 00:00:00, memory = 2244.07 (MB), peak = 2255.55 (MB)
+#Finish check_net_pin_list step Enter extract
+#Start init net ripin tree building
+#Finish init net ripin tree building
+#Cpu time = 00:00:00
+#Elapsed time = 00:00:00
+#Increased memory = 0.00 (MB)
+#Total memory = 2244.07 (MB)
+#Peak memory = 2255.55 (MB)
+#begin processing metal fill model file
+#end processing metal fill model file
+#Length limit = 200 pitches
+#opt mode = 2
+#Finish check_net_pin_list step Fix net pin list
+#Start generate extraction boxes.
+#
+#Extract using 30 x 30 Hboxes
+#3x3 initial hboxes
+#Use area based hbox pruning.
+#0/0 hboxes pruned.
+#Complete generating extraction boxes.
+#Extract 4 hboxes with single thread on machine with  Core_i5 2.60GHz 24576KB Cache 20CPU...
+#Process 0 special clock nets for rc extraction
+#Total 4278 nets were built. 6 nodes added to break long wires. 0 net(s) have incomplete routes.
+#Run Statistics for Extraction:
+#   Cpu time = 00:00:01, elapsed time = 00:00:01 .
+#   Increased memory =    51.02 (MB), total memory =  2295.86 (MB), peak memory =  2295.86 (MB)
+#Register nets and terms for rcdb /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/innovus_temp_40383_2ee9c64c-cacf-4035-ac78-5b1942f786b6_rock8_aluno_2hyg5Q/nr40383_4UYlB2.rcdb.d
+#Finish registering nets and terms for rcdb.
+#Simplify RC tree: cpu time = 00:00:00, elapsed time = 00:00:00, memory = 2281.20 (MB), peak = 2296.03 (MB)
+#RC Statistics: 22690 Res, 11706 Ground Cap, 772 XCap (Edge to Edge)
+#RC V/H edge ratio: 0.32, Avg V/H Edge Length: 2222.18 (10625), Avg L-Edge Length: 7556.24 (6627)
+#Nets and terms are pre-registered for rcdb /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/innovus_temp_40383_2ee9c64c-cacf-4035-ac78-5b1942f786b6_rock8_aluno_2hyg5Q/nr40383_4UYlB2.rcdb.d.
+#Start writing RC data.
+#Finish writing RC data
+#Finish writing rcdb with 27033 nodes, 22755 edges, and 1578 xcaps
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 2278.05 (MB), peak = 2296.03 (MB)
+Restoring parasitic data from file '/home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/innovus_temp_40383_2ee9c64c-cacf-4035-ac78-5b1942f786b6_rock8_aluno_2hyg5Q/nr40383_4UYlB2.rcdb.d' ...
+Reading RCDB with compressed RC data.
+Reading RCDB with compressed RC data.
+Begin read_parasitics... (cpu: 0:00:00.0 real: 0:00:00.0 mem: 2478.906M)
+Following multi-corner parasitics specified:
+	/home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/innovus_temp_40383_2ee9c64c-cacf-4035-ac78-5b1942f786b6_rock8_aluno_2hyg5Q/nr40383_4UYlB2.rcdb.d (rcdb)
+Reading RCDB with compressed RC data.
+		Cell rsa_apb has rcdb /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/innovus_temp_40383_2ee9c64c-cacf-4035-ac78-5b1942f786b6_rock8_aluno_2hyg5Q/nr40383_4UYlB2.rcdb.d specified
+Cell rsa_apb, hinst 
+Reading RCDB with compressed RC data.
+Done read_parasitics... (cpu: 0:00:00.0 real: 0:00:00.0 mem: 2478.906M)
+#
+#Restore RCDB.
+#
+#Complete tQuantus RC extraction.
+#Cpu time = 00:00:01
+#Elapsed time = 00:00:01
+#Increased memory = 56.00 (MB)
+#Total memory = 2279.05 (MB)
+#Peak memory = 2296.03 (MB)
+#
+#6 inserted nodes are removed
+#Restored 0 tie nets, 0 tie snets, 0 partial nets
+#Start Inst Signature in MT(0)
+#Start Net Signature in MT(31499879)
+#Calculate SNet Signature in MT (94161594)
+#Run time and memory report for RC extraction:
+#RC extraction running on  Core_i5 2.60GHz 24576KB Cache 20CPU.
+#Run Statistics for snet signature:
+#   Cpu time = 00:00:00, elapsed time = 00:00:00 .
+#   Increased memory =     0.00 (MB), total memory =  2247.92 (MB), peak memory =  2296.03 (MB)
+#Run Statistics for Net Final Signature:
+#   Cpu time = 00:00:00, elapsed time = 00:00:00 .
+#   Increased memory =     0.00 (MB), total memory =  2247.92 (MB), peak memory =  2296.03 (MB)
+#Run Statistics for Net launch:
+#   Cpu time = 00:00:00, elapsed time = 00:00:00 .
+#   Increased memory =     0.06 (MB), total memory =  2247.92 (MB), peak memory =  2296.03 (MB)
+#Run Statistics for Net init_dbsNet_slist:
+#   Cpu time = 00:00:00, elapsed time = 00:00:00 .
+#   Increased memory =     0.00 (MB), total memory =  2247.86 (MB), peak memory =  2296.03 (MB)
+#Run Statistics for net signature:
+#   Cpu time = 00:00:00, elapsed time = 00:00:00 .
+#   Increased memory =     0.06 (MB), total memory =  2247.92 (MB), peak memory =  2296.03 (MB)
+#Run Statistics for inst signature:
+#   Cpu time = 00:00:00, elapsed time = 00:00:00 .
+#   Increased memory =    -0.58 (MB), total memory =  2247.86 (MB), peak memory =  2296.03 (MB)
+Starting delay calculation for Setup views
+AAE_INFO: opIsDesignInPostRouteState() is 1
+AAE_INFO: resetNetProps viewIdx 0 
+Starting SI iteration 1 using Infinite Timing Windows
+#################################################################################
+# Design Stage: PostRoute
+# Design Name: rsa_apb
+# Design Mode: 90nm
+# Analysis Mode: MMMC OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI On 
+#################################################################################
+AAE_INFO: 1 threads acquired from CTE.
+Start delay calculation (fullDC) (1 T). (MEM=2500.27)
+Reading RCDB with compressed RC data.
+Total number of fetched objects 4278
+AAE_INFO-618: Total number of nets in the design is 4284,  100.0 percent of the nets selected for SI analysis
+End delay calculation. (MEM=2934.27 CPU=0:00:00.3 REAL=0:00:01.0)
+End delay calculation (fullDC). (MEM=2934.27 CPU=0:00:00.4 REAL=0:00:01.0)
+Loading CTE timing window with TwFlowType 0...(CPU = 0:00:00.0, REAL = 0:00:00.0, MEM = 2926.3M)
+Add other clocks and setupCteToAAEClockMapping during iter 1
+Loading CTE timing window is completed (CPU = 0:00:00.0, REAL = 0:00:00.0, MEM = 2926.3M)
+Starting SI iteration 2
+Start delay calculation (fullDC) (1 T). (MEM=2934.67)
+Glitch Analysis: View AV1 -- Total Number of Nets Skipped = 0. 
+Glitch Analysis: View AV1 -- Total Number of Nets Analyzed = 4278. 
+Total number of fetched objects 4278
+AAE_INFO-618: Total number of nets in the design is 4284,  0.8 percent of the nets selected for SI analysis
+End delay calculation. (MEM=2953.75 CPU=0:00:00.0 REAL=0:00:00.0)
+End delay calculation (fullDC). (MEM=2953.75 CPU=0:00:00.0 REAL=0:00:00.0)
+*** Done Building Timing Graph (cpu=0:00:00.9 real=0:00:01.0 totSessionCpu=0:00:27.0 mem=2953.7M)
+** INFO: Initializing Glitch Interface
+** INFO: Initializing Glitch Interface
+
+------------------------------------------------------------------
+          timeDesign Summary
+------------------------------------------------------------------
+
+Setup views included:
+ AV1 
+
++--------------------+---------+---------+---------+
+|     Setup mode     |   all   | reg2reg | default |
++--------------------+---------+---------+---------+
+|           WNS (ns):|  0.439  |  3.735  |  0.439  |
+|           TNS (ns):|  0.000  |  0.000  |  0.000  |
+|    Violating Paths:|    0    |    0    |    0    |
+|          All Paths:|  2300   |  1414   |  1022   |
++--------------------+---------+---------+---------+
+
++----------------+-------------------------------+------------------+
+|                |              Real             |       Total      |
+|    DRVs        +------------------+------------+------------------|
+|                |  Nr nets(terms)  | Worst Vio  |  Nr nets(terms)  |
++----------------+------------------+------------+------------------+
+|   max_cap      |      0 (0)       |   0.000    |      0 (0)       |
+|   max_tran     |     46 (46)      |   -0.720   |     46 (46)      |
+|   max_fanout   |      0 (0)       |     0      |      0 (0)       |
+|   max_length   |      0 (0)       |     0      |      0 (0)       |
++----------------+------------------+------------+------------------+
+
+Density: 81.292%
+------------------------------------------------------------------
+Reported timing to dir rpt/L13_72/1_original
+Total CPU time: 3.1 sec
+Total Real time: 3.0 sec
+Total Memory Usage: 3127.089844 Mbytes
+Reset AAE Options
+*** timeDesign #1 [finish] () : cpu/real = 0:00:03.1/0:00:03.2 (1.0), totSession cpu/real = 0:00:27.3/0:02:39.9 (0.2), mem = 3127.1M
+<CMD> update_constraint_mode -name Functional -sdc_files ../constraints/${DESIGN}_functional_apertado.sdc
+Reading timing constraints file '../constraints/rsa_apb_functional_apertado.sdc' ...
+Current (total cpu=0:00:27.6, real=0:02:41, peak res=2525.3M, current mem=2353.7M)
+INFO (CTE): Constraints read successfully.
+Ending "Constraint file reading stats" (total cpu=0:00:00.0, real=0:00:00.0, peak res=2365.0M, current mem=2365.0M)
+Current (total cpu=0:00:27.6, real=0:02:41, peak res=2525.3M, current mem=2365.0M)
+Reading timing constraints file '/home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/innovus_temp_40383_2ee9c64c-cacf-4035-ac78-5b1942f786b6_rock8_aluno_2hyg5Q/.mmmcrnj1T7/modes/Redu_clock/Redu_clock.sdc' ...
+Current (total cpu=0:00:27.6, real=0:02:41, peak res=2525.3M, current mem=2365.0M)
+rsa_apb
+INFO (CTE): Constraints read successfully.
+Ending "Constraint file reading stats" (total cpu=0:00:00.0, real=0:00:00.0, peak res=2365.2M, current mem=2365.2M)
+Current (total cpu=0:00:27.6, real=0:02:41, peak res=2525.3M, current mem=2365.2M)
+Reading latency file '/home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L07_route.enc.dat/mmmc/views/AV1/latency.sdc.gz' ...
+Reading latency file '/home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L07_route.enc.dat/mmmc/views/AV2/latency.sdc.gz' ...
+Reading latency file '/home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/innovus_temp_40383_2ee9c64c-cacf-4035-ac78-5b1942f786b6_rock8_aluno_2hyg5Q/.mmmcrnj1T7/views/AV3/latency.sdc' ...
+Reading latency file '/home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/innovus_temp_40383_2ee9c64c-cacf-4035-ac78-5b1942f786b6_rock8_aluno_2hyg5Q/.mmmcrnj1T7/views/AV4/latency.sdc' ...
+<CMD> set_interactive_constraint_modes Functional
+<CMD> set_propagated_clock [all_clocks]
+<CMD> set_interactive_constraint_modes {}
+<CMD> timeDesign -postRoute -outDir rpt/L13_72/2_apertado
+*** timeDesign #2 [begin] () : totSession cpu/real = 0:00:27.6/0:02:40.2 (0.2), mem = 3151.5M
+ Reset EOS DB
+Ignoring AAE DB Resetting ...
+#Start Inst Signature in MT(0)
+#Start Net Signature in MT(31499879)
+#Calculate SNet Signature in MT (94161594)
+#Run time and memory report for RC extraction:
+#RC extraction running on  Core_i5 2.60GHz 24576KB Cache 20CPU.
+#Run Statistics for snet signature:
+#   Cpu time = 00:00:00, elapsed time = 00:00:00 .
+#   Increased memory =     0.05 (MB), total memory =  2363.00 (MB), peak memory =  2525.31 (MB)
+#Run Statistics for Net Final Signature:
+#   Cpu time = 00:00:00, elapsed time = 00:00:00 .
+#   Increased memory =     0.00 (MB), total memory =  2362.95 (MB), peak memory =  2525.31 (MB)
+#Run Statistics for Net launch:
+#   Cpu time = 00:00:00, elapsed time = 00:00:00 .
+#   Increased memory =     0.27 (MB), total memory =  2362.95 (MB), peak memory =  2525.31 (MB)
+#Run Statistics for Net init_dbsNet_slist:
+#   Cpu time = 00:00:00, elapsed time = 00:00:00 .
+#   Increased memory =     0.00 (MB), total memory =  2362.68 (MB), peak memory =  2525.31 (MB)
+#Run Statistics for net signature:
+#   Cpu time = 00:00:00, elapsed time = 00:00:00 .
+#   Increased memory =     0.27 (MB), total memory =  2362.95 (MB), peak memory =  2525.31 (MB)
+#Run Statistics for inst signature:
+#   Cpu time = 00:00:00, elapsed time = 00:00:00 .
+#   Increased memory =    -2.00 (MB), total memory =  2362.68 (MB), peak memory =  2525.31 (MB)
+The design is extracted. Skipping TQuantus.
+Starting delay calculation for Setup views
+AAE_INFO: opIsDesignInPostRouteState() is 1
+AAE_INFO: resetNetProps viewIdx 0 
+Starting SI iteration 1 using Infinite Timing Windows
+#################################################################################
+# Design Stage: PostRoute
+# Design Name: rsa_apb
+# Design Mode: 90nm
+# Analysis Mode: MMMC OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI On 
+#################################################################################
+AAE_INFO: 1 threads acquired from CTE.
+Start delay calculation (fullDC) (1 T). (MEM=3118.69)
+Reading RCDB with compressed RC data.
+Total number of fetched objects 4278
+AAE_INFO-618: Total number of nets in the design is 4284,  100.0 percent of the nets selected for SI analysis
+End delay calculation. (MEM=3102.69 CPU=0:00:00.3 REAL=0:00:00.0)
+End delay calculation (fullDC). (MEM=3102.69 CPU=0:00:00.3 REAL=0:00:00.0)
+Loading CTE timing window with TwFlowType 0...(CPU = 0:00:00.0, REAL = 0:00:00.0, MEM = 3102.7M)
+Add other clocks and setupCteToAAEClockMapping during iter 1
+Loading CTE timing window is completed (CPU = 0:00:00.0, REAL = 0:00:00.0, MEM = 3102.7M)
+Starting SI iteration 2
+Start delay calculation (fullDC) (1 T). (MEM=3111.09)
+Glitch Analysis: View AV1 -- Total Number of Nets Skipped = 0. 
+Glitch Analysis: View AV1 -- Total Number of Nets Analyzed = 4278. 
+Total number of fetched objects 4278
+AAE_INFO-618: Total number of nets in the design is 4284,  1.6 percent of the nets selected for SI analysis
+End delay calculation. (MEM=3111.09 CPU=0:00:00.0 REAL=0:00:00.0)
+End delay calculation (fullDC). (MEM=3111.09 CPU=0:00:00.0 REAL=0:00:00.0)
+*** Done Building Timing Graph (cpu=0:00:00.8 real=0:00:01.0 totSessionCpu=0:00:28.5 mem=3111.1M)
+** INFO: Initializing Glitch Interface
+** INFO: Initializing Glitch Interface
+
+------------------------------------------------------------------
+          timeDesign Summary
+------------------------------------------------------------------
+
+Setup views included:
+ AV1 
+
++--------------------+---------+---------+---------+
+|     Setup mode     |   all   | reg2reg | default |
++--------------------+---------+---------+---------+
+|           WNS (ns):| -0.390  |  0.935  | -0.390  |
+|           TNS (ns):| -9.204  |  0.000  | -9.204  |
+|    Violating Paths:|   32    |    0    |   32    |
+|          All Paths:|  2300   |  1414   |  1022   |
++--------------------+---------+---------+---------+
+
++----------------+-------------------------------+------------------+
+|                |              Real             |       Total      |
+|    DRVs        +------------------+------------+------------------|
+|                |  Nr nets(terms)  | Worst Vio  |  Nr nets(terms)  |
++----------------+------------------+------------+------------------+
+|   max_cap      |      0 (0)       |   0.000    |      0 (0)       |
+|   max_tran     |     46 (46)      |   -0.720   |     46 (46)      |
+|   max_fanout   |      0 (0)       |     0      |      0 (0)       |
+|   max_length   |      0 (0)       |     0      |      0 (0)       |
++----------------+------------------+------------+------------------+
+
+Density: 81.292%
+------------------------------------------------------------------
+Reported timing to dir rpt/L13_72/2_apertado
+Total CPU time: 1.11 sec
+Total Real time: 1.0 sec
+Total Memory Usage: 3146.167969 Mbytes
+Reset AAE Options
+*** timeDesign #2 [finish] () : cpu/real = 0:00:01.1/0:00:01.2 (0.9), totSession cpu/real = 0:00:28.8/0:02:41.4 (0.2), mem = 3146.2M
+<CMD> optDesign -postRoute -setup -hold -outDir rpt/L13_72/3_optDesign
+**optDesign ... cpu = 0:00:00, real = 0:00:00, mem = 2413.5M, totSessionCpu=0:00:29 **
+*** optDesign #1 [begin] () : totSession cpu/real = 0:00:28.8/0:02:41.5 (0.2), mem = 3146.2M
+GigaOpt running with 1 threads.
+*** InitOpt #1 [begin] (optDesign #1) : totSession cpu/real = 0:00:28.8/0:02:41.5 (0.2), mem = 3146.2M
+**INFO: User settings:
+setNanoRouteMode -route_detail_antenna_factor                                             1
+setNanoRouteMode -route_detail_post_route_spread_wire                                     auto
+setNanoRouteMode -drouteStartIteration                                                    0
+setNanoRouteMode -route_detail_use_lef_pin_taper_rule                                     true
+setNanoRouteMode -extract_design_signature                                                156345938
+setNanoRouteMode -extract_rc_model_file                                                   /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L07_route.enc.dat/libs/misc/rc_model.bin
+setNanoRouteMode -route_extract_third_party_compatible                                    false
+setNanoRouteMode -route_global_exp_timing_driven_std_delay                                41.7
+setNanoRouteMode -route_global_exp_timing_driven_use_tif_timing_engine_for_import_design  false
+setNanoRouteMode -route_exp_design_mode_bottom_routing_layer                              1
+setNanoRouteMode -route_exp_design_mode_top_routing_layer                                 4
+setNanoRouteMode -route_with_si_post_route_fix                                            false
+setNanoRouteMode -timingEngine                                                            .timing_file_1316826.tif.gz
+setDesignMode -bottomRoutingLayer                                                         1
+setDesignMode -topRoutingLayer                                                            4
+setExtractRCMode -coupled                                                                 true
+setExtractRCMode -coupling_c_th                                                           3
+setExtractRCMode -effortLevel                                                             medium
+setExtractRCMode -engine                                                                  postRoute
+setExtractRCMode -relative_c_th                                                           0.03
+setExtractRCMode -total_c_th                                                              5
+setUsefulSkewMode -opt_skew_eco_route                                                     false
+setDelayCalMode -enable_high_fanout                                                       true
+setDelayCalMode -eng_enablePrePlacedFlow                                                  false
+setDelayCalMode -engine                                                                   aae
+setDelayCalMode -ignoreNetLoad                                                            false
+setDelayCalMode -SIAware                                                                  true
+setDelayCalMode -socv_accuracy_mode                                                       low
+setOptMode -opt_view_pruning_hold_views_active_list                                       { AV1 AV2 AV3 AV4 }
+setOptMode -opt_view_pruning_setup_views_active_list                                      { AV1 AV2 AV3 AV4 }
+setOptMode -opt_view_pruning_hold_views_persistent_list                                   { AV4 AV3}
+setOptMode -opt_view_pruning_setup_views_persistent_list                                  { AV1}
+setOptMode -opt_view_pruning_tdgr_setup_views_persistent_list                             { AV1}
+setOptMode -opt_view_pruning_hold_target_slack_auto_flow                                  0
+setOptMode -opt_delete_insts                                                              true
+setOptMode -opt_drv_margin                                                                0
+setOptMode -opt_drv                                                                       true
+setOptMode -opt_resize_flip_flops                                                         true
+setOptMode -opt_preserve_all_sequential                                                   false
+setOptMode -opt_setup_target_slack                                                        0
+setSIMode -separate_delta_delay_on_data                                                   true
+setPlaceMode -macroPlaceMode                                                              0
+setAnalysisMode -analysisType                                                             onChipVariation
+setAnalysisMode -checkType                                                                setup
+setAnalysisMode -clkSrcPath                                                               true
+setAnalysisMode -clockPropagation                                                         sdcControl
+setAnalysisMode -skew                                                                     true
+setAnalysisMode -usefulSkew                                                               true
+setAnalysisMode -virtualIPO                                                               false
+
+**INFO: setDesignMode -flowEffort standard -> setting 'setOptMode -allEndPoints true' for the duration of this command.
+Disable merging buffers from different footprints for postRoute code for non-MSV designs
+Need call spDPlaceInit before registerPrioInstLoc.
+RODC: v2.9s
+**WARN: (IMPOPT-7320):	Glitch fixing has been disabled since glitch reporting is disabled. Glitch reporting can be enabled using command setSIMode -enable_glitch_report true
+Info: Using Genus executable '/home/cadence/DDI221/bin/genus'.
+      Genus workers will not check out additional licenses.
+**optDesign ... cpu = 0:00:00, real = 0:00:06, mem = 2423.2M, totSessionCpu=0:00:29 **
+Existing Dirty Nets : 0
+New Signature Flow (optDesignCheckOptions) ....
+#Taking db snapshot
+#Taking db snapshot ... done
+Begin checking placement ... (start mem=3146.2M, init mem=3146.2M)
+*info: Placed = 4173           (Fixed = 34)
+*info: Unplaced = 0           
+Placement Density:81.29%(12490/15365)
+Placement Density (including fixed std cells):81.29%(12490/15365)
+Finished checkPlace (total: cpu=0:00:00.0, real=0:00:00.0; vio checks: cpu=0:00:00.0, real=0:00:00.0; mem=3146.2M)
+#optDebug: { P: 90 W: 9201 FE: standard PE: none LDR: 1}
+ Initial DC engine is -> aae
+ 
+ AAE-Opt:: Current number of nets in RC Memory -> 100 K
+ 
+ 
+ AAE-Opt:: New number of nets in RC Memory -> 100 K
+ 
+Reset EOS DB
+Ignoring AAE DB Resetting ...
+ Set Options for AAE Based Opt flow 
+*** optDesign -postRoute ***
+DRC Margin: user margin 0.0; extra margin 0
+Setup Target Slack: user slack 0
+Hold Target Slack: user slack 0
+Multi-VT timing optimization disabled based on library information.
+*** InitOpt #1 [finish] (optDesign #1) : cpu/real = 0:00:00.6/0:00:06.6 (0.1), totSession cpu/real = 0:00:29.3/0:02:48.0 (0.2), mem = 3146.2M
+** INFO : this run is activating 'postRoute' automaton
+**INFO: flowCheckPoint #1 InitialSummary
+#Start Inst Signature in MT(0)
+#Start Net Signature in MT(31499879)
+#Calculate SNet Signature in MT (94161594)
+#Run time and memory report for RC extraction:
+#RC extraction running on  Core_i5 2.60GHz 24576KB Cache 20CPU.
+#Run Statistics for snet signature:
+#   Cpu time = 00:00:00, elapsed time = 00:00:00 .
+#   Increased memory =     0.05 (MB), total memory =  2422.88 (MB), peak memory =  2525.31 (MB)
+#Run Statistics for Net Final Signature:
+#   Cpu time = 00:00:00, elapsed time = 00:00:00 .
+#   Increased memory =     0.00 (MB), total memory =  2422.83 (MB), peak memory =  2525.31 (MB)
+#Run Statistics for Net launch:
+#   Cpu time = 00:00:00, elapsed time = 00:00:00 .
+#   Increased memory =     0.25 (MB), total memory =  2422.83 (MB), peak memory =  2525.31 (MB)
+#Run Statistics for Net init_dbsNet_slist:
+#   Cpu time = 00:00:00, elapsed time = 00:00:00 .
+#   Increased memory =     0.00 (MB), total memory =  2422.57 (MB), peak memory =  2525.31 (MB)
+#Run Statistics for net signature:
+#   Cpu time = 00:00:00, elapsed time = 00:00:00 .
+#   Increased memory =     0.25 (MB), total memory =  2422.83 (MB), peak memory =  2525.31 (MB)
+#Run Statistics for inst signature:
+#   Cpu time = 00:00:00, elapsed time = 00:00:00 .
+#   Increased memory =    -7.10 (MB), total memory =  2422.57 (MB), peak memory =  2525.31 (MB)
+The design is extracted. Skipping TQuantus.
+Reading RCDB with compressed RC data.
+** INFO: Initializing Glitch Interface
+** INFO: Initializing Glitch Cache
+*** Enable all active views. ***
+
+Optimization is working on the following views:
+  Setup views: AV1 
+  Hold  views:  AV4 AV3
+*** BuildHoldData #1 [begin] (optDesign #1) : totSession cpu/real = 0:00:29.4/0:02:48.1 (0.2), mem = 3162.2M
+Saving timing graph ...
+Done save timing graph
+**INFO: Starting Blocking QThread with 1 CPU
+   ____________________________________________________________________
+__/ message from Blocking QThread
+*** QThread HoldInit [begin] (BuildHoldData #1 / optDesign #1) : mem = 0.6M
+AAE_INFO: switching -siAware from true to false ...
+AAE_INFO: The setting is changed from true to false in setDelayCalMode -SIAware
+OPTC: user 20.0
+Starting delay calculation for Hold views
+AAE_INFO: opIsDesignInPostRouteState() is 1
+#################################################################################
+# Design Stage: PostRoute
+# Design Name: rsa_apb
+# Design Mode: 90nm
+# Analysis Mode: MMMC OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+AAE_INFO: 1 threads acquired from CTE.
+Start delay calculation (fullDC) (1 T). (MEM=10.3945)
+Glitch Analysis: View AV3 -- Total Number of Nets Skipped = 0. 
+Glitch Analysis: View AV3 -- Total Number of Nets Analyzed = 4278. 
+Total number of fetched objects 4278
+Glitch Analysis: View AV4 -- Total Number of Nets Skipped = 0. 
+Glitch Analysis: View AV4 -- Total Number of Nets Analyzed = 4278. 
+Total number of fetched objects 4278
+End delay calculation. (MEM=0 CPU=0:00:00.3 REAL=0:00:01.0)
+End delay calculation (fullDC). (MEM=0 CPU=0:00:00.4 REAL=0:00:01.0)
+*** Done Building Timing Graph (cpu=0:00:00.7 real=0:00:01.0 totSessionCpu=0:00:00.8 mem=0.0M)
+Done building cte hold timing graph (HoldAware) cpu=0:00:00.8 real=0:00:01.0 totSessionCpu=0:00:00.8 mem=0.0M ***
+*** QThread HoldInit [finish] (BuildHoldData #1 / optDesign #1) : cpu/real = 0:00:00.9/0:00:00.9 (1.0), mem = 0.0M
+
+_______________________________________________________________________
+Restoring Hold Target Slack: 0
+Restoring timing graph ...
+AAE_INFO: Resetting and re-constructing cache for AAE clocks ...
+Done restore timing graph
+
+Active setup views:
+ AV1
+  Dominating endpoints: 0
+  Dominating TNS: -0.000
+
+** INFO: Initializing Glitch Interface
+** INFO: Initializing Glitch Interface
+
+------------------------------------------------------------------
+     Initial SI Timing Summary
+------------------------------------------------------------------
+
+Setup views included:
+ AV1 
+
++--------------------+---------+---------+---------+
+|     Setup mode     |   all   | reg2reg | default |
++--------------------+---------+---------+---------+
+|           WNS (ns):| -0.390  |  0.935  | -0.390  |
+|           TNS (ns):| -9.204  |  0.000  | -9.204  |
+|    Violating Paths:|   32    |    0    |   32    |
+|          All Paths:|  2300   |  1414   |  1022   |
++--------------------+---------+---------+---------+
+
++----------------+-------------------------------+------------------+
+|                |              Real             |       Total      |
+|    DRVs        +------------------+------------+------------------|
+|                |  Nr nets(terms)  | Worst Vio  |  Nr nets(terms)  |
++----------------+------------------+------------+------------------+
+|   max_cap      |      0 (0)       |   0.000    |      0 (0)       |
+|   max_tran     |     46 (46)      |   -0.720   |     46 (46)      |
+|   max_fanout   |      0 (0)       |     0      |      0 (0)       |
+|   max_length   |      0 (0)       |     0      |      0 (0)       |
++----------------+------------------+------------+------------------+
+
+Density: 81.292%
+------------------------------------------------------------------
+*** BuildHoldData #1 [finish] (optDesign #1) : cpu/real = 0:00:01.0/0:00:01.9 (0.5), totSession cpu/real = 0:00:30.4/0:02:50.0 (0.2), mem = 3226.2M
+**optDesign ... cpu = 0:00:02, real = 0:00:08, mem = 2495.0M, totSessionCpu=0:00:30 **
+OPTC: m4 20.0 50.0 [ 360.0 20.0 50.0 ]
+OPTC: view 50.0:360.0 50.0:360.0 138.9:1000.0 138.9:1000.0 [ 0.0500 ]
+Setting latch borrow mode to budget during optimization.
+Info: Done creating the CCOpt slew target map.
+**INFO: flowCheckPoint #2 OptimizationPass1
+Glitch fixing enabled
+*** ClockDrv #1 [begin] (optDesign #1) : totSession cpu/real = 0:00:30.5/0:02:50.1 (0.2), mem = 3226.2M
+Running CCOpt-PRO on entire clock network
+Leaving CCOpt scope - Initializing power interface...
+Leaving CCOpt scope - Initializing power interface done. (took cpu=0:00:00.0 real=0:00:00.0)
+Net route status summary:
+  Clock:        35 (unrouted=0, trialRouted=0, noStatus=0, routed=35, fixed=0, [crossesIlmBoundary=0, tooFewTerms=0, (crossesIlmBoundary AND tooFewTerms=0)])
+  Non-clock:  4249 (unrouted=6, trialRouted=0, noStatus=0, routed=4243, fixed=0, [crossesIlmBoundary=0, tooFewTerms=6, (crossesIlmBoundary AND tooFewTerms=0)])
+-effortLevel medium                        # enums={low medium high signoff}, default=undefined, user setting
+Clock tree cells fixed by user: 0 out of 34 (0%)
+PRO...
+Relaxing adjacent_rows_legal and cell_density for the duration of PRO. To stop this set pro_respect_cell_density_and_adjacent_row_legal to true.
+Initializing clock structures...
+  Creating own balancer
+  Permitting the movement of (non-FIXED) datapath insts as required for sized/new clock tree insts
+  Initializing legalizer
+  Using cell based legalization.
+  Initializing placement interface...
+    Use check_library -place or consult logv if problems occur.
+    Leaving CCOpt scope - Initializing placement interface...
+    Leaving CCOpt scope - Initializing placement interface done. (took cpu=0:00:00.0 real=0:00:00.0)
+  Initializing placement interface done.
+  Leaving CCOpt scope - Cleaning up placement interface...
+  Leaving CCOpt scope - Cleaning up placement interface done. (took cpu=0:00:00.0 real=0:00:00.0)
+  Leaving CCOpt scope - Initializing placement interface...
+  Leaving CCOpt scope - Initializing placement interface done. (took cpu=0:00:00.0 real=0:00:00.0)
+  Reconstructing clock tree datastructures, skew aware...
+    Validating CTS configuration...
+    Checking module port directions...
+    Checking module port directions done. (took cpu=0:00:00.0 real=0:00:00.0)
+    Non-default CCOpt properties:
+      Public non-default CCOpt properties:
+        adjacent_rows_legal: true (default: false)
+        cell_density is set for at least one object
+        cell_halo_rows: 0 (default: 1)
+        cell_halo_sites: 0 (default: 4)
+        primary_delay_corner: Corner1 (default: )
+        route_type is set for at least one object
+        routing_top_min_fanout is set for at least one object
+        target_insertion_delay is set for at least one object
+        target_skew is set for at least one object
+        update_io_latency: 0 (default: true)
+      Private non-default CCOpt properties:
+        allow_non_fterm_identical_swaps: 0 (default: true)
+        clock_nets_detailed_routed: 1 (default: false)
+        force_design_routing_status: 1 (default: auto)
+        pro_enable_post_commit_delay_update: 1 (default: false)
+    Route type trimming info:
+      No route type modifications were made.
+    Library trimming buffers in power domain auto-default and half-corner Corner1:both.late removed 2 of 6 cells
+    Original list had 6 cells:
+    CLKBUFX4 BUFX4 CLKBUFX3 BUFX3 CLKBUFX2 BUFX2 
+    New trimmed list has 4 cells:
+    CLKBUFX4 CLKBUFX3 CLKBUFX2 BUFX2 
+    Library trimming inverters in power domain auto-default and half-corner Corner1:both.late removed 3 of 7 cells
+    Original list had 7 cells:
+    INVX3 CLKINVX3 INVX2 CLKINVX2 INVX1 CLKINVX1 INVXL 
+    New trimmed list has 4 cells:
+    INVX3 INVX2 INVX1 INVXL 
+    Clock tree balancer configuration for clock_tree PCLK:
+    Non-default CCOpt properties:
+      Public non-default CCOpt properties:
+        cell_density: 1 (default: 0.75)
+        route_type (leaf): default_route_type_leaf (default: default)
+        route_type (top): top_rule (default: default)
+        route_type (trunk): trunk_rule (default: default)
+        routing_top_min_fanout: 10000 (default: unset)
+      No private non-default CCOpt properties
+    For power domain auto-default:
+      Buffers:     {CLKBUFX4 CLKBUFX3 CLKBUFX2 BUFX2}
+      Inverters:   {INVX3 INVX2 INVX1 INVXL}
+      Clock gates (with test): TLATNTSCAX20 TLATNTSCAX16 TLATNTSCAX12 TLATNTSCAX8 TLATNTSCAX6 TLATNTSCAX4 TLATNTSCAX3 TLATNTSCAX2 
+      Clock gates   (no test): TLATNCAX20 TLATNCAX16 TLATNCAX12 TLATNCAX8 TLATNCAX6 TLATNCAX4 TLATNCAX3 TLATNCAX2 
+      Unblocked area available for placement of any clock cells in power_domain auto-default: 15365.376um^2
+    Top Routing info:
+      Route-type name: top_rule; Top/bottom preferred layer name: Metal4/Metal3; 
+      Non-default rule name: CTS_2W1S; Unshielded; Mask Constraint: 0; Source: route_type.
+    Trunk Routing info:
+      Route-type name: trunk_rule; Top/bottom preferred layer name: Metal4/Metal3; 
+      Non-default rule name: CTS_2W1S; Unshielded; Mask Constraint: 0; Source: route_type.
+    Leaf Routing info:
+      Route-type name: default_route_type_leaf; Top/bottom preferred layer name: Metal4/Metal3; 
+      Unshielded; Preferred extra space: 1; Mask Constraint: 0; Source: route_type.
+    For timing_corner Corner1:both, late and power domain auto-default:
+      Slew time target (leaf):    0.087ns
+      Slew time target (trunk):   0.087ns
+      Slew time target (top):     0.087ns
+      Buffer unit delay: 0.096ns
+      Buffer max distance: 54.507um
+    Fastest wire driving cells and distances:
+      For nets routed with trunk routing rules:
+        Buffer    : {lib_cell:CLKBUFX4, fastest_considered_half_corner=Corner1:both.late, optimalDrivingDistance=54.507um, saturatedSlew=0.067ns, speed=446.779um per ns, cellArea=43.921um^2 per 1000um}
+        Inverter  : {lib_cell:INVX3, fastest_considered_half_corner=Corner1:both.late, optimalDrivingDistance=35.556um, saturatedSlew=0.065ns, speed=560.379um per ns, cellArea=38.475um^2 per 1000um}
+        Clock gate (with test): {lib_cell:TLATNTSCAX20, fastest_considered_half_corner=Corner1:both.late, optimalDrivingDistance=218.333um, saturatedSlew=0.075ns, speed=659.616um per ns, cellArea=68.922um^2 per 1000um}
+        Clock gate   (no test): {lib_cell:TLATNCAX20, fastest_considered_half_corner=Corner1:both.late, optimalDrivingDistance=218.333um, saturatedSlew=0.075ns, speed=660.015um per ns, cellArea=62.657um^2 per 1000um}
+      For nets routed with top routing rules:
+        Buffer    : {lib_cell:CLKBUFX4, fastest_considered_half_corner=Corner1:both.late, optimalDrivingDistance=54.507um, saturatedSlew=0.067ns, speed=446.779um per ns, cellArea=43.921um^2 per 1000um}
+        Inverter  : {lib_cell:INVX3, fastest_considered_half_corner=Corner1:both.late, optimalDrivingDistance=35.556um, saturatedSlew=0.065ns, speed=560.379um per ns, cellArea=38.475um^2 per 1000um}
+        Clock gate (with test): {lib_cell:TLATNTSCAX20, fastest_considered_half_corner=Corner1:both.late, optimalDrivingDistance=218.333um, saturatedSlew=0.075ns, speed=659.616um per ns, cellArea=68.922um^2 per 1000um}
+        Clock gate   (no test): {lib_cell:TLATNCAX20, fastest_considered_half_corner=Corner1:both.late, optimalDrivingDistance=218.333um, saturatedSlew=0.075ns, speed=660.015um per ns, cellArea=62.657um^2 per 1000um}
+    
+    
+    Logic Sizing Table:
+    
+    ----------------------------------------------------------
+    Cell    Instance count    Source    Eligible library cells
+    ----------------------------------------------------------
+      (empty table)
+    ----------------------------------------------------------
+    
+    
+    Clock tree balancer configuration for skew_group PCLK/Functional:
+     Created from constraint modes: {[Functional]}
+      Sources:                     pin PCLK
+      Total number of sinks:       708
+      Delay constrained sinks:     708
+      Constrains:                  default
+      Non-leaf sinks:              0
+      Ignore pins:                 0
+     Timing corner Corner1:both.late:
+      Skew target:                 0.096ns
+    Clock tree balancer configuration for skew_group PCLK/Redu_clock:
+     Created from constraint modes: {[Redu_clock]}
+      Sources:                     pin PCLK
+      Total number of sinks:       708
+      Delay constrained sinks:     708
+      Constrains:                  default
+      Non-leaf sinks:              0
+      Ignore pins:                 0
+     Timing corner Corner1:both.late:
+      Skew target:                 0.096ns
+    Primary reporting skew groups are:
+    skew_group PCLK/Functional with 708 clock sinks
+    
+    
+    Constraint summary
+    ==================
+    
+    Transition constraints are active in the following delay corners:
+    
+    Corner1:both.late
+    
+    Cap constraints are active in the following delay corners:
+    
+    Corner1:both.late
+    
+    Transition constraint summary:
+    
+    ----------------------------------------------------------------------------------------
+    Delay corner                   Target (ns)    Num pins    Target source    Clock tree(s)
+    ----------------------------------------------------------------------------------------
+    Corner1:both.late (primary)         -            -              -                -
+                 -                    0.087         742       auto computed    all
+                 -                    0.087          36       auto computed    all
+    ----------------------------------------------------------------------------------------
+    
+    Capacitance constraint summary:
+    
+    ---------------------------------------------------------------------------------------------------
+    Delay corner                   Limit (pF)    Num nets    Target source                Clock tree(s)
+    ---------------------------------------------------------------------------------------------------
+    Corner1:both.late (primary)        -            -                    -                      -
+                 -                   0.250           1       library_or_sdc_constraint    all
+                 -                   0.450          34       library_or_sdc_constraint    all
+    ---------------------------------------------------------------------------------------------------
+    
+    
+    Clock DAG stats initial state:
+      cell counts      : b=34, i=0, icg=0, dcg=0, l=0, total=34
+      sink counts      : regular=708, enable_latch=0, load_capacitance=0, antenna=0, node_sink=0, total=708
+      misc counts      : r=1, pp=0, mci=0
+      cell areas       : b=81.054um^2, i=0.000um^2, icg=0.000um^2, dcg=0.000um^2, l=0.000um^2, total=81.054um^2
+      hp wire lengths  : top=0.000um, trunk=0.000um, leaf=1455.060um, total=1455.060um
+    Clock DAG library cell distribution initial state {count}:
+       Bufs: CLKBUFX4: 33 CLKBUFX3: 1 
+    No ideal or dont_touch nets found in the clock tree
+    No dont_touch hnets found in the clock tree
+    No dont_touch hpins found in the clock network.
+    Checking for illegal sizes of clock logic instances...
+    Checking for illegal sizes of clock logic instances done. (took cpu=0:00:00.0 real=0:00:00.0)
+    Validating CTS configuration done. (took cpu=0:00:00.3 real=0:00:00.3)
+    CCOpt configuration status: all checks passed.
+  Reconstructing clock tree datastructures, skew aware done.
+Initializing clock structures done.
+PRO...
+  PRO active optimizations:
+   - DRV fixing with sizing
+  
+  Detected clock skew data from CTS
+  ProEngine running partially connected to DB
+  Clock tree timing engine global stage delay update for Corner1:both.late...
+  Clock tree timing engine global stage delay update for Corner1:both.late done. (took cpu=0:00:00.0 real=0:00:00.0)
+  Clock DAG stats PRO initial state:
+    cell counts      : b=34, i=0, icg=0, dcg=0, l=0, total=34
+    sink counts      : regular=708, enable_latch=0, load_capacitance=0, antenna=0, node_sink=0, total=708
+    misc counts      : r=1, pp=0, mci=0
+    cell areas       : b=81.054um^2, i=0.000um^2, icg=0.000um^2, dcg=0.000um^2, l=0.000um^2, total=81.054um^2
+    cell capacitance : b=0.013pF, i=0.000pF, icg=0.000pF, dcg=0.000pF, l=0.000pF, total=0.013pF
+    sink capacitance : total=0.149pF, avg=0.000pF, sd=0.000pF, min=0.000pF, max=0.000pF
+    wire capacitance : top=0.000pF, trunk=0.035pF, leaf=0.207pF, total=0.242pF
+    wire lengths     : top=0.000um, trunk=466.615um, leaf=2846.420um, total=3313.035um
+    hp wire lengths  : top=0.000um, trunk=0.000um, leaf=1455.060um, total=1455.060um
+  Clock DAG net violations PRO initial state:
+    Remaining Transition : {count=7, worst=[0.008ns, 0.004ns, 0.003ns, 0.003ns, 0.002ns, 0.002ns, 0.001ns]} avg=0.003ns sd=0.002ns sum=0.023ns
+  Clock DAG primary half-corner transition distribution PRO initial state:
+    Trunk : target=0.087ns count=1 avg=0.005ns sd=0.000ns min=0.005ns max=0.005ns {1 <= 0.052ns, 0 <= 0.070ns, 0 <= 0.078ns, 0 <= 0.083ns, 0 <= 0.087ns}
+    Leaf  : target=0.087ns count=34 avg=0.083ns sd=0.005ns min=0.074ns max=0.095ns {0 <= 0.052ns, 0 <= 0.069ns, 5 <= 0.078ns, 11 <= 0.082ns, 11 <= 0.087ns} {5 <= 0.091ns, 2 <= 0.095ns, 0 <= 0.104ns, 0 <= 0.130ns, 0 > 0.130ns}
+  Clock DAG library cell distribution PRO initial state {count}:
+     Bufs: CLKBUFX4: 33 CLKBUFX3: 1 
+  Primary reporting skew groups PRO initial state:
+  Skew group summary PRO initial state:
+    skew_group PCLK/Functional: insertion delay [min=0.092, max=0.108, avg=0.102, sd=0.002, skn=-0.948, kur=4.597], skew [0.016 vs 0.096], 100% {0.092, 0.108} (wid=0.003 ws=0.002) (gid=0.106 gs=0.016)
+  Recomputing CTS skew targets...
+  Resolving skew group constraints...
+    Solving LP: 1 skew groups; 2 fragments, 2 fraglets and 3 vertices; 12 variables and 27 constraints; tolerance 1
+  Resolving skew group constraints done.
+  Recomputing CTS skew targets done. (took cpu=0:00:00.0 real=0:00:00.0)
+  PRO Fixing DRVs...
+    Fixing clock tree DRVs: ...Library trimming buffers in power domain auto-default and half-corner Corner1:both.late removed 0 of 4 cells
+    Original list had 4 cells:
+    CLKBUFX4 CLKBUFX3 BUFX2 CLKBUFX2 
+    Library trimming was not able to trim any cells:
+    CLKBUFX4 CLKBUFX3 BUFX2 CLKBUFX2 
+    20% ...40% ...60% ...80% ...100% 
+    CCOpt-PRO: considered: 35, tested: 35, violation detected: 7, violation ignored (due to small violation): 0, cannot run: 0, attempted: 7, unsuccessful: 0, sized: 0
+    
+    Statistics: Fix DRVs (cell sizing):
+    ===================================
+    
+    Cell changes by Net Type:
+    
+    -------------------------------------------------------------------------------------------------------------------
+    Net Type    Attempted            Upsized     Downsized    Swapped Same Size    Total Changed      Not Sized
+    -------------------------------------------------------------------------------------------------------------------
+    top                0                    0           0            0                    0                  0
+    trunk              0                    0           0            0                    0                  0
+    leaf               7 [100.0%]           0           0            0                    0 (0.0%)           7 (100.0%)
+    -------------------------------------------------------------------------------------------------------------------
+    Total              7 [100.0%]           0           0            0                    0 (0.0%)           7 (100.0%)
+    -------------------------------------------------------------------------------------------------------------------
+    
+    Upsized: 0, Downsized: 0, Sized but same area: 0, Unchanged: 7, Area change: 0.000um^2 (0.000%)
+    Max. move: 0.000um, Min. move: 0.000um, Avg. move: 0.000um
+    
+    Clock DAG stats after 'PRO Fixing DRVs':
+      cell counts      : b=34, i=0, icg=0, dcg=0, l=0, total=34
+      sink counts      : regular=708, enable_latch=0, load_capacitance=0, antenna=0, node_sink=0, total=708
+      misc counts      : r=1, pp=0, mci=0
+      cell areas       : b=81.054um^2, i=0.000um^2, icg=0.000um^2, dcg=0.000um^2, l=0.000um^2, total=81.054um^2
+      cell capacitance : b=0.013pF, i=0.000pF, icg=0.000pF, dcg=0.000pF, l=0.000pF, total=0.013pF
+      sink capacitance : total=0.149pF, avg=0.000pF, sd=0.000pF, min=0.000pF, max=0.000pF
+      wire capacitance : top=0.000pF, trunk=0.035pF, leaf=0.207pF, total=0.242pF
+      wire lengths     : top=0.000um, trunk=466.615um, leaf=2846.420um, total=3313.035um
+      hp wire lengths  : top=0.000um, trunk=0.000um, leaf=1455.060um, total=1455.060um
+    Clock DAG net violations after 'PRO Fixing DRVs':
+      Remaining Transition : {count=7, worst=[0.008ns, 0.004ns, 0.003ns, 0.003ns, 0.002ns, 0.002ns, 0.001ns]} avg=0.003ns sd=0.002ns sum=0.023ns
+    Clock DAG primary half-corner transition distribution after 'PRO Fixing DRVs':
+      Trunk : target=0.087ns count=1 avg=0.005ns sd=0.000ns min=0.005ns max=0.005ns {1 <= 0.052ns, 0 <= 0.070ns, 0 <= 0.078ns, 0 <= 0.083ns, 0 <= 0.087ns}
+      Leaf  : target=0.087ns count=34 avg=0.083ns sd=0.005ns min=0.074ns max=0.095ns {0 <= 0.052ns, 0 <= 0.069ns, 5 <= 0.078ns, 11 <= 0.082ns, 11 <= 0.087ns} {5 <= 0.091ns, 2 <= 0.095ns, 0 <= 0.104ns, 0 <= 0.130ns, 0 > 0.130ns}
+    Clock DAG library cell distribution after 'PRO Fixing DRVs' {count}:
+       Bufs: CLKBUFX4: 33 CLKBUFX3: 1 
+    Primary reporting skew groups after 'PRO Fixing DRVs':
+    Skew group summary after 'PRO Fixing DRVs':
+      skew_group PCLK/Functional: insertion delay [min=0.092, max=0.108], skew [0.016 vs 0.096]
+    Legalizer API calls during this step: 7 succeeded with high effort: 7 succeeded with medium effort: 0 succeeded with low effort: 0 succeeded with basic effort: 0 succeeded with basic unbounded effort: 0
+  PRO Fixing DRVs done. (took cpu=0:00:00.0 real=0:00:00.0)
+  Reconnecting optimized routes...
+  Reconnecting optimized routes done. (took cpu=0:00:00.0 real=0:00:00.0)
+  Clock tree timing engine global stage delay update for Corner1:both.late...
+  Clock tree timing engine global stage delay update for Corner1:both.late done. (took cpu=0:00:00.0 real=0:00:00.0)
+  Clock DAG stats PRO final:
+    cell counts      : b=34, i=0, icg=0, dcg=0, l=0, total=34
+    sink counts      : regular=708, enable_latch=0, load_capacitance=0, antenna=0, node_sink=0, total=708
+    misc counts      : r=1, pp=0, mci=0
+    cell areas       : b=81.054um^2, i=0.000um^2, icg=0.000um^2, dcg=0.000um^2, l=0.000um^2, total=81.054um^2
+    cell capacitance : b=0.013pF, i=0.000pF, icg=0.000pF, dcg=0.000pF, l=0.000pF, total=0.013pF
+    sink capacitance : total=0.149pF, avg=0.000pF, sd=0.000pF, min=0.000pF, max=0.000pF
+    wire capacitance : top=0.000pF, trunk=0.035pF, leaf=0.207pF, total=0.242pF
+    wire lengths     : top=0.000um, trunk=466.615um, leaf=2846.420um, total=3313.035um
+    hp wire lengths  : top=0.000um, trunk=0.000um, leaf=1455.060um, total=1455.060um
+  Clock DAG net violations PRO final:
+    Remaining Transition : {count=7, worst=[0.008ns, 0.004ns, 0.003ns, 0.003ns, 0.002ns, 0.002ns, 0.001ns]} avg=0.003ns sd=0.002ns sum=0.023ns
+  Clock DAG primary half-corner transition distribution PRO final:
+    Trunk : target=0.087ns count=1 avg=0.005ns sd=0.000ns min=0.005ns max=0.005ns {1 <= 0.052ns, 0 <= 0.070ns, 0 <= 0.078ns, 0 <= 0.083ns, 0 <= 0.087ns}
+    Leaf  : target=0.087ns count=34 avg=0.083ns sd=0.005ns min=0.074ns max=0.095ns {0 <= 0.052ns, 0 <= 0.069ns, 5 <= 0.078ns, 11 <= 0.082ns, 11 <= 0.087ns} {5 <= 0.091ns, 2 <= 0.095ns, 0 <= 0.104ns, 0 <= 0.130ns, 0 > 0.130ns}
+  Clock DAG library cell distribution PRO final {count}:
+     Bufs: CLKBUFX4: 33 CLKBUFX3: 1 
+  Primary reporting skew groups PRO final:
+  Skew group summary PRO final:
+    skew_group PCLK/Functional: insertion delay [min=0.092, max=0.108, avg=0.102, sd=0.002, skn=-0.948, kur=4.597], skew [0.016 vs 0.096], 100% {0.092, 0.108} (wid=0.003 ws=0.002) (gid=0.106 gs=0.016)
+PRO done.
+Net route status summary:
+  Clock:        35 (unrouted=0, trialRouted=0, noStatus=0, routed=35, fixed=0, [crossesIlmBoundary=0, tooFewTerms=0, (crossesIlmBoundary AND tooFewTerms=0)])
+  Non-clock:  4249 (unrouted=6, trialRouted=0, noStatus=0, routed=4243, fixed=0, [crossesIlmBoundary=0, tooFewTerms=6, (crossesIlmBoundary AND tooFewTerms=0)])
+Updating delays...
+Updating delays done.
+PRO done. (took cpu=0:00:00.4 real=0:00:00.4)
+Leaving CCOpt scope - Cleaning up placement interface...
+Leaving CCOpt scope - Cleaning up placement interface done. (took cpu=0:00:00.0 real=0:00:00.0)
+*** ClockDrv #1 [finish] (optDesign #1) : cpu/real = 0:00:00.5/0:00:00.5 (1.0), totSession cpu/real = 0:00:31.0/0:02:50.6 (0.2), mem = 3308.5M
+**INFO: Start fixing DRV (Mem = 3308.52M) ...
+Begin: GigaOpt DRV Optimization
+Glitch fixing enabled
+*** DrvOpt #1 [begin] (optDesign #1) : totSession cpu/real = 0:00:31.0/0:02:50.6 (0.2), mem = 3308.5M
+Info: 35 clock nets excluded from IPO operation.
+**INFO: Extra DRV scale -- maxTran 0.97 maxCap 0.97 (high fanout net > 10: maxTran 0.97 maxCap 0.97) for over fixing
+DRV pessimism of 2.00% is used for tran, 2.00% for cap, 2.00% for fanout, on top of margin 0.00%
+** INFO: Initializing Glitch Interface
++---------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+|        max-tran       |        max-cap        |  max-fanout |  max-length |    glitch   |       setup       |        |        |        |       |          |         |
++---------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| nets | terms|  wViol  | nets | terms|  wViol  | nets | terms| nets | terms| nets | terms|   WNS   |   TNS   |  #Buf  |  #Inv  | #Resize|Density|   Real   |   Mem   |
++---------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+|    46|    46|    -0.73|     0|     0|     0.00|     0|     0|     0|     0|     0|     0|    -0.39|    -9.20|       0|       0|       0| 81.29%|          |         |
+|    46|    46|    -0.72|     0|     0|     0.00|     0|     0|     0|     0|     0|     0|    -0.39|    -9.20|       0|       0|       0| 81.29%| 0:00:00.0|  3308.5M|
++---------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+
+
+=======================================================================
+                Reasons for remaining drv violations
+=======================================================================
+*info: Total 46 net(s) have violations which can't be fixed by DRV optimization.
+
+SingleBuffering failure reasons
+------------------------------------------------
+*info:     1 net(s): Could not be fixed because of the buffering solution introduces DRV degradation.
+
+
+*** Finish DRV Fixing (cpu=0:00:00.1 real=0:00:00.0 mem=3308.5M) ***
+
+*** DrvOpt #1 [finish] (optDesign #1) : cpu/real = 0:00:00.9/0:00:00.9 (1.0), totSession cpu/real = 0:00:31.9/0:02:51.5 (0.2), mem = 3308.5M
+drv optimizer changes nothing and skips refinePlace
+End: GigaOpt DRV Optimization
+**optDesign ... cpu = 0:00:03, real = 0:00:10, mem = 2568.5M, totSessionCpu=0:00:32 **
+*info:
+**INFO: Completed fixing DRV (CPU Time = 0:00:01, Mem = 3308.52M).
+** INFO: Initializing Glitch Interface
+
+------------------------------------------------------------------
+     SI Timing Summary (cpu=0.01min real=0.02min mem=3308.5M)
+------------------------------------------------------------------
+
+Setup views included:
+ AV1 
+
++--------------------+---------+---------+---------+
+|     Setup mode     |   all   | reg2reg | default |
++--------------------+---------+---------+---------+
+|           WNS (ns):| -0.390  |  0.935  | -0.390  |
+|           TNS (ns):| -9.197  |  0.000  | -9.197  |
+|    Violating Paths:|   32    |    0    |   32    |
+|          All Paths:|  2300   |  1414   |  1022   |
++--------------------+---------+---------+---------+
+
++----------------+-------------------------------+------------------+
+|                |              Real             |       Total      |
+|    DRVs        +------------------+------------+------------------|
+|                |  Nr nets(terms)  | Worst Vio  |  Nr nets(terms)  |
++----------------+------------------+------------+------------------+
+|   max_cap      |      0 (0)       |   0.000    |      0 (0)       |
+|   max_tran     |     46 (46)      |   -0.720   |     46 (46)      |
+|   max_fanout   |      0 (0)       |     0      |      0 (0)       |
+|   max_length   |      0 (0)       |     0      |      0 (0)       |
++----------------+------------------+------------+------------------+
+
+Density: 81.292%
+------------------------------------------------------------------
+**optDesign ... cpu = 0:00:03, real = 0:00:10, mem = 2570.6M, totSessionCpu=0:00:32 **
+** INFO: Initializing Glitch Interface
+*** Timing NOT met, worst failing slack is -0.390
+*** Check timing (0:00:00.0)
+Begin: GigaOpt Optimization in WNS mode
+Info: 35 clock nets excluded from IPO operation.
+*** WnsOpt #1 [begin] (optDesign #1) : totSession cpu/real = 0:00:31.9/0:02:51.5 (0.2), mem = 3308.5M
+*info: 35 clock nets excluded
+*info: 1 no-driver net excluded.
+** GigaOpt Optimizer WNS Slack -0.390 TNS Slack -9.197 Density 81.29
+OptDebug: Start of Optimizer WNS Pass 0:
++----------+------+------+
+|Path Group|   WNS|   TNS|
++----------+------+------+
+|default   |-0.390|-9.197|
+|reg2reg   | 0.935| 0.000|
+|HEPG      | 0.935| 0.000|
+|All Paths |-0.390|-9.197|
++----------+------+------+
+
+Active Path Group: default 
++--------+---------+--------+---------+---------+------------+--------+----------+---------+--------------------------------------------------+
+|  WNS   | All WNS |  TNS   | All TNS | Density |    Real    |  Mem   |Worst View|Pathgroup|                    End Point                     |
++--------+---------+--------+---------+---------+------------+--------+----------+---------+--------------------------------------------------+
+|  -0.390|   -0.390|  -9.197|   -9.197|   81.29%|   0:00:00.0| 3308.5M|       AV1|  default| PRDATA[23]                                       |
+|  -0.345|   -0.345|  -7.677|   -7.677|   81.31%|   0:00:00.0| 3335.6M|       AV1|  default| PRDATA[23]                                       |
+|  -0.342|   -0.342|  -7.581|   -7.581|   81.31%|   0:00:00.0| 3335.6M|       AV1|  default| PRDATA[23]                                       |
+|  -0.281|   -0.281|  -5.622|   -5.622|   81.31%|   0:00:00.0| 3335.6M|       AV1|  default| PRDATA[23]                                       |
+|  -0.168|   -0.168|  -3.060|   -3.060|   81.33%|   0:00:00.0| 3335.6M|       AV1|  default| PRDATA[2]                                        |
+|  -0.146|   -0.146|  -2.396|   -2.396|   81.36%|   0:00:00.0| 3335.6M|       AV1|  default| PRDATA[26]                                       |
+|  -0.127|   -0.127|  -1.923|   -1.923|   81.38%|   0:00:00.0| 3335.6M|       AV1|  default| PRDATA[2]                                        |
+|  -0.068|   -0.068|  -0.941|   -0.941|   81.41%|   0:00:00.0| 3340.2M|       AV1|  default| PRDATA[27]                                       |
+|  -0.043|   -0.043|  -0.410|   -0.410|   81.43%|   0:00:00.0| 3340.2M|       AV1|  default| PRDATA[27]                                       |
+|  -0.027|   -0.027|  -0.159|   -0.159|   81.47%|   0:00:00.0| 3341.7M|       AV1|  default| PRDATA[2]                                        |
+|   0.000|    0.004|   0.000|    0.000|   81.49%|   0:00:00.0| 3341.7M|        NA|       NA| NA                                               |
+|   0.000|    0.004|   0.000|    0.000|   81.49%|   0:00:00.0| 3341.7M|       AV1|       NA| NA                                               |
++--------+---------+--------+---------+---------+------------+--------+----------+---------+--------------------------------------------------+
+
+*** Finish Core Optimize Step (cpu=0:00:00.4 real=0:00:00.0 mem=3341.7M) ***
+
+*** Finished Optimize Step Cumulative (cpu=0:00:00.4 real=0:00:01.0 mem=3341.7M) ***
+OptDebug: End of Optimizer WNS Pass 0:
++----------+-----+-----+
+|Path Group|  WNS|  TNS|
++----------+-----+-----+
+|default   |0.004|0.000|
+|reg2reg   |0.935|0.000|
+|HEPG      |0.935|0.000|
+|All Paths |0.004|0.000|
++----------+-----+-----+
+
+** GigaOpt Optimizer WNS Slack 0.000 TNS Slack 0.000 Density 81.49
+Update Timing Windows (Threshold 0.042) ...
+Re Calculate Delays on 0 Nets
+OptDebug: End of Setup Fixing:
++----------+-----+-----+
+|Path Group|  WNS|  TNS|
++----------+-----+-----+
+|default   |0.004|0.000|
+|reg2reg   |0.935|0.000|
+|HEPG      |0.935|0.000|
+|All Paths |0.004|0.000|
++----------+-----+-----+
+
+
+*** Finish Post Route Setup Fixing (cpu=0:00:00.4 real=0:00:01.0 mem=3341.7M) ***
+*** WnsOpt #1 [finish] (optDesign #1) : cpu/real = 0:00:01.5/0:00:01.5 (1.0), totSession cpu/real = 0:00:33.5/0:02:53.1 (0.2), mem = 3341.7M
+Running refinePlace -preserveRouting true -hardFence false
+*** Starting refinePlace (0:00:33.5 mem=3341.7M) ***
+Move report: Detail placement moves 2 insts, mean move: 0.40 um, max move: 0.60 um 
+	Max move on inst (g32679): (8.80, 29.07) --> (9.40, 29.07)
+	Runtime: CPU: 0:00:00.1 REAL: 0:00:00.0 MEM: 3309.7MB
+Summary Report:
+Instances move: 2 (out of 4142 movable)
+Instances flipped: 0
+Mean displacement: 0.40 um
+Max displacement: 0.60 um (Instance: g32679) (8.8, 29.07) -> (9.4, 29.07)
+	Length: 7 sites, height: 1 rows, site name: CoreSite, cell type: MX2X1
+Runtime: CPU: 0:00:00.1 REAL: 0:00:00.0 MEM: 3309.7MB
+*** Finished refinePlace (0:00:33.5 mem=3309.7M) ***
+End: GigaOpt Optimization in WNS mode
+Skipping post route harden opt
+GigaOpt: target slack met, skip TNS optimization
+**INFO: flowCheckPoint #3 OptimizationHold
+GigaOpt Hold Optimizer is used
+Starting initialization (fixHold) cpu=0:00:00.0 real=0:00:00.0 totSessionCpu=0:00:34.0 mem=3280.7M ***
+*** BuildHoldData #2 [begin] (optDesign #1) : totSession cpu/real = 0:00:34.0/0:02:53.6 (0.2), mem = 3280.7M
+Saving timing graph ...
+Done save timing graph
+Latch borrow mode reset to max_borrow
+OPTC: user 20.0
+Starting delay calculation for Hold views
+AAE_INFO: opIsDesignInPostRouteState() is 1
+AAE_INFO: resetNetProps viewIdx 2 
+AAE_INFO: resetNetProps viewIdx 3 
+Starting SI iteration 1 using Infinite Timing Windows
+#################################################################################
+# Design Stage: PostRoute
+# Design Name: rsa_apb
+# Design Mode: 90nm
+# Analysis Mode: MMMC OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI On 
+#################################################################################
+AAE_INFO: 1 threads acquired from CTE.
+Start delay calculation (fullDC) (1 T). (MEM=3294.79)
+Total number of fetched objects 4281
+AAE_INFO-618: Total number of nets in the design is 4287,  100.0 percent of the nets selected for SI analysis
+Total number of fetched objects 4281
+AAE_INFO-618: Total number of nets in the design is 4287,  100.0 percent of the nets selected for SI analysis
+End delay calculation. (MEM=3278.79 CPU=0:00:00.5 REAL=0:00:00.0)
+End delay calculation (fullDC). (MEM=3278.79 CPU=0:00:00.6 REAL=0:00:00.0)
+Loading CTE timing window with TwFlowType 0...(CPU = 0:00:00.0, REAL = 0:00:00.0, MEM = 3278.8M)
+Add other clocks and setupCteToAAEClockMapping during iter 1
+Loading CTE timing window is completed (CPU = 0:00:00.0, REAL = 0:00:00.0, MEM = 3278.8M)
+
+Executing IPO callback for view pruning (simultaneousMode=0)..
+
+Active hold views:
+ AV4
+  Dominating endpoints: 2300
+  Dominating TNS: -0.096
+
+Suppress "**WARN ..." messages.
+Un-suppress "**WARN ..." messages.
+
+Optimization is working on the following views:
+  Setup views:  AV1
+  Hold  views: AV4 
+Starting SI iteration 2
+Start delay calculation (fullDC) (1 T). (MEM=3303.19)
+Glitch Analysis: View AV4 -- Total Number of Nets Skipped = 0. 
+Glitch Analysis: View AV4 -- Total Number of Nets Analyzed = 4281. 
+Total number of fetched objects 4281
+AAE_INFO-618: Total number of nets in the design is 4287,  33.1 percent of the nets selected for SI analysis
+End delay calculation. (MEM=3287.19 CPU=0:00:00.1 REAL=0:00:00.0)
+End delay calculation (fullDC). (MEM=3287.19 CPU=0:00:00.1 REAL=0:00:00.0)
+*** Done Building Timing Graph (cpu=0:00:01.3 real=0:00:02.0 totSessionCpu=0:00:35.5 mem=3287.2M)
+Done building cte hold timing graph (fixHold) cpu=0:00:01.5 real=0:00:02.0 totSessionCpu=0:00:35.5 mem=3287.2M ***
+Done building hold timer [14850 node(s), 20092 edge(s), 1 view(s)] (fixHold) cpu=0:00:01.7 real=0:00:02.0 totSessionCpu=0:00:35.8 mem=3303.2M ***
+OPTC: m4 20.0 50.0 [ 360.0 20.0 50.0 ]
+OPTC: view 360.0 360.0 1000.0 1000.0 [ 0.0500 ]
+Restoring timing graph ...
+AAE_INFO: Resetting and re-constructing cache for AAE clocks ...
+Done restore timing graph
+Done building cte setup timing graph (fixHold) cpu=0:00:01.9 real=0:00:02.0 totSessionCpu=0:00:36.0 mem=3344.4M ***
+OPTC: m4 50.0 50.0 [ 360.0 20.0 50.0 ]
+OPTC: view 50.0:360.0 50.0:360.0 138.9:1000.0 138.9:1000.0 [ 0.0500 ]
+Setting latch borrow mode to budget during optimization.
+
+*Info: minBufDelay = 66.8 ps, libStdDelay = 38.0 ps, minBufSize = 6840000 (5.0)
+*Info: worst delay setup view: AV1
+** INFO: Initializing Glitch Interface
+
+------------------------------------------------------------------
+     Hold Opt Initial Summary
+------------------------------------------------------------------
+
+Setup views included:
+ AV1
+Hold views included:
+ AV4
+
++--------------------+---------+---------+---------+
+|     Setup mode     |   all   | reg2reg | default |
++--------------------+---------+---------+---------+
+|           WNS (ns):|  0.004  |  0.935  |  0.004  |
+|           TNS (ns):|  0.000  |  0.000  |  0.000  |
+|    Violating Paths:|    0    |    0    |    0    |
+|          All Paths:|  2300   |  1414   |  1022   |
++--------------------+---------+---------+---------+
+
++--------------------+---------+---------+---------+
+|     Hold mode      |   all   | reg2reg | default |
++--------------------+---------+---------+---------+
+|           WNS (ns):| -0.005  | -0.005  |  0.019  |
+|           TNS (ns):| -0.069  | -0.069  |  0.000  |
+|    Violating Paths:|   70    |   70    |    0    |
+|          All Paths:|  2300   |  1414   |  1022   |
++--------------------+---------+---------+---------+
+
++----------------+-------------------------------+------------------+
+|                |              Real             |       Total      |
+|    DRVs        +------------------+------------+------------------|
+|                |  Nr nets(terms)  | Worst Vio  |  Nr nets(terms)  |
++----------------+------------------+------------+------------------+
+|   max_cap      |      0 (0)       |   0.000    |      0 (0)       |
+|   max_tran     |     43 (43)      |   -0.720   |     46 (46)      |
+|   max_fanout   |      0 (0)       |     0      |      0 (0)       |
+|   max_length   |      0 (0)       |     0      |      0 (0)       |
++----------------+------------------+------------+------------------+
+
+Density: 81.495%
+------------------------------------------------------------------
+**optDesign ... cpu = 0:00:08, real = 0:00:15, mem = 2601.2M, totSessionCpu=0:00:36 **
+*** BuildHoldData #2 [finish] (optDesign #1) : cpu/real = 0:00:02.4/0:00:02.4 (1.0), totSession cpu/real = 0:00:36.4/0:02:56.1 (0.2), mem = 3348.2M
+*** HoldOpt #1 [begin] (optDesign #1) : totSession cpu/real = 0:00:36.4/0:02:56.1 (0.2), mem = 3348.2M
+*info: Run optDesign holdfix with 1 thread.
+Info: 35 clock nets excluded from IPO operation.
+Info: Do not create the CCOpt slew target map as it already exists.
+
+*** Starting Core Fixing (fixHold) cpu=0:00:02.5 real=0:00:03.0 totSessionCpu=0:00:36.6 mem=3348.2M density=81.495% ***
+
+Phase I ......
+Executing transform: ECO Safe Resize
++----+----------+----------+--------+-----------+----------------+---------+------------+---------+
+|Iter| Hold WNS | Hold TNS |  #VP   |  #Buffer  |  #Resize(F/F)  | Density |    Real    |   Mem   |
++----+----------+----------+--------+-----------+----------------+---------+------------+---------+
+|   0|    -0.005|     -0.07|      67|          0|       0(     0)|   81.49%|   0:00:00.0|  3348.2M|
+|   1|    -0.005|     -0.07|      67|          0|       0(     0)|   81.49%|   0:00:00.0|  3348.2M|
++----+----------+----------+--------+-----------+----------------+---------+------------+---------+
+Executing transform: AddBuffer + LegalResize
++----+----------+----------+--------+-----------+----------------+---------+------------+---------+
+|Iter| Hold WNS | Hold TNS |  #VP   |  #Buffer  |  #Resize(F/F)  | Density |    Real    |   Mem   |
++----+----------+----------+--------+-----------+----------------+---------+------------+---------+
+|   0|    -0.005|     -0.07|      67|          0|       0(     0)|   81.49%|   0:00:00.0|  3348.2M|
+|   1|     0.000|      0.00|       0|         67|       0(     0)|   82.24%|   0:00:00.0|  3348.2M|
++----+----------+----------+--------+-----------+----------------+---------+------------+---------+
+
+*info:    Total 67 cells added for Phase I
+*info:        in which 0 is ripple commits (0.000%)
+
+*** Finished Core Fixing (fixHold) cpu=0:00:02.9 real=0:00:03.0 totSessionCpu=0:00:36.9 mem=3303.2M density=82.240% ***
+
+*info:
+*info: Added a total of 67 cells to fix/reduce hold violation
+*info:
+*info: Summary: 
+*info:           67 cells of type 'CLKBUFX2' used
+
+Capturing unweighted ref hold timing for Post Route hold recovery....
+*** Finish Post Route Hold Fixing (cpu=0:00:02.9 real=0:00:03.0 totSessionCpu=0:00:36.9 mem=3303.2M density=82.240%) ***
+**INFO: total 67 insts, 0 nets marked don't touch
+**INFO: total 67 insts, 0 nets marked don't touch DB property
+**INFO: total 67 insts, 0 nets unmarked don't touch
+*** HoldOpt #1 [finish] (optDesign #1) : cpu/real = 0:00:00.5/0:00:00.5 (1.0), totSession cpu/real = 0:00:36.9/0:02:56.5 (0.2), mem = 3303.2M
+**INFO: Skipping refine place as no non-legal commits were detected
+**INFO: flowCheckPoint #4 OptimizationPreEco
+Running postRoute recovery in preEcoRoute mode
+**optDesign ... cpu = 0:00:08, real = 0:00:15, mem = 2553.0M, totSessionCpu=0:00:37 **
+** INFO: Initializing Glitch Interface
+Checking DRV degradation...
+**INFO: Skipping DRV recovery as drv did not degrade beyond margin
+Finish postRoute recovery in preEcoRoute mode (cpu=0:00:00, real=0:00:00, mem=3303.19M, totSessionCpu=0:00:37).
+**optDesign ... cpu = 0:00:08, real = 0:00:15, mem = 2557.1M, totSessionCpu=0:00:37 **
+
+** INFO: Initializing Glitch Interface
+**INFO: total 67 insts, 0 nets marked don't touch
+Running post route harden opt
+Begin: GigaOpt harden opt
+Info: 35 clock nets excluded from IPO operation.
+*** HardenOpt #1 [begin] (optDesign #1) : totSession cpu/real = 0:00:37.2/0:02:56.8 (0.2), mem = 3303.2M
+*info: 35 clock nets excluded
+*info: 1 no-driver net excluded.
+Active Path Group: reg2reg  
++--------+---------+--------+---------+---------+------------+--------+----------+---------+--------------------------------------------------+
+|  WNS   | All WNS |  TNS   | All TNS | Density |    Real    |  Mem   |Worst View|Pathgroup|                    End Point                     |
++--------+---------+--------+---------+---------+------------+--------+----------+---------+--------------------------------------------------+
+|   0.251|    0.004|   0.000|    0.000|   82.24%|   0:00:00.0| 3303.2M|       AV1|       NA| NA                                               |
++--------+---------+--------+---------+---------+------------+--------+----------+---------+--------------------------------------------------+
+
+*** Finish post-Route Optimize Step (cpu=0:00:00.0 real=0:00:00.0 mem=3303.2M) ***
+
+*** Finish post-Route Setup Fixing (cpu=0:00:00.0 real=0:00:00.0 mem=3303.2M) ***
+*** HardenOpt #1 [finish] (optDesign #1) : cpu/real = 0:00:00.9/0:00:00.9 (1.0), totSession cpu/real = 0:00:38.1/0:02:57.7 (0.2), mem = 3303.2M
+**INFO: Skipping refine place as no non-legal commits were detected
+End: GigaOpt harden opt
+**INFO: total 67 insts, 0 nets unmarked don't touch
+Running refinePlace -preserveRouting true -hardFence false
+*** Starting refinePlace (0:00:38.1 mem=3303.2M) ***
+Move report: Detail placement moves 0 insts, mean move: 0.00 um, max move: 0.00 um 
+	Runtime: CPU: 0:00:00.1 REAL: 0:00:00.0 MEM: 3287.2MB
+Summary Report:
+Instances move: 0 (out of 4209 movable)
+Instances flipped: 0
+Mean displacement: 0.00 um
+Max displacement: 0.00 um 
+Runtime: CPU: 0:00:00.1 REAL: 0:00:00.0 MEM: 3287.2MB
+*** Finished refinePlace (0:00:38.2 mem=3287.2M) ***
+Default Rule : ""
+Non Default Rules : "LEFSpecialRouteSpec" "VLMDefaultSetup" "CTS_2W1S"
+Worst Slack : 0.935 ns
+
+Start Layer Assignment ...
+WNS(0.935ns) Target(0.000ns) MaxAssign(0%) MaxCong(20%) MinLen(100um) MinCap(0.050pf) layerBucket(0)
+
+Select 0 cadidates out of 4354.
+No critical nets selected. Skipped !
+GigaOpt: setting up router preferences
+GigaOpt: 0 nets assigned router directives
+
+Start Assign Priority Nets ...
+TargetSlk(0.200ns) MaxAssign(3%) minLen(50um)
+Existing Priority Nets 0 (0.0%)
+Assigned Priority Nets 0 (0.0%)
+
+Set Prefer Layer Routing Effort ...
+Total Net(4352) IPOed(0) PreferLayer(0) -> MediumEffort(0)
+
+Default Rule : ""
+Non Default Rules : "LEFSpecialRouteSpec" "VLMDefaultSetup" "CTS_2W1S"
+Worst Slack : 0.004 ns
+
+Start Layer Assignment ...
+WNS(0.004ns) Target(0.000ns) MaxAssign(0%) MaxCong(20%) MinLen(100um) MinCap(0.050pf) layerBucket(0)
+
+Select 0 cadidates out of 4354.
+No critical nets selected. Skipped !
+GigaOpt: setting up router preferences
+GigaOpt: 0 nets assigned router directives
+
+Start Assign Priority Nets ...
+TargetSlk(0.200ns) MaxAssign(3%) minLen(50um)
+Existing Priority Nets 0 (0.0%)
+Total Assign Priority Nets 8 (0.2%)
+** INFO: Initializing Glitch Interface
+
+------------------------------------------------------------------
+        Pre-ecoRoute Summary
+------------------------------------------------------------------
+
+Setup views included:
+ AV1 
+
++--------------------+---------+---------+---------+
+|     Setup mode     |   all   | reg2reg | default |
++--------------------+---------+---------+---------+
+|           WNS (ns):|  0.004  |  0.935  |  0.004  |
+|           TNS (ns):|  0.000  |  0.000  |  0.000  |
+|    Violating Paths:|    0    |    0    |    0    |
+|          All Paths:|  2300   |  1414   |  1022   |
++--------------------+---------+---------+---------+
+
++----------------+-------------------------------+------------------+
+|                |              Real             |       Total      |
+|    DRVs        +------------------+------------+------------------|
+|                |  Nr nets(terms)  | Worst Vio  |  Nr nets(terms)  |
++----------------+------------------+------------+------------------+
+|   max_cap      |      0 (0)       |   0.000    |      0 (0)       |
+|   max_tran     |     43 (43)      |   -0.720   |     46 (46)      |
+|   max_fanout   |      0 (0)       |     0      |      0 (0)       |
+|   max_length   |      0 (0)       |     0      |      0 (0)       |
++----------------+------------------+------------+------------------+
+
+Density: 82.240%
+------------------------------------------------------------------
+**optDesign ... cpu = 0:00:10, real = 0:00:16, mem = 2563.1M, totSessionCpu=0:00:38 **
+**INFO: flowCheckPoint #5 GlobalDetailRoute
+** INFO Cleaning up Glitch Interface
+-route_with_eco false                     # bool, default=false
+-route_selected_net_only false            # bool, default=false
+-route_with_timing_driven false           # bool, default=false
+-route_with_si_driven false               # bool, default=false
+Existing Dirty Nets : 139
+New Signature Flow (saveAndSetNanoRouteOptions) ....
+Reset Dirty Nets : 139
+*** EcoRoute #1 [begin] (optDesign #1) : totSession cpu/real = 0:00:38.3/0:02:57.9 (0.2), mem = 3303.2M
+
+globalDetailRoute
+
+#Start globalDetailRoute on Mon Dec  7 12:16:55 2026
+#
+#NanoRoute Version 22.18-s118_1 NR250220-2048/22_18-UB
+#Skip comparing routing design signature in db-snapshot flow
+#Total number of trivial nets (e.g. < 2 pins) = 6 (skipped).
+#Total number of routable nets = 4348.
+#Total number of nets in the design = 4354.
+#195 routable nets do not have any wires.
+#4153 routable nets have routed wires.
+#195 nets will be global routed.
+#35 detail routed (routable) nets have been constrained (e.g. have preferred extra spacing, require shielding etc.)
+#Start routing data preparation on Mon Dec  7 12:16:55 2026
+#
+#Restoring pin access data from file /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L07_route.enc.dat/rsa_apb.apa ...
+#Done restoring pin access data
+#Initial pin access analysis.
+#Detail pin access analysis.
+# Metal1       H   Track-Pitch = 0.19000    Line-2-Via Pitch = 0.13000
+# Metal2       V   Track-Pitch = 0.20000    Line-2-Via Pitch = 0.15000
+# Metal3       H   Track-Pitch = 0.19000    Line-2-Via Pitch = 0.15000
+# Metal4       V   Track-Pitch = 0.20000    Line-2-Via Pitch = 0.15000
+# Metal5       H   Track-Pitch = 0.19000    Line-2-Via Pitch = 0.15000
+# Metal6       V   Track-Pitch = 0.20000    Line-2-Via Pitch = 0.15000
+# Metal7       H   Track-Pitch = 0.19000    Line-2-Via Pitch = 0.15000
+# Metal8       V   Track-Pitch = 0.20000    Line-2-Via Pitch = 0.15000
+# Metal9       H   Track-Pitch = 0.19000    Line-2-Via Pitch = 0.15000
+# Metal10      V   Track-Pitch = 0.50000    Line-2-Via Pitch = 0.42000
+# Metal11      H   Track-Pitch = 0.47500    Line-2-Via Pitch = 0.43000
+#Bottom routing layer index=1(Metal1), bottom routing layer for shielding=1(Metal1), bottom shield layer=1(Metal1)
+#shield_bottom_stripe_layer=1(Metal1), shield_top_stripe_layer=4(Metal4)
+#pin_access_rlayer=2(Metal2)
+#shield_top_dpt_rlayer=-1 top_rlayer=4 top_trim_metal_rlayer=-1 rlayer_lowest=1 bottom_rlayer=1
+#enable_trim_layer_shield=F enable_dpt_layer_shield=F has_line_end_grid=F
+#enable_dpt_layer_shield=F
+#has_line_end_grid=F
+#Processed 109/0 dirty instances, 94/44 dirty terms, 0/0 dirty fterms, 0/0 dirty pgterms, 0/0 misc dirty regions(98 insts marked dirty, reset pre-exisiting dirty flag on 98 insts, 0 nets marked need extraction)
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 2566.31 (MB), peak = 2692.70 (MB)
+#Regenerating Ggrids automatically.
+#Auto generating G-grids with size=15 tracks, using layer Metal2's pitch = 0.20000.
+#Using automatically generated G-grids.
+#Done routing data preparation.
+#cpu time = 00:00:01, elapsed time = 00:00:01, memory = 2596.69 (MB), peak = 2692.70 (MB)
+#Found 0 nets for post-route si or timing fixing.
+#
+#Finished routing data preparation on Mon Dec  7 12:16:56 2026
+#
+#Cpu time = 00:00:01
+#Elapsed time = 00:00:01
+#Increased memory = 36.63 (MB)
+#Total memory = 2596.69 (MB)
+#Peak memory = 2692.70 (MB)
+#
+#
+#Start global routing on Mon Dec  7 12:16:56 2026
+#
+#
+#Start global routing initialization on Mon Dec  7 12:16:56 2026
+#
+#Number of eco nets is 131
+#
+#Start global routing data preparation on Mon Dec  7 12:16:56 2026
+#
+#Start routing resource analysis on Mon Dec  7 12:16:56 2026
+#
+#Routing resource analysis is done on Mon Dec  7 12:16:56 2026
+#
+#  Resource Analysis:
+#
+#               Routing  #Avail      #Track     #Total     %Gcell
+#  Layer      Direction   Track     Blocked      Gcell    Blocked
+#  --------------------------------------------------------------
+#  Metal1         H         110         592        1980    77.68%
+#  Metal2         V         242         432        1980     0.00%
+#  Metal3         H         362         340        1980     0.00%
+#  Metal4         V         536         138        1980     0.00%
+#  --------------------------------------------------------------
+#  Total                   1251      54.30%        7920    19.42%
+#
+#  34 nets (0.78%) with 1 preferred extra spacing.
+#
+#
+#
+#Global routing data preparation is done on Mon Dec  7 12:16:56 2026
+#
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 2596.92 (MB), peak = 2692.70 (MB)
+#
+#
+#Global routing initialization is done on Mon Dec  7 12:16:56 2026
+#
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 2596.92 (MB), peak = 2692.70 (MB)
+#
+#start global routing iteration 1...
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 2610.87 (MB), peak = 2895.07 (MB)
+#
+#start global routing iteration 2...
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 2610.87 (MB), peak = 2895.07 (MB)
+#
+#
+#Total number of trivial nets (e.g. < 2 pins) = 6 (skipped).
+#Total number of routable nets = 4348.
+#Total number of nets in the design = 4354.
+#
+#4348 routable nets have routed wires.
+#35 detail routed (routable) nets have been constrained (e.g. have preferred extra spacing, require shielding etc.)
+#
+#Routed nets constraints summary:
+#-----------------------------
+#        Rules   Unconstrained  
+#-----------------------------
+#      Default             195  
+#     CTS_2W1S               0  
+#-----------------------------
+#        Total             195  
+#-----------------------------
+#
+#Routing constraints summary of the whole design:
+#----------------------------------------------------------------------------
+#        Rules   Pref Extra Space   Pref Layer   Avoid Detour   Unconstrained  
+#----------------------------------------------------------------------------
+#      Default                 34            0              0            4313  
+#     CTS_2W1S                  0            1              1               0  
+#----------------------------------------------------------------------------
+#        Total                 34            1              1            4313  
+#----------------------------------------------------------------------------
+#
+#
+#  Congestion Analysis: (blocked Gcells are excluded)
+#
+#                 OverCon       OverCon          
+#                  #Gcell        #Gcell    %Gcell
+#     Layer           (1)           (2)   OverCon
+#  ----------------------------------------------
+#  Metal1        0(0.00%)      0(0.00%)   (0.00%)
+#  Metal2        3(0.15%)      1(0.05%)   (0.20%)
+#  Metal3        1(0.05%)      0(0.00%)   (0.05%)
+#  Metal4        0(0.00%)      0(0.00%)   (0.00%)
+#  ----------------------------------------------
+#     Total      4(0.06%)      1(0.01%)   (0.07%)
+#
+#  The worst congested Gcell overcon (routing demand over resource in number of tracks) = 2
+#  Overflow after GR: 0.01% H + 0.06% V
+#
+#Complete Global Routing.
+#Total number of nets with non-default rule or having extra spacing = 35
+#Total wire length = 54409 um.
+#Total half perimeter of net bounding box = 46009 um.
+#Total wire length on LAYER Metal1 = 649 um.
+#Total wire length on LAYER Metal2 = 20557 um.
+#Total wire length on LAYER Metal3 = 24885 um.
+#Total wire length on LAYER Metal4 = 8318 um.
+#Total wire length on LAYER Metal5 = 0 um.
+#Total wire length on LAYER Metal6 = 0 um.
+#Total wire length on LAYER Metal7 = 0 um.
+#Total wire length on LAYER Metal8 = 0 um.
+#Total wire length on LAYER Metal9 = 0 um.
+#Total wire length on LAYER Metal10 = 0 um.
+#Total wire length on LAYER Metal11 = 0 um.
+#Total number of vias = 29633
+#Up-Via Summary (total 29633):
+#           
+#-----------------------
+# Metal1          15253
+# Metal2          12125
+# Metal3           2255
+#-----------------------
+#                 29633 
+#
+#Max overcon = 2 tracks.
+#Total overcon = 0.07%.
+#Worst layer Gcell overcon rate = 0.05%.
+#
+#Global routing statistics:
+#Cpu time = 00:00:00
+#Elapsed time = 00:00:00
+#Increased memory = 14.00 (MB)
+#Total memory = 2610.69 (MB)
+#Peak memory = 2895.07 (MB)
+#
+#Finished global routing on Mon Dec  7 12:16:56 2026
+#
+#
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 2610.69 (MB), peak = 2895.07 (MB)
+#Start Track Assignment.
+#Done with 83 horizontal wires in 2 hboxes and 89 vertical wires in 2 hboxes.
+#Done with 10 horizontal wires in 2 hboxes and 8 vertical wires in 2 hboxes.
+#Complete Track Assignment.
+#Total number of nets with non-default rule or having extra spacing = 35
+#Total wire length = 54411 um.
+#Total half perimeter of net bounding box = 46009 um.
+#Total wire length on LAYER Metal1 = 648 um.
+#Total wire length on LAYER Metal2 = 20555 um.
+#Total wire length on LAYER Metal3 = 24890 um.
+#Total wire length on LAYER Metal4 = 8317 um.
+#Total wire length on LAYER Metal5 = 0 um.
+#Total wire length on LAYER Metal6 = 0 um.
+#Total wire length on LAYER Metal7 = 0 um.
+#Total wire length on LAYER Metal8 = 0 um.
+#Total wire length on LAYER Metal9 = 0 um.
+#Total wire length on LAYER Metal10 = 0 um.
+#Total wire length on LAYER Metal11 = 0 um.
+#Total number of vias = 29633
+#Up-Via Summary (total 29633):
+#           
+#-----------------------
+# Metal1          15253
+# Metal2          12125
+# Metal3           2255
+#-----------------------
+#                 29633 
+#
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 2620.30 (MB), peak = 2895.07 (MB)
+#
+#number of short segments in preferred routing layers
+#	
+#	
+#
+#Routing data preparation, pin analysis, global routing and track assignment statistics:
+#Cpu time = 00:00:01
+#Elapsed time = 00:00:01
+#Increased memory = 60.25 (MB)
+#Total memory = 2620.30 (MB)
+#Peak memory = 2895.07 (MB)
+#
+#Start Detail Routing..
+#start initial detail routing ...
+# ECO: 10.20% of the total area was rechecked for DRC, and 79.59% required routing.
+#   number of violations = 28
+#
+#    By Layer and Type :
+#	          Short      Mar   Totals
+#	Metal1        0        0        0
+#	Metal2       27        1       28
+#	Totals       27        1       28
+#98 out of 4243 instances (2.3%) need to be verified(marked ipoed), dirty area = 1.2%.
+#0.00% of the total area is being checked for drcs
+#0.0% of the total area was checked
+#   number of violations = 28
+#
+#    By Layer and Type :
+#	          Short      Mar   Totals
+#	Metal1        0        0        0
+#	Metal2       27        1       28
+#	Totals       27        1       28
+#cpu time = 00:00:02, elapsed time = 00:00:02, memory = 2629.92 (MB), peak = 2895.07 (MB)
+#start 1st optimization iteration ...
+#   number of violations = 1
+#
+#    By Layer and Type :
+#	          Short   Totals
+#	Metal1        0        0
+#	Metal2        1        1
+#	Totals        1        1
+#cpu time = 00:00:01, elapsed time = 00:00:01, memory = 2628.27 (MB), peak = 2895.07 (MB)
+#start 2nd optimization iteration ...
+#   number of violations = 1
+#
+#    By Layer and Type :
+#	          Short   Totals
+#	Metal1        0        0
+#	Metal2        1        1
+#	Totals        1        1
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 2628.24 (MB), peak = 2895.07 (MB)
+#start 3rd optimization iteration ...
+#   number of violations = 0
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 2628.41 (MB), peak = 2895.07 (MB)
+#Complete Detail Routing.
+#Total number of nets with non-default rule or having extra spacing = 35
+#Total wire length = 54449 um.
+#Total half perimeter of net bounding box = 46009 um.
+#Total wire length on LAYER Metal1 = 625 um.
+#Total wire length on LAYER Metal2 = 20516 um.
+#Total wire length on LAYER Metal3 = 24928 um.
+#Total wire length on LAYER Metal4 = 8381 um.
+#Total wire length on LAYER Metal5 = 0 um.
+#Total wire length on LAYER Metal6 = 0 um.
+#Total wire length on LAYER Metal7 = 0 um.
+#Total wire length on LAYER Metal8 = 0 um.
+#Total wire length on LAYER Metal9 = 0 um.
+#Total wire length on LAYER Metal10 = 0 um.
+#Total wire length on LAYER Metal11 = 0 um.
+#Total number of vias = 29880
+#Up-Via Summary (total 29880):
+#           
+#-----------------------
+# Metal1          15290
+# Metal2          12276
+# Metal3           2314
+#-----------------------
+#                 29880 
+#
+#Total number of DRC violations = 0
+#Total number of process antenna violations = 0
+#Total number of net violated process antenna rule = 0
+#Cpu time = 00:00:03
+#Elapsed time = 00:00:03
+#Increased memory = 8.14 (MB)
+#Total memory = 2628.45 (MB)
+#Peak memory = 2895.07 (MB)
+#
+#start routing for process antenna violation fix ...
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 2628.45 (MB), peak = 2895.07 (MB)
+#
+#Total number of nets with non-default rule or having extra spacing = 35
+#Total wire length = 54449 um.
+#Total half perimeter of net bounding box = 46009 um.
+#Total wire length on LAYER Metal1 = 625 um.
+#Total wire length on LAYER Metal2 = 20516 um.
+#Total wire length on LAYER Metal3 = 24928 um.
+#Total wire length on LAYER Metal4 = 8381 um.
+#Total wire length on LAYER Metal5 = 0 um.
+#Total wire length on LAYER Metal6 = 0 um.
+#Total wire length on LAYER Metal7 = 0 um.
+#Total wire length on LAYER Metal8 = 0 um.
+#Total wire length on LAYER Metal9 = 0 um.
+#Total wire length on LAYER Metal10 = 0 um.
+#Total wire length on LAYER Metal11 = 0 um.
+#Total number of vias = 29880
+#Up-Via Summary (total 29880):
+#           
+#-----------------------
+# Metal1          15290
+# Metal2          12276
+# Metal3           2314
+#-----------------------
+#                 29880 
+#
+#Total number of DRC violations = 0
+#Total number of process antenna violations = 0
+#Total number of net violated process antenna rule = 0
+#
+#
+#Total number of nets with non-default rule or having extra spacing = 35
+#Total wire length = 54449 um.
+#Total half perimeter of net bounding box = 46009 um.
+#Total wire length on LAYER Metal1 = 625 um.
+#Total wire length on LAYER Metal2 = 20516 um.
+#Total wire length on LAYER Metal3 = 24928 um.
+#Total wire length on LAYER Metal4 = 8381 um.
+#Total wire length on LAYER Metal5 = 0 um.
+#Total wire length on LAYER Metal6 = 0 um.
+#Total wire length on LAYER Metal7 = 0 um.
+#Total wire length on LAYER Metal8 = 0 um.
+#Total wire length on LAYER Metal9 = 0 um.
+#Total wire length on LAYER Metal10 = 0 um.
+#Total wire length on LAYER Metal11 = 0 um.
+#Total number of vias = 29880
+#Up-Via Summary (total 29880):
+#           
+#-----------------------
+# Metal1          15290
+# Metal2          12276
+# Metal3           2314
+#-----------------------
+#                 29880 
+#
+#Total number of DRC violations = 0
+#Total number of process antenna violations = 0
+#Total number of net violated process antenna rule = 0
+#
+#detailRoute Statistics:
+#Cpu time = 00:00:03
+#Elapsed time = 00:00:03
+#Increased memory = 8.14 (MB)
+#Total memory = 2628.45 (MB)
+#Peak memory = 2895.07 (MB)
+#
+#globalDetailRoute statistics:
+#Cpu time = 00:00:04
+#Elapsed time = 00:00:04
+#Increased memory = -30.59 (MB)
+#Total memory = 2533.19 (MB)
+#Peak memory = 2895.07 (MB)
+#Number of warnings = 0
+#Total number of warnings = 0
+#Number of fails = 0
+#Total number of fails = 0
+#Complete globalDetailRoute on Mon Dec  7 12:17:00 2026
+#
+*** EcoRoute #1 [finish] (optDesign #1) : cpu/real = 0:00:04.4/0:00:04.4 (1.0), totSession cpu/real = 0:00:42.7/0:03:02.3 (0.2), mem = 4710.6M
+**optDesign ... cpu = 0:00:14, real = 0:00:21, mem = 2532.7M, totSessionCpu=0:00:43 **
+New Signature Flow (restoreNanoRouteOptions) ....
+**INFO: flowCheckPoint #6 PostEcoSummary
+#Extract in post route mode
+#Finish check_net_pin_list step Enter extract_rc_in_nr_cmd
+#Fast data preparation for tQuantus.
+#Start routing data preparation on Mon Dec  7 12:17:00 2026
+#
+# Metal1       H   Track-Pitch = 0.19000    Line-2-Via Pitch = 0.13000
+# Metal2       V   Track-Pitch = 0.20000    Line-2-Via Pitch = 0.15000
+# Metal3       H   Track-Pitch = 0.19000    Line-2-Via Pitch = 0.15000
+# Metal4       V   Track-Pitch = 0.20000    Line-2-Via Pitch = 0.15000
+# Metal5       H   Track-Pitch = 0.19000    Line-2-Via Pitch = 0.15000
+# Metal6       V   Track-Pitch = 0.20000    Line-2-Via Pitch = 0.15000
+# Metal7       H   Track-Pitch = 0.19000    Line-2-Via Pitch = 0.15000
+# Metal8       V   Track-Pitch = 0.20000    Line-2-Via Pitch = 0.15000
+# Metal9       H   Track-Pitch = 0.19000    Line-2-Via Pitch = 0.15000
+# Metal10      V   Track-Pitch = 0.50000    Line-2-Via Pitch = 0.42000
+# Metal11      H   Track-Pitch = 0.47500    Line-2-Via Pitch = 0.43000
+#Regenerating Ggrids automatically.
+#Auto generating G-grids with size=15 tracks, using layer Metal2's pitch = 0.20000.
+#Using automatically generated G-grids.
+#Done routing data preparation.
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 2533.61 (MB), peak = 2895.07 (MB)
+#Start routing data preparation on Mon Dec  7 12:17:00 2026
+#
+#Bottom routing layer index=1(Metal1), bottom routing layer for shielding=1(Metal1), bottom shield layer=1(Metal1)
+#shield_bottom_stripe_layer=1(Metal1), shield_top_stripe_layer=4(Metal4)
+#pin_access_rlayer=2(Metal2)
+#shield_top_dpt_rlayer=-1 top_rlayer=4 top_trim_metal_rlayer=-1 rlayer_lowest=1 bottom_rlayer=1
+#enable_trim_layer_shield=F enable_dpt_layer_shield=F has_line_end_grid=F
+#enable_dpt_layer_shield=F
+#has_line_end_grid=F
+#Regenerating Ggrids automatically.
+#Auto generating G-grids with size=15 tracks, using layer Metal2's pitch = 0.20000.
+#Using automatically generated G-grids.
+#Done routing data preparation.
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 2561.98 (MB), peak = 2895.07 (MB)
+#
+#Start tQuantus RC extraction...
+#Start building rc corner(s)...
+#Number of RC Corner = 1
+#Corner QX /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045_tech/qrc/qx/gpdk045.tch 25.000000 (real) 
+#(i=11, n=11 2000)
+#METAL_1 -> Metal1 (1)
+#METAL_2 -> Metal2 (2)
+#METAL_3 -> Metal3 (3)
+#METAL_4 -> Metal4 (4)
+#METAL_5 -> Metal5 (5)
+#METAL_6 -> Metal6 (6)
+#METAL_7 -> Metal7 (7)
+#METAL_8 -> Metal8 (8)
+#METAL_9 -> Metal9 (9)
+#METAL_10 -> Metal10 (10)
+#METAL_11 -> Metal11 (11)
+#SADV-On
+# Corner(s) : 
+#QX [25.00]
+# Corner id: 0
+# Layout Scale: 1.000000
+# Has Metal Fill model: yes
+# Temperature was set
+# Temperature : 25.000000
+# Ref. Temp   : 25.000000
+#SADV-Off
+#total pattern=286 [11, 792]
+#Reading previously stored rc_model file ( /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L07_route.enc.dat/libs/misc/rc_model.bin ) ...
+#found CAPMODEL /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045_tech/qrc/qx/gpdk045.tch
+#found RESMODEL /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045_tech/qrc/qx/gpdk045.tch 25.000000 
+#number model r/c [1,1] [11,792] read
+#0 rcmodel(s) requires rebuild
+#Build RC corners: cpu time = 00:00:00, elapsed time = 00:00:00, memory = 2569.38 (MB), peak = 2895.07 (MB)
+#Finish check_net_pin_list step Enter extract
+#Start init net ripin tree building
+#Finish init net ripin tree building
+#Cpu time = 00:00:00
+#Elapsed time = 00:00:00
+#Increased memory = 0.00 (MB)
+#Total memory = 2569.38 (MB)
+#Peak memory = 2895.07 (MB)
+#begin processing metal fill model file
+#end processing metal fill model file
+#Length limit = 200 pitches
+#opt mode = 2
+#Finish check_net_pin_list step Fix net pin list
+#Start generate extraction boxes.
+#
+#Extract using 30 x 30 Hboxes
+#3x3 initial hboxes
+#Use area based hbox pruning.
+#0/0 hboxes pruned.
+#Complete generating extraction boxes.
+#Extract 4 hboxes with single thread on machine with  Core_i5 2.60GHz 24576KB Cache 20CPU...
+#Process 0 special clock nets for rc extraction
+#Total 4348 nets were built. 6 nodes added to break long wires. 0 net(s) have incomplete routes.
+#Run Statistics for Extraction:
+#   Cpu time = 00:00:01, elapsed time = 00:00:01 .
+#   Increased memory =    54.89 (MB), total memory =  2624.27 (MB), peak memory =  2895.07 (MB)
+#Register nets and terms for rcdb /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/innovus_temp_40383_2ee9c64c-cacf-4035-ac78-5b1942f786b6_rock8_aluno_2hyg5Q/nr40383_dvtHJ8.rcdb.d
+#Finish registering nets and terms for rcdb.
+#Simplify RC tree: cpu time = 00:00:00, elapsed time = 00:00:00, memory = 2603.93 (MB), peak = 2895.07 (MB)
+#RC Statistics: 22849 Res, 11793 Ground Cap, 770 XCap (Edge to Edge)
+#RC V/H edge ratio: 0.32, Avg V/H Edge Length: 2237.09 (10688), Avg L-Edge Length: 7622.15 (6715)
+#Nets and terms are pre-registered for rcdb /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/innovus_temp_40383_2ee9c64c-cacf-4035-ac78-5b1942f786b6_rock8_aluno_2hyg5Q/nr40383_dvtHJ8.rcdb.d.
+#Start writing RC data.
+#Finish writing RC data
+#Finish writing rcdb with 27260 nodes, 22912 edges, and 1574 xcaps
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 2599.97 (MB), peak = 2895.07 (MB)
+Restoring parasitic data from file '/home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/innovus_temp_40383_2ee9c64c-cacf-4035-ac78-5b1942f786b6_rock8_aluno_2hyg5Q/nr40383_dvtHJ8.rcdb.d' ...
+Reading RCDB with compressed RC data.
+Reading RCDB with compressed RC data.
+Begin read_parasitics... (cpu: 0:00:00.0 real: 0:00:00.0 mem: 4718.629M)
+Following multi-corner parasitics specified:
+	/home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/innovus_temp_40383_2ee9c64c-cacf-4035-ac78-5b1942f786b6_rock8_aluno_2hyg5Q/nr40383_dvtHJ8.rcdb.d (rcdb)
+Reading RCDB with compressed RC data.
+		Cell rsa_apb has rcdb /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/innovus_temp_40383_2ee9c64c-cacf-4035-ac78-5b1942f786b6_rock8_aluno_2hyg5Q/nr40383_dvtHJ8.rcdb.d specified
+Cell rsa_apb, hinst 
+Reading RCDB with compressed RC data.
+Done read_parasitics... (cpu: 0:00:00.0 real: 0:00:00.0 mem: 4726.629M)
+#
+#Restore RCDB.
+#
+#Complete tQuantus RC extraction.
+#Cpu time = 00:00:01
+#Elapsed time = 00:00:01
+#Increased memory = 38.72 (MB)
+#Total memory = 2600.71 (MB)
+#Peak memory = 2895.07 (MB)
+#
+#6 inserted nodes are removed
+#Restored 0 tie nets, 0 tie snets, 0 partial nets
+#Start Inst Signature in MT(0)
+#Start Net Signature in MT(20996988)
+#Calculate SNet Signature in MT (63250874)
+#Run time and memory report for RC extraction:
+#RC extraction running on  Core_i5 2.60GHz 24576KB Cache 20CPU.
+#Run Statistics for snet signature:
+#   Cpu time = 00:00:00, elapsed time = 00:00:00 .
+#   Increased memory =     0.00 (MB), total memory =  2566.61 (MB), peak memory =  2895.07 (MB)
+#Run Statistics for Net Final Signature:
+#   Cpu time = 00:00:00, elapsed time = 00:00:00 .
+#   Increased memory =     0.00 (MB), total memory =  2566.61 (MB), peak memory =  2895.07 (MB)
+#Run Statistics for Net launch:
+#   Cpu time = 00:00:00, elapsed time = 00:00:00 .
+#   Increased memory =     0.00 (MB), total memory =  2566.61 (MB), peak memory =  2895.07 (MB)
+#Run Statistics for Net init_dbsNet_slist:
+#   Cpu time = 00:00:00, elapsed time = 00:00:00 .
+#   Increased memory =     0.00 (MB), total memory =  2566.61 (MB), peak memory =  2895.07 (MB)
+#Run Statistics for net signature:
+#   Cpu time = 00:00:00, elapsed time = 00:00:00 .
+#   Increased memory =     0.00 (MB), total memory =  2566.61 (MB), peak memory =  2895.07 (MB)
+#Run Statistics for inst signature:
+#   Cpu time = 00:00:00, elapsed time = 00:00:00 .
+#   Increased memory =    -0.54 (MB), total memory =  2566.61 (MB), peak memory =  2895.07 (MB)
+**optDesign ... cpu = 0:00:15, real = 0:00:22, mem = 2566.6M, totSessionCpu=0:00:44 **
+Starting delay calculation for Setup views
+AAE_INFO: opIsDesignInPostRouteState() is 1
+AAE_INFO: resetNetProps viewIdx 0 
+Starting SI iteration 1 using Infinite Timing Windows
+#################################################################################
+# Design Stage: PostRoute
+# Design Name: rsa_apb
+# Design Mode: 90nm
+# Analysis Mode: MMMC OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI On 
+#################################################################################
+AAE_INFO: 1 threads acquired from CTE.
+Start delay calculation (fullDC) (1 T). (MEM=4728.8)
+Initializing multi-corner resistance tables ...
+Reading RCDB with compressed RC data.
+Total number of fetched objects 4348
+AAE_INFO-618: Total number of nets in the design is 4354,  100.0 percent of the nets selected for SI analysis
+End delay calculation. (MEM=4696.8 CPU=0:00:00.3 REAL=0:00:00.0)
+End delay calculation (fullDC). (MEM=4696.8 CPU=0:00:00.4 REAL=0:00:01.0)
+Loading CTE timing window with TwFlowType 0...(CPU = 0:00:00.0, REAL = 0:00:00.0, MEM = 4696.8M)
+Add other clocks and setupCteToAAEClockMapping during iter 1
+Loading CTE timing window is completed (CPU = 0:00:00.0, REAL = 0:00:00.0, MEM = 4696.8M)
+Starting SI iteration 2
+Start delay calculation (fullDC) (1 T). (MEM=4705.2)
+Glitch Analysis: View AV1 -- Total Number of Nets Skipped = 0. 
+Glitch Analysis: View AV1 -- Total Number of Nets Analyzed = 4348. 
+Total number of fetched objects 4348
+AAE_INFO-618: Total number of nets in the design is 4354,  1.6 percent of the nets selected for SI analysis
+End delay calculation. (MEM=4705.2 CPU=0:00:00.0 REAL=0:00:00.0)
+End delay calculation (fullDC). (MEM=4705.2 CPU=0:00:00.0 REAL=0:00:00.0)
+*** Done Building Timing Graph (cpu=0:00:01.0 real=0:00:01.0 totSessionCpu=0:00:45.1 mem=4705.2M)
+** INFO: Initializing Glitch Interface
+** INFO: Initializing Glitch Interface
+
+------------------------------------------------------------------
+       Post-ecoRoute Summary
+------------------------------------------------------------------
+
+Setup views included:
+ AV1 
+
++--------------------+---------+---------+---------+
+|     Setup mode     |   all   | reg2reg | default |
++--------------------+---------+---------+---------+
+|           WNS (ns):| -0.012  |  0.925  | -0.012  |
+|           TNS (ns):| -0.053  |  0.000  | -0.053  |
+|    Violating Paths:|    8    |    0    |    8    |
+|          All Paths:|  2300   |  1414   |  1022   |
++--------------------+---------+---------+---------+
+
++----------------+-------------------------------+------------------+
+|                |              Real             |       Total      |
+|    DRVs        +------------------+------------+------------------|
+|                |  Nr nets(terms)  | Worst Vio  |  Nr nets(terms)  |
++----------------+------------------+------------+------------------+
+|   max_cap      |      0 (0)       |   0.000    |      0 (0)       |
+|   max_tran     |     44 (44)      |   -0.720   |     46 (46)      |
+|   max_fanout   |      0 (0)       |     0      |      0 (0)       |
+|   max_length   |      0 (0)       |     0      |      0 (0)       |
++----------------+------------------+------------+------------------+
+
+Density: 82.240%
+------------------------------------------------------------------
+**optDesign ... cpu = 0:00:16, real = 0:00:23, mem = 2626.9M, totSessionCpu=0:00:45 **
+Executing marking Critical Nets1
+** INFO: Initializing Glitch Interface
+** INFO: Initializing Glitch Cache
+**INFO: flowCheckPoint #7 OptimizationRecovery
+*** Timing NOT met, worst failing slack is -0.012
+*** Check timing (0:00:00.0)
+Begin: GigaOpt Optimization in post-eco TNS mode (Recovery)
+Info: 35 clock nets excluded from IPO operation.
+*** TnsOpt #1 [begin] (optDesign #1) : totSession cpu/real = 0:00:45.2/0:03:04.9 (0.2), mem = 4721.2M
+*info: 35 clock nets excluded
+*info: 1 no-driver net excluded.
+** GigaOpt Optimizer WNS Slack -0.012 TNS Slack -0.053 Density 82.24
+OptDebug: Start of Optimizer TNS Pass:
++----------+------+------+
+|Path Group|   WNS|   TNS|
++----------+------+------+
+|default   |-0.012|-0.053|
+|reg2reg   | 0.924| 0.000|
+|HEPG      | 0.924| 0.000|
+|All Paths |-0.012|-0.053|
++----------+------+------+
+
+Checking setup slack degradation ...
+
+*** Finished Optimize Step Cumulative (cpu=0:00:00.0 real=0:00:00.0 mem=4721.2M) ***
+OptDebug: End of Optimizer TNS Pass:
++----------+------+------+
+|Path Group|   WNS|   TNS|
++----------+------+------+
+|default   |-0.012|-0.053|
+|reg2reg   | 0.924| 0.000|
+|HEPG      | 0.924| 0.000|
+|All Paths |-0.012|-0.053|
++----------+------+------+
+
+OptDebug: End of Setup Fixing:
++----------+------+------+
+|Path Group|   WNS|   TNS|
++----------+------+------+
+|default   |-0.012|-0.053|
+|reg2reg   | 0.924| 0.000|
+|HEPG      | 0.924| 0.000|
+|All Paths |-0.012|-0.053|
++----------+------+------+
+
+
+*** Finish Post Route Setup Fixing (cpu=0:00:00.1 real=0:00:00.0 mem=4721.2M) ***
+*** TnsOpt #1 [finish] (optDesign #1) : cpu/real = 0:00:00.9/0:00:00.9 (1.0), totSession cpu/real = 0:00:46.1/0:03:05.8 (0.2), mem = 4721.2M
+End: GigaOpt Optimization in post-eco TNS mode
+Running postRoute recovery in postEcoRoute mode
+**optDesign ... cpu = 0:00:17, real = 0:00:24, mem = 2626.5M, totSessionCpu=0:00:46 **
+** INFO: Initializing Glitch Interface
+Checking setup slack degradation ...
+Checking DRV degradation...
+**INFO: Skipping DRV recovery as drv did not degrade beyond margin
+** INFO Cleaning up Glitch Interface
+Finish postRoute recovery in postEcoRoute mode (cpu=0:00:00, real=0:00:00, mem=4721.20M, totSessionCpu=0:00:46).
+**optDesign ... cpu = 0:00:17, real = 0:00:24, mem = 2626.6M, totSessionCpu=0:00:46 **
+
+Latch borrow mode reset to max_borrow
+
+Optimization is working on the following views:
+  Setup views: AV1 
+  Hold  views:  AV4
+**INFO: flowCheckPoint #8 FinalSummary
+OPTC: user 20.0
+Reported timing to dir rpt/L13_72/3_optDesign
+**optDesign ... cpu = 0:00:18, real = 0:00:24, mem = 2626.1M, totSessionCpu=0:00:46 **
+Saving timing graph ...
+Done save timing graph
+Starting delay calculation for Hold views
+AAE_INFO: opIsDesignInPostRouteState() is 1
+AAE_INFO: resetNetProps viewIdx 3 
+Starting SI iteration 1 using Infinite Timing Windows
+#################################################################################
+# Design Stage: PostRoute
+# Design Name: rsa_apb
+# Design Mode: 90nm
+# Analysis Mode: MMMC OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI On 
+#################################################################################
+AAE_INFO: 1 threads acquired from CTE.
+Start delay calculation (fullDC) (1 T). (MEM=4712.8)
+Total number of fetched objects 4348
+AAE_INFO-618: Total number of nets in the design is 4354,  100.0 percent of the nets selected for SI analysis
+End delay calculation. (MEM=4696.8 CPU=0:00:00.3 REAL=0:00:00.0)
+End delay calculation (fullDC). (MEM=4696.8 CPU=0:00:00.3 REAL=0:00:00.0)
+Loading CTE timing window with TwFlowType 0...(CPU = 0:00:00.0, REAL = 0:00:00.0, MEM = 4696.8M)
+Add other clocks and setupCteToAAEClockMapping during iter 1
+Loading CTE timing window is completed (CPU = 0:00:00.0, REAL = 0:00:00.0, MEM = 4696.8M)
+Starting SI iteration 2
+Start delay calculation (fullDC) (1 T). (MEM=4705.2)
+Glitch Analysis: View AV4 -- Total Number of Nets Skipped = 0. 
+Glitch Analysis: View AV4 -- Total Number of Nets Analyzed = 4348. 
+Total number of fetched objects 4348
+AAE_INFO-618: Total number of nets in the design is 4354,  32.5 percent of the nets selected for SI analysis
+End delay calculation. (MEM=4705.2 CPU=0:00:00.1 REAL=0:00:00.0)
+End delay calculation (fullDC). (MEM=4705.2 CPU=0:00:00.1 REAL=0:00:00.0)
+*** Done Building Timing Graph (cpu=0:00:00.8 real=0:00:01.0 totSessionCpu=0:00:47.5 mem=4705.2M)
+Restoring timing graph ...
+AAE_INFO: Resetting and re-constructing cache for AAE clocks ...
+Done restore timing graph
+** INFO: Initializing Glitch Interface
+** INFO: Initializing Glitch Interface
+
+------------------------------------------------------------------
+     optDesign Final SI Timing Summary
+------------------------------------------------------------------
+
+Setup views included:
+ AV1 
+Hold views included:
+ AV4
+
++--------------------+---------+---------+---------+
+|     Setup mode     |   all   | reg2reg | default |
++--------------------+---------+---------+---------+
+|           WNS (ns):| -0.012  |  0.925  | -0.012  |
+|           TNS (ns):| -0.053  | -0.000  | -0.053  |
+|    Violating Paths:|    8    |    0    |    8    |
+|          All Paths:|  2300   |  1414   |  1022   |
++--------------------+---------+---------+---------+
+
++--------------------+---------+---------+---------+
+|     Hold mode      |   all   | reg2reg | default |
++--------------------+---------+---------+---------+
+|           WNS (ns):| -0.000  | -0.000  |  0.019  |
+|           TNS (ns):| -0.000  | -0.000  | -0.000  |
+|    Violating Paths:|    3    |    3    |    0    |
+|          All Paths:|  2300   |  1414   |  1022   |
++--------------------+---------+---------+---------+
+
++----------------+-------------------------------+------------------+
+|                |              Real             |       Total      |
+|    DRVs        +------------------+------------+------------------|
+|                |  Nr nets(terms)  | Worst Vio  |  Nr nets(terms)  |
++----------------+------------------+------------+------------------+
+|   max_cap      |      0 (0)       |   0.000    |      0 (0)       |
+|   max_tran     |     44 (44)      |   -0.720   |     46 (46)      |
+|   max_fanout   |      0 (0)       |     0      |      0 (0)       |
+|   max_length   |      0 (0)       |     0      |      0 (0)       |
++----------------+------------------+------------+------------------+
+
+Density: 82.240%
+------------------------------------------------------------------
+**optDesign ... cpu = 0:00:19, real = 0:00:26, mem = 2662.2M, totSessionCpu=0:00:48 **
+ ReSet Options after AAE Based Opt flow 
+*** Finished optDesign ***
+Info: final physical memory for 2 CRR processes is 842.78MB.
+Info: Summary of CRR changes:
+      - Timing transform commits:       0
+Info: Destroy the CCOpt slew target map.
+*** optDesign #1 [finish] () : cpu/real = 0:00:19.4/0:00:33.7 (0.6), totSession cpu/real = 0:00:48.1/0:03:15.2 (0.2), mem = 4766.2M
+<CMD> timeDesign -postRoute -outDir rpt/L13_72/4_final_setup
+*** timeDesign #3 [begin] () : totSession cpu/real = 0:00:48.1/0:03:15.2 (0.2), mem = 4766.2M
+ Reset EOS DB
+Ignoring AAE DB Resetting ...
+#Start Inst Signature in MT(0)
+#Start Net Signature in MT(20996988)
+#Calculate SNet Signature in MT (63250874)
+#Run time and memory report for RC extraction:
+#RC extraction running on  Core_i5 2.60GHz 24576KB Cache 20CPU.
+#Run Statistics for snet signature:
+#   Cpu time = 00:00:00, elapsed time = 00:00:00 .
+#   Increased memory =     0.00 (MB), total memory =  2623.47 (MB), peak memory =  2895.07 (MB)
+#Run Statistics for Net Final Signature:
+#   Cpu time = 00:00:00, elapsed time = 00:00:00 .
+#   Increased memory =     0.00 (MB), total memory =  2623.47 (MB), peak memory =  2895.07 (MB)
+#Run Statistics for Net launch:
+#   Cpu time = 00:00:00, elapsed time = 00:00:00 .
+#   Increased memory =     0.00 (MB), total memory =  2623.47 (MB), peak memory =  2895.07 (MB)
+#Run Statistics for Net init_dbsNet_slist:
+#   Cpu time = 00:00:00, elapsed time = 00:00:00 .
+#   Increased memory =     0.00 (MB), total memory =  2623.47 (MB), peak memory =  2895.07 (MB)
+#Run Statistics for net signature:
+#   Cpu time = 00:00:00, elapsed time = 00:00:00 .
+#   Increased memory =     0.00 (MB), total memory =  2623.47 (MB), peak memory =  2895.07 (MB)
+#Run Statistics for inst signature:
+#   Cpu time = 00:00:00, elapsed time = 00:00:00 .
+#   Increased memory =   -38.61 (MB), total memory =  2623.47 (MB), peak memory =  2895.07 (MB)
+The design is extracted. Skipping TQuantus.
+** INFO: Initializing Glitch Interface
+** INFO: Initializing Glitch Interface
+
+------------------------------------------------------------------
+          timeDesign Summary
+------------------------------------------------------------------
+
+Setup views included:
+ AV1 
+
++--------------------+---------+---------+---------+
+|     Setup mode     |   all   | reg2reg | default |
++--------------------+---------+---------+---------+
+|           WNS (ns):| -0.012  |  0.925  | -0.012  |
+|           TNS (ns):| -0.053  |  0.000  | -0.053  |
+|    Violating Paths:|    8    |    0    |    8    |
+|          All Paths:|  2300   |  1414   |  1022   |
++--------------------+---------+---------+---------+
+
++----------------+-------------------------------+------------------+
+|                |              Real             |       Total      |
+|    DRVs        +------------------+------------+------------------|
+|                |  Nr nets(terms)  | Worst Vio  |  Nr nets(terms)  |
++----------------+------------------+------------+------------------+
+|   max_cap      |      0 (0)       |   0.000    |      0 (0)       |
+|   max_tran     |     44 (44)      |   -0.720   |     46 (46)      |
+|   max_fanout   |      0 (0)       |     0      |      0 (0)       |
+|   max_length   |      0 (0)       |     0      |      0 (0)       |
++----------------+------------------+------------+------------------+
+
+Density: 82.240%
+------------------------------------------------------------------
+Reported timing to dir rpt/L13_72/4_final_setup
+Total CPU time: 0.34 sec
+Total Real time: 0.0 sec
+Total Memory Usage: 4766.1875 Mbytes
+Reset AAE Options
+*** timeDesign #3 [finish] () : cpu/real = 0:00:00.3/0:00:00.5 (0.7), totSession cpu/real = 0:00:48.5/0:03:15.6 (0.2), mem = 4766.2M
+<CMD> timeDesign -postRoute -hold -outDir rpt/L13_72/4_final_hold
+*** timeDesign #4 [begin] () : totSession cpu/real = 0:00:48.5/0:03:15.6 (0.2), mem = 4766.2M
+ Reset EOS DB
+Ignoring AAE DB Resetting ...
+#Start Inst Signature in MT(0)
+#Start Net Signature in MT(20996988)
+#Calculate SNet Signature in MT (63250874)
+#Run time and memory report for RC extraction:
+#RC extraction running on  Core_i5 2.60GHz 24576KB Cache 20CPU.
+#Run Statistics for snet signature:
+#   Cpu time = 00:00:00, elapsed time = 00:00:00 .
+#   Increased memory =     0.00 (MB), total memory =  2624.08 (MB), peak memory =  2895.07 (MB)
+#Run Statistics for Net Final Signature:
+#   Cpu time = 00:00:00, elapsed time = 00:00:00 .
+#   Increased memory =     0.00 (MB), total memory =  2624.08 (MB), peak memory =  2895.07 (MB)
+#Run Statistics for Net launch:
+#   Cpu time = 00:00:00, elapsed time = 00:00:00 .
+#   Increased memory =     0.00 (MB), total memory =  2624.08 (MB), peak memory =  2895.07 (MB)
+#Run Statistics for Net init_dbsNet_slist:
+#   Cpu time = 00:00:00, elapsed time = 00:00:00 .
+#   Increased memory =     0.00 (MB), total memory =  2624.08 (MB), peak memory =  2895.07 (MB)
+#Run Statistics for net signature:
+#   Cpu time = 00:00:00, elapsed time = 00:00:00 .
+#   Increased memory =     0.00 (MB), total memory =  2624.08 (MB), peak memory =  2895.07 (MB)
+#Run Statistics for inst signature:
+#   Cpu time = 00:00:00, elapsed time = 00:00:00 .
+#   Increased memory =     0.00 (MB), total memory =  2624.08 (MB), peak memory =  2895.07 (MB)
+The design is extracted. Skipping TQuantus.
+*** Enable all active views. ***
+
+Optimization is working on the following views:
+  Setup views:  AV1
+  Hold  views: AV4 
+OPTC: user 20.0
+Starting delay calculation for Hold views
+AAE_INFO: opIsDesignInPostRouteState() is 1
+AAE_INFO: resetNetProps viewIdx 3 
+Starting SI iteration 1 using Infinite Timing Windows
+#################################################################################
+# Design Stage: PostRoute
+# Design Name: rsa_apb
+# Design Mode: 90nm
+# Analysis Mode: MMMC OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI On 
+#################################################################################
+AAE_INFO: 1 threads acquired from CTE.
+Start delay calculation (fullDC) (1 T). (MEM=4712.8)
+Reading RCDB with compressed RC data.
+Total number of fetched objects 4348
+AAE_INFO-618: Total number of nets in the design is 4354,  100.0 percent of the nets selected for SI analysis
+End delay calculation. (MEM=4696.8 CPU=0:00:00.3 REAL=0:00:01.0)
+End delay calculation (fullDC). (MEM=4696.8 CPU=0:00:00.3 REAL=0:00:01.0)
+Loading CTE timing window with TwFlowType 0...(CPU = 0:00:00.0, REAL = 0:00:00.0, MEM = 4696.8M)
+Add other clocks and setupCteToAAEClockMapping during iter 1
+Loading CTE timing window is completed (CPU = 0:00:00.0, REAL = 0:00:00.0, MEM = 4696.8M)
+Starting SI iteration 2
+Start delay calculation (fullDC) (1 T). (MEM=4705.2)
+Glitch Analysis: View AV4 -- Total Number of Nets Skipped = 0. 
+Glitch Analysis: View AV4 -- Total Number of Nets Analyzed = 4348. 
+Total number of fetched objects 4348
+AAE_INFO-618: Total number of nets in the design is 4354,  32.5 percent of the nets selected for SI analysis
+End delay calculation. (MEM=4705.2 CPU=0:00:00.0 REAL=0:00:00.0)
+End delay calculation (fullDC). (MEM=4705.2 CPU=0:00:00.1 REAL=0:00:00.0)
+*** Done Building Timing Graph (cpu=0:00:00.8 real=0:00:01.0 totSessionCpu=0:00:49.4 mem=4705.2M)
+
+------------------------------------------------------------------
+          timeDesign Summary
+------------------------------------------------------------------
+
+Hold views included:
+ AV4 
+
++--------------------+---------+---------+---------+
+|     Hold mode      |   all   | reg2reg | default |
++--------------------+---------+---------+---------+
+|           WNS (ns):| -0.000  | -0.000  |  0.019  |
+|           TNS (ns):| -0.000  | -0.000  | -0.000  |
+|    Violating Paths:|    3    |    3    |    0    |
+|          All Paths:|  2300   |  1414   |  1022   |
++--------------------+---------+---------+---------+
+
+Density: 82.240%
+------------------------------------------------------------------
+*** Enable all active views. ***
+Reported timing to dir rpt/L13_72/4_final_hold
+Total CPU time: 1.0 sec
+Total Real time: 1.0 sec
+Total Memory Usage: 4686.628906 Mbytes
+Reset AAE Options
+*** timeDesign #4 [finish] () : cpu/real = 0:00:01.0/0:00:01.0 (1.0), totSession cpu/real = 0:00:49.5/0:03:16.6 (0.3), mem = 4686.6M
+<CMD> saveDesign db/L13_72ns.enc
+The in-memory database contained RC information but was not saved. To save 
+the RC information, use saveDesign's -rc option. Note: Saving RC information can be quite large, 
+so it should only be saved when it is really desired.
+% Begin save design ... (date=12/07 12:22:50, mem=2522.8M)
+% Begin Save ccopt configuration ... (date=12/07 12:22:50, mem=2522.8M)
+% End Save ccopt configuration ... (date=12/07 12:22:50, total cpu=0:00:00.0, real=0:00:00.0, peak res=2523.6M, current mem=2523.6M)
+% Begin Save netlist data ... (date=12/07 12:22:50, mem=2523.6M)
+Writing Binary DB to db/L13_72ns.enc.dat/rsa_apb.v.bin in single-threaded mode...
+% End Save netlist data ... (date=12/07 12:22:50, total cpu=0:00:00.0, real=0:00:00.0, peak res=2523.7M, current mem=2523.7M)
+Saving symbol-table file ...
+Saving congestion map file db/L13_72ns.enc.dat/rsa_apb.route.congmap.gz ...
+% Begin Save AAE data ... (date=12/07 12:22:50, mem=2523.7M)
+Saving AAE Data ...
+% End Save AAE data ... (date=12/07 12:22:50, total cpu=0:00:00.0, real=0:00:00.0, peak res=2525.9M, current mem=2525.9M)
+Saving preference file db/L13_72ns.enc.dat/gui.pref.tcl ...
+Saving mode setting ...
+Saving global file ...
+% Begin Save floorplan data ... (date=12/07 12:22:50, mem=2527.8M)
+Saving floorplan file ...
+Convert 0 swires and 0 svias from compressed groups
+% End Save floorplan data ... (date=12/07 12:22:50, total cpu=0:00:00.0, real=0:00:00.0, peak res=2528.2M, current mem=2528.2M)
+Saving PG file db/L13_72ns.enc.dat/rsa_apb.pg.gz, version#2, (Created by Innovus v22.18-s118_1 on Mon Dec  7 12:22:50 2026)
+*** Completed savePGFile (cpu=0:00:00.0 real=0:00:00.0 mem=4694.6M) ***
+Saving Drc markers ...
+... No Drc file written since there is no markers found.
+% Begin Save placement data ... (date=12/07 12:22:50, mem=2528.2M)
+** Saving stdCellPlacement_binary (version# 2) ...
+Save Adaptive View Pruning View Names to Binary file
+% End Save placement data ... (date=12/07 12:22:50, total cpu=0:00:00.0, real=0:00:00.0, peak res=2528.5M, current mem=2528.5M)
+% Begin Save routing data ... (date=12/07 12:22:50, mem=2528.5M)
+Saving route file ...
+*** Completed saveRoute (cpu=0:00:00.0 real=0:00:00.0 mem=4694.6M) ***
+% End Save routing data ... (date=12/07 12:22:50, total cpu=0:00:00.0, real=0:00:00.0, peak res=2528.6M, current mem=2528.6M)
+Saving SCANDEF file ...
+*** Scan Trace Summary (runtime: cpu: 0:00:00.0 , real: 0:00:00.0): 
+Successfully traced 1 scan chain  (total 708 scan bits).
+Start applying DEF ordered sections ...
+Successfully applied all DEF ordered sections.
+*** Scan Sanity Check Summary:
+*** 1 scan chain  passed sanity check.
+Saving property file db/L13_72ns.enc.dat/rsa_apb.prop
+*** Completed saveProperty (cpu=0:00:00.0 real=0:00:00.0 mem=4694.6M) ***
+#Saving pin access data to file db/L13_72ns.enc.dat/rsa_apb.apa ...
+#
+Saving preRoute extracted patterns in file 'db/L13_72ns.enc.dat/rsa_apb.techData.gz' ...
+Saving preRoute extraction data in directory 'db/L13_72ns.enc.dat/extraction/' ...
+% Begin Save power constraints data ... (date=12/07 12:22:50, mem=2531.4M)
+% End Save power constraints data ... (date=12/07 12:22:50, total cpu=0:00:00.0, real=0:00:00.0, peak res=2531.4M, current mem=2531.4M)
+QX
+QX
+QX
+Generated self-contained design L13_72ns.enc.dat
+Slow1.0 Fast1.0
+QX
+Functional Redu_clock
+../constraints/rsa_apb_functional_apertado.sdc
+/home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/innovus/db/L07_route.enc.dat/mmmc/modes/Redu_clock/Redu_clock.sdc.gz
+% End save design ... (date=12/07 12:22:51, total cpu=0:00:00.5, real=0:00:01.0, peak res=2548.4M, current mem=2548.4M)
+
+*** Memory Usage v#2 (Current mem = 4710.629M, initial mem = 653.535M) ***
+*** Message Summary: 30 warning(s), 2 error(s)
+
+--- Ending "Innovus" (totcpu=0:01:12, real=0:08:56, mem=4710.6M) ---

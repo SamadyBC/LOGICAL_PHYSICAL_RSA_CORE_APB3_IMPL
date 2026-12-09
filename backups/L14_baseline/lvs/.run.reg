@@ -1,0 +1,31 @@
+# This Pegasus GUI File Index Registry was created automatically
+# Do not attempt to modify this file as any change may lead
+# to Pegasus GUI Tools malfunction.
+# 
+"Pegasus Job Mode" internal none lvs
+"Rule File" input text /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/pegasus/lvs/lvs_rsa_apb.rul
+"Comparison Report" output cls /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/pegasus/lvs/rsa_apb.lvsrpt.cls
+"Extraction Report" output erc /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/pegasus/lvs/rsa_apb.lvsrpt
+"Layout GDSII" input none /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/pegasus/lvs/rsa_apb.gds
+"LVS Report Options" internal none -none
+"Schematic Top Cell" internal none rsa_apb
+"Layout Top Cell" internal none rsa_apb
+"SCONNECT RDB" output rdb /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/pegasus/lvs/rsa_apb.softchk
+"ERC Summary" output text /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/pegasus/lvs/result.sum
+"Extraction Result" internal none CLEAN
+"ERC Result" internal none EMPTY
+"Run Directory" internal none /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/pegasus/lvs/
+"Pegasus Mode Info" internal none OFGIGMDBGOBAFBBFPKJKDNABABNONHKE
+"Report MaxResults" internal none 1000
+"Pegasus Version" internal none 22.25-s003
+"Binary Name" internal none Pegasus
+"Pegasus Build Date" internal none "Tue Sep 12 17:08:27 PDT 2023"
+"Pegasus Job Time" internal none 1796823631
+"Schematic Netlist" input text /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/cdl/gsclib045.cdl
+"Schematic Netlist" input text /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/pegasus/lvs/../../innovus/outputs/rsa_apb_lvs.v
+"Comparison Result" internal none MISMATCH
+"LVS Run Name" internal none rsa_apb.lvsrpt
+"Pegasus Version" internal none 22.25-s003
+"Binary Name" internal none pegasusnvn
+"Pegasus Build Date" internal none "Tue Sep 12 17:08:27 PDT 2023"
+"Pegasus Job Time" internal none 1796823641

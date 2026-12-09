@@ -1,0 +1,28 @@
+			*****************************************************
+			**                                                 **
+			**                L V S  R E P O R T               **
+			**                                                 **
+			*****************************************************
+
+
+Report File Name         : rsa_apb.lvsrpt
+ERC Summary File         : /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/pegasus/lvs/result.sum
+LVS Comparison Report    : rsa_apb.lvsrpt.cls
+LVS Softchk Report       : rsa_apb.softchk
+Layout Name              : rsa_apb.gds ("rsa_apb")
+User Name                : aluno
+Creation Time            : Wed Dec  9 14:02:29 2026
+Current directory        : /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/pegasus/lvs
+Pegasus Version          : 22.25-s003 Tue Sep 12 17:08:27 PDT 2023
+
+
+			*****************************************************
+			**                                                 **
+			**            D E V E X T  R E P O R T             **
+			**                                                 **
+			*****************************************************
+
+
+    LVS_SOFTCHK psubstrate -TYPE CONTACT   Total Result        0 (       0)
+    LVS_SOFTCHK nwell_conn -TYPE CONTACT   Total Result        0 (       0)
+    LVS_SOFTCHK Nburied -TYPE CONTACT   Total Result        0 (       0)

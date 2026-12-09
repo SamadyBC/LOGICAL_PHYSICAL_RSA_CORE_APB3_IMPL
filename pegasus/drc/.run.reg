@@ -1,0 +1,16 @@
+# This Pegasus GUI File Index Registry was created automatically
+# Do not attempt to modify this file as any change may lead
+# to Pegasus GUI Tools malfunction.
+# 
+"Pegasus Job Mode" internal none drc
+"Rule File" input text /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/pegasus/drc/drc_rsa_apb.rul
+"Layout GDSII" input none /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/pegasus/drc/rsa_apb.gds
+"DRC Summary" output text /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/pegasus/drc/result.sum
+"ASCII DRC Report Database" output rdb /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/pegasus/drc/rsa_apb.db
+"Run Directory" internal none /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/pegasus/drc/
+"Pegasus Mode Info" internal none OFGIGMDBGOBAFBBFHLOMHJGOPEBNNBPM
+"Report MaxResults" internal none 1000
+"Pegasus Version" internal none 22.25-s003
+"Binary Name" internal none Pegasus
+"Pegasus Build Date" internal none "Tue Sep 12 17:08:27 PDT 2023"
+"Pegasus Job Time" internal none 1796835433

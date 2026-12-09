@@ -1,0 +1,15 @@
+layout_path "rsa_apb.gds" gdsii;
+layout_primary "rsa_apb";
+// O CDL das celulas antes do Verilog, que so as instancia
+schematic_path "/home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/cdl/gsclib045.cdl" cdl;
+
+
+schematic_path "../../innovus/outputs/rsa_apb_lvs.v" verilog;
+schematic_primary "rsa_apb";
+results_db -erc "rsa_apb.erc.db" -ascii;
+lvs_power_name VDD;
+lvs_ground_name VSS;
+// Reconhece portas logicas (INV, NAND, NOR, AOI...) nos dois lados: assim a troca
+// de entradas equivalentes de uma porta nao vira divergencia
+lvs_recognize_gates -all;
+include "/home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gpdk045_v_6_0/pvs/pvlLVS.rul"

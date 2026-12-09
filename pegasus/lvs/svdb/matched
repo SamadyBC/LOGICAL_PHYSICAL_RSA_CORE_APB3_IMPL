@@ -1,0 +1,38 @@
+##############################################################################################################
+#####  
+#####                                       Pegasus LVS COMPARISON
+#####  
+#####  Version                       :   22.25-s003
+#####  NVN Run Start                 :   Wed Dec  9 14:02:39 2026
+#####  ERC Summary File              :   result.sum
+#####  Extraction Report File        :   rsa_apb.lvsrpt
+#####  Comparison Report File        :   rsa_apb.lvsrpt.cls
+#####  Top Cell                      :   rsa_apb  <vs>  rsa_apb
+#####  
+#####  Run Result                    :   MATCH
+#####  
+#####  Run Summary                   :   [INFO]  ERC Results: Empty
+#####                                :   [INFO]  Extraction Clean
+#####                                :   [INFO]  Some Sections Have Been Truncated
+#####                                :   [INFO]  Unconnected Corresponding Top Cell Pin(s) Exists
+#####  
+#####  Layout Design                 :   rsa_apb.gds (gdsii)
+#####  Layout File                   :   svdb/rsa_apb.net (cdl)
+#####  Schematic File                :   /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/gpdk045_workspace/gsclib045_all_v4.4/gsclib045/cdl/gsclib045.cdl (cdl)
+#####  Schematic File                :   ../../innovus/outputs/rsa_apb_lvs.v (verilog)
+#####  Rules File                    :   /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/pegasus/lvs/lvs_rsa_apb.rul
+#####  Pin Swap File                 :   rsa_apb.lvsrpt.cps
+#####  
+#####  Extraction CPU Time           :   0h 0m 6s - (6s)
+#####  Extraction Exec Time          :   0h 0m 9s - (9s)
+#####  Extraction Peak Memory Usage  :   151.00MB
+#####  NVN CPU Time                  :   0h 0m 0s - (0s)                 
+#####  NVN Exec Time                 :   0h 0m 1s - (1s)                 
+#####  NVN Peak Memory Usage         :   502.44MB
+#####  LVS Total CPU Time            :   0h 0m 6s - (6s)                 
+#####  LVS Total Exec Time           :   0h 0m 10s - (10s)               
+#####  LVS Total Peak Memory Usage   :   502.44MB
+#####  
+##############################################################################################################
+
+

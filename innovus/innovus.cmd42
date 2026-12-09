@@ -1,0 +1,228 @@
+#######################################################
+#                                                     
+#  Innovus Command Logging File                     
+#  Created on Wed Dec  9 12:22:01 2026                
+#                                                     
+#######################################################
+
+#@(#)CDS: Innovus v22.18-s118_1 (64bit) 04/28/2025 11:32 (Linux 3.10.0-693.el7.x86_64)
+#@(#)CDS: NanoRoute 22.18-s118_1 NR250220-2048/22_18-UB (database version 18.20.629) {superthreading v2.20}
+#@(#)CDS: AAE 22.18-s011 (64bit) 04/28/2025 (Linux 3.10.0-693.el7.x86_64)
+#@(#)CDS: CTE 22.18-s039_1 () Feb 18 2025 04:04:55 ( )
+#@(#)CDS: SYNTECH 22.18-s005_1 () Nov 27 2024 22:27:27 ( )
+#@(#)CDS: CPE v22.18-s071
+#@(#)CDS: IQuantus/TQuantus 21.2.2-s369 (64bit) Tue May 7 14:30:42 PDT 2024 (Linux 3.10.0-693.el7.x86_64)
+
+set_global _enable_mmmc_by_default_flow      $CTE::mmmc_default
+suppressMessage ENCEXT-2799
+getVersion
+define_proc_arguments ViaFillQor -info {This procedure extracts Viafill details from innovus db} -define_args {
+		{-window "window coordinates" "" list optional}
+		{-window_size "window size in microns" "" string optional}
+	
+	}
+define_proc_arguments ProcessFills -info {This procedure processes Fill types} -define_args {
+    {-fillInfo "Design Fill data" "" list required}
+				{-csvName "File path for Fill Data csv file" "Path of CSV file" string required}
+				{-selectFill "type of fill to be selected in session" "list of BRIDGE/EXTENSION/STAMP/FLOATING" list required}
+    {-output_data "Boolean Flag to output Fill Data for further processing" "" string required}
+}
+define_proc_arguments FillQor -info {This procedure extracts fill details from innovus db} -define_args {
+    {-layers "Fills Cleanup on which all layers" "list of Metal/Routing layers" list optional}
+				{-selectFill "type of fill to be selected in session" "list of BRIDGE/EXTENSION/STAMP/FLOATING" list optional}
+				{-outData "Boolean Flag to output Fill Data for further processing" "" boolean optional}
+    {-outDataFile "File path for Fill Data csv file" "Path of CSV file" string optional}
+}
+define_proc_arguments ProcessFills_fast -info {This procedure processes Fill types} -define_args {
+    {-fillInfo "Design Fill data" "" list required}
+				{-csvName "File path for Fill Data csv file" "Path of CSV file" string required}
+				{-selectFill "type of fill to be selected in session" "list of BRIDGE/EXTENSION/STAMP/FLOATING" list required}
+    {-output_data "Boolean Flag to output Fill Data for further processing" "" string required}
+}
+define_proc_arguments FillQor_fast -info {This procedure extracts fill details from innovus db} -define_args {
+    {-layers "Fills Cleanup on which all layers" "list of Metal/Routing layers" list optional}
+				{-selectFill "type of fill to be selected in session" "list of BRIDGE/EXTENSION/STAMP/FLOATING" list optional}
+				{-outData "Boolean Flag to output Fill Data for further processing" "" boolean optional}
+    {-outDataFile "File path for Fill Data csv file" "Path of CSV file" string optional}
+}
+define_proc_arguments ProcessFills_fast_stampOnly -info {This procedure processes Fill types} -define_args {
+    {-fillInfo "Design Fill data" "" list required}
+	
+}
+define_proc_arguments FillQor_fast_stampOnly -info {This procedure extracts fill details from innovus db} -define_args {
+    {-layers "Fills Cleanup on which all layers" "list of Metal/Routing layers" list optional}
+}
+win
+set enc_check_rename_command_name 1
+set init_pwr_net VDD
+set init_gnd_net VSS
+set init_mmmc_file genus_db/cmn/rsa_apb.mmmc.tcl
+set init_lef_file {../../gpdk045_workspace/gsclib045_all_v4.4/gsclib045/lef/gsclib045_tech.lef ../../gpdk045_workspace/gsclib045_all_v4.4/gsclib045/lef/gsclib045_macro.lef}
+set init_verilog ../genus/outputs/rsa_apb_netlist.v
+set init_top_cell rsa_apb
+init_design
+globalNetConnect VDD -type pgpin -pin VDD
+globalNetConnect VSS -type pgpin -pin VSS
+defIn ../genus/outputs/scan_chain.def
+floorPlan -adjustToSite -su 1.0 0.7 5.0 5.0 5.0 5.0
+fit
+editPin -side Left -layer Metal3 -spreadType center -spacing 1.0 -pin {editPin -side Left -layer Metal3 -spreadType center -spacing 1.0  +   -pin {PCLK PRESETn PSEL PENABLE PWRITE PADDR[*] PWDATA[*] PRDATA[*] PREADY PSLVERR irq}}
+editPin -side Left -layer Metal3 -spreadType center -spacing 1.0 { } -pin {PCLK PRESETn PSEL PENABLE PWRITE PADDR[*] PWDATA[*] PRDATA[*] PREADY PSLVERR irq}
+editPin -side Left -layer Metal3 -spreadType center -spacing 1.0 -pin {PCLK PRESETn PSEL PENABLE PWRITE PADDR[*] PWDATA[*] PRDATA[*] PREADY PSLVERR irq}
+fit
+zoomBox -3.67700 -11.94500 73.72650 80.87300
+zoomBox -1.72950 -6.40300 38.67550 42.04850
+zoomBox -0.74100 -3.35400 20.35100 21.93850
+zoomBox -0.11900 -1.65000 9.24000 9.57300
+pan -2.64900 -1.54400
+zoomBox -1.66850 -0.90050 3.21800 4.95900
+zoomBox -0.99750 -0.51200 1.55300 2.54650
+zoomBox -0.62950 -0.31750 0.70200 1.27900
+zoomBox -0.36200 -0.21500 0.22950 0.49400
+zoomBox -0.25750 -0.13600 0.10650 0.30050
+zoomBox -0.41100 -0.25050 0.28600 0.58550
+zoomBox -0.81450 -0.54300 0.75750 1.34200
+pan 0.83650 0.41250
+zoomBox -0.50600 -0.71550 2.50600 2.89650
+zoomBox -1.89200 -1.55950 4.89650 6.58100
+pan 1.76700 1.06600
+zoomBox -1.83250 -2.07350 11.17350 13.52250
+zoomBox -4.08800 -3.81750 17.09050 21.57850
+zoomBox -5.68500 -4.71650 19.23100 25.16150
+zoomBox -6.20400 -4.04500 23.10900 31.10550
+pan -0.37750 1.78150
+zoomBox -17.47050 -9.92800 38.68500 57.41050
+zoomBox -38.60950 -21.04650 68.96750 107.95400
+pan 31.06400 27.51000
+zoomBox -40.52650 -31.41800 165.55700 215.70650
+zoomBox -52.68400 -39.17800 189.76750 251.55700
+zoomBox -21.10650 -19.21650 127.78950 159.33150
+editPin -side Left -layer Metal3 -spreadType center -spacing 1.0 -pin {scanin scanout}
+fit
+zoomBox -4.86850 -13.66000 86.19450 95.53800
+zoomBox -3.07350 -7.03550 44.46250 49.96700
+zoomBox -0.03250 -3.65150 17.89550 17.84700
+pan -5.33000 -4.02750
+zoomBox -2.85100 -1.86550 6.50750 9.35650
+zoomBox -1.47700 -0.67300 2.67550 4.30650
+zoomBox -0.80350 -0.26050 1.03900 1.94900
+panPage 0 1
+fit
+zoomBox -4.86850 29.88450 86.19450 139.08250
+zoomBox -3.01150 68.47050 44.52450 125.47300
+zoomBox -1.56450 92.82100 19.52850 118.11450
+zoomBox -0.54650 103.95550 8.81250 115.17850
+zoomBox -0.10600 108.41450 4.78000 114.27350
+zoomBox 0.14500 111.11850 2.31350 113.71900
+pan -0.92550 111.32550
+zoomBox -2.75000 110.38050 3.00150 117.27750
+zoomBox -7.94000 107.19000 7.31200 125.47950
+pan 4.72950 100.18150
+pan -0.58600 81.13300
+zoomBox -13.00500 67.54500 21.36950 108.76500
+zoomBox -19.44650 61.36600 28.13050 118.41800
+zoomBox -34.98000 51.48350 42.49150 144.38300
+zoomBox -60.66950 34.51800 65.48050 185.79050
+pan 7.35700 -6.91700
+zoomBox -25.89150 -29.34350 39.96050 49.62250
+zoomBox -9.40650 -2.47350 15.42950 27.30850
+zoomBox -3.84550 7.23400 7.17500 20.44900
+pan -0.01550 18.16550
+pan 0.90800 19.44750
+zoomBox -1.34150 17.23950 3.54900 23.10400
+zoomBox -0.26650 18.36600 1.90400 20.96900
+zoomBox -0.07800 18.60800 1.49050 20.48900
+zoomBox -0.26400 18.34700 1.90700 20.95050
+zoomBox -0.49400 18.54700 2.06050 21.61000
+pan -0.51350 19.97400
+pan -0.04350 21.82100
+pan 0.11650 23.00900
+pan -0.01450 24.00450
+pan -0.01450 24.87650
+pan 0.02900 26.13000
+pan -0.01500 27.28950
+pan -0.06550 28.70000
+pan 0.12350 30.28800
+pan -0.05450 31.61100
+pan 0.00700 33.36250
+pan -0.06900 34.66000
+pan 0.03600 36.26250
+pan -0.02200 37.80000
+pan -0.01500 39.24300
+pan -0.02200 40.64600
+pan -0.08000 41.99750
+zoomBox -1.24800 41.95250 1.75750 45.55650
+pan -0.36250 43.22700
+pan 0.20100 45.17150
+pan 0.08950 46.82550
+pan -0.07700 48.55300
+pan 0.06850 50.31050
+pan 0.00450 51.88400
+pan 0.09850 53.55950
+pan -0.01300 55.09000
+pan 0.01750 56.44100
+pan -0.02100 57.98400
+pan 0.12400 59.17650
+pan 0.05150 60.01850
+pan -0.00850 61.60450
+pan -0.29500 63.52850
+pan -0.11950 65.48650
+zoomBox -3.01150 63.31150 3.76250 71.43450
+zoomBox -6.11800 61.37000 6.85950 76.93200
+zoomBox -16.16200 57.38750 13.08750 92.46200
+fit
+zoomBox 1.01900 -12.68450 66.81200 66.21100
+zoomBox 4.00600 -8.09600 33.19950 26.91100
+pan -18.31350 -12.10250
+zoomBox -5.30050 -3.63400 5.71050 9.57000
+zoomBox -1.61950 -1.78300 1.91150 2.45100
+zoomBox -0.57350 -1.15650 0.75850 0.44100
+editPin -side Left -layer Metal3 -spreadType center -spacing 1.0 -pin scan_en
+fit
+panPage 0 1
+panPage 0 1
+fit
+addRing -nets {VDD VSS} -layer {top Metal5 bottom Metal5 left Metal4 right Metal4} -width 0.16 -spacing 0.32
+sroute
+addStripe -nets {VDD VSS} -layer Metal4 -direction vertical -width 0.4 -spacing 0.4 -number_of_sets 4
+sroute -connect corePin
+setDesignMode -topRoutingLayer 4
+setDesignMode -bottomRoutingLayer 1
+place_design
+scanReorder
+assignIoPins
+add_ndr -name CTS_2W1S -width_multiplier {Metal1:Metal4 2.0}
+create_route_type -name top_rule -non_default_rule CTS_2W1S -top_preferred_layer Metal4 -bottom_preferred_layer Metal4
+create_route_type -name trunk_rule -non_default_rule CTS_2W1S -top_preferred_layer Metal4 -bottom_preferred_layer Metal3
+set_ccopt_property -net_type trunk route_type trunk_rule
+set_ccopt_property -net_type top route_type top_rule
+set_ccopt_property routing_top_min_fanout 10000
+set_ccopt_property update_io_latency false
+optDesign -preCTS
+ccopt_design
+clock_opt_design -cts
+setAnalysisMode -analysisType onChipVariation
+routeDesign -globalDetail
+route_opt_design -opt
+optDesign -postRoute
+panPage 0 1
+panPage 0 -1
+fit
+fit
+addFiller -cell { FILL1 FILL2 FILL4 FILL8 FILL16 FILL32 FILL64 } -prefix FILL
+ecoRoute -target
+zoomBox 13.86300 19.29400 120.99550 147.76150
+zoomBox 39.50300 70.93950 95.42750 138.00100
+zoomBox 47.25050 86.59050 87.65650 135.04300
+zoomBox 56.64600 106.67300 77.73850 131.96600
+zoomBox 60.60500 115.13600 73.55900 130.66950
+fit
+verifyConnectivity -type regular -geomConnect -error 1000 -warning 50
+verifyConnectivity -nets {VDD VSS} -type all -error 1000 -warning 50
+verify_drc
+saveDesign outputs/innovus_db/rsa_apb_placed.tcl
+defOut outputs/def/rsa_apb.def
+saveNetlist outputs/rsa_apb_postroute.v
+write_sdf -view AV1 outputs/${TOPO}_postroute_AV1.sdf
+saveNetlist -includePowerGround -excludeLeafCell outputs/rsa_apb_lvs.v
+streamOut outputs/gds/rsa_apb.gds -mapFile ../map/innovus2gds.layerMap -libName DesignLib -units 2000 -mode ALL -merge ../../gpdk045_workspace/gsclib045_all_v4.4/gsclib045/gds/gsclib045.gds

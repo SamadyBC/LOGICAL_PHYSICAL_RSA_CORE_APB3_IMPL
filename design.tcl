@@ -11,3 +11,4 @@ set DESIGN     rsa_apb
 set HDL_DIR    ../rtl/rsa_apb
 set HDL_FILES  {rsa_core.sv rsa_apb.sv}
 set CLK_PERIOD 10.0
+set RING_LAYERS  {top Metal5 bottom Metal5 left Metal4 right Metal4}

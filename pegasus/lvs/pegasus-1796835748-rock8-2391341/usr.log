@@ -1,0 +1,10 @@
+Pegasus 22.25-s003 e/Vajsb+dN/RtiwPsG3/Ag 2026-12-09 14:02:28 2391341 rock8
+Copyright 2023 Cadence Design Systems, Inc.
+All rights reserved worldwide.
+
+INFO:    Command Line Options: -lvs -dp 4 -check_schematic lvs_rsa_apb.rul
+INFO:    Launch host CPU: Model: Intel(R) Core(TM) i5-14500, OS: Rocky Linux release 8.10 (Green Obsidian), Logical cores: 20, Physical cores: 14, Cache: 24576 KB, CPU Speed: 2600 MHz
+         Launch host Memory: MemTotal: 31573 MB,  MemFree: 3709 MB,  SwapTotal: 15979 MB,  SwapFree: 15961 MB,  VmallocTotal: 33554431 MB,  VmallocUsed: 105 MB
+INFO:    Current path: /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/pegasus/lvs
+INFO:    Run directory same as current path
+INFO:    Log directory: /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/pegasus/lvs/pegasus-1796835748-rock8-2391341

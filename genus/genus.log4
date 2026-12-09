@@ -1,0 +1,372 @@
+Cadence Genus(TM) Synthesis Solution.
+Copyright 2025 Cadence Design Systems, Inc. All rights reserved worldwide.
+Cadence and the Cadence logo are registered trademarks and Genus is a trademark
+of Cadence Design Systems, Inc. in the United States and other countries.
+
+[11:46:18.048042] Configured Lic search path (22.01-s003): 5280@logus.unisinos.br:27020@modelab.unisinos.br
+
+Version: 22.18-s061_1, built Fri Apr 25 06:12:05 PDT 2025
+Options: -files ../scripts/genus_script.tcl 
+Date:    Wed Dec 09 11:46:18 2026
+Host:    rock8 (x86_64 w/Linux 4.18.0-553.193.1.el8_10.x86_64) (14cores*20cpus*1physical cpu*Intel(R) Core(TM) i5-14500 24576KB) (32331724KB)
+PID:     2268341
+OS:      Rocky Linux 8.10 (Green Obsidian)
+
+Checking out license: Genus_Synthesis
+[11:46:18.270209] Periodic Lic check successful
+[11:46:18.270217] Feature usage summary:
+[11:46:18.270217] Genus_Synthesis
+
+
+
+***********************************************************************************************************
+***********************************************************************************************************
+
+
+
+Finished executable startup (0 seconds elapsed).
+
+Loading tool scripts...
+Finished loading tool scripts (6 seconds elapsed).
+
+#@ Processing -files option
+@genus 1> source ../scripts/genus_script.tcl
+#@ Begin verbose source ../scripts/genus_script.tcl
+@file(genus_script.tcl) 1: source ../scripts-genus/1_init_design.tcl
+Sourcing '../scripts-genus/1_init_design.tcl' (Wed Dec 09 11:46:24 -03 2026)...
+#@ Begin verbose source ../scripts-genus/1_init_design.tcl
+@file(1_init_design.tcl) 1: source ../scripts/setup_paths.tcl
+Sourcing '../scripts/setup_paths.tcl' (Wed Dec 09 11:46:24 -03 2026)...
+#@ Begin verbose source ../scripts/setup_paths.tcl
+@file(setup_paths.tcl) 6: set PDK_DIR ../../gpdk045_workspace
+@file(setup_paths.tcl) 7: set LIB_DIR $PDK_DIR/gsclib045_all_v4.4
+@file(setup_paths.tcl) 10: if {![file exists ../design.tcl]} {
+    error "design.tcl nao encontrado em [file normalize ..]: rode a ferramenta de dentro de uma pasta de execucao do projeto (por exemplo, ~/ILF/rsa/innovus)"
+}
+@file(setup_paths.tcl) 13: source ../design.tcl
+Sourcing '../design.tcl' (Wed Dec 09 11:46:24 -03 2026)...
+#@ Begin verbose source ../design.tcl
+@file(design.tcl) 10: set DESIGN     rsa_apb
+@file(design.tcl) 11: set HDL_DIR    ../rtl/rsa_apb
+@file(design.tcl) 12: set HDL_FILES  {rsa_core.sv rsa_apb.sv}
+@file(design.tcl) 13: set CLK_PERIOD 10.0
+#@ End verbose source ../design.tcl
+@file(setup_paths.tcl) 20: if {![info exists DFT]}          { set DFT 1 }
+@file(setup_paths.tcl) 21: if {![info exists CLOCK_GATING]} { set CLOCK_GATING 0 }
+@file(setup_paths.tcl) 22: if {![info exists MACROS]}       { set MACROS {} }
+@file(setup_paths.tcl) 24: if {![info exists RING_LAYERS]}  { set RING_LAYERS {top Metal4 bottom Metal4 left Metal5 right Metal5} }
+@file(setup_paths.tcl) 25: set IP_DIR ../../ilf_fluxo/ip
+@file(setup_paths.tcl) 26: foreach m $MACROS {
+    if {![file exists $IP_DIR/$m/$m.lef]} {
+        error "macro $m nao encontrada em [file normalize $IP_DIR/$m]: rode ilf_atualiza (o fluxo traz as macros em ip/)"
+    }
+}
+@file(setup_paths.tcl) 34: if {[info exists PADS] && $PADS} {
+    set TOPO ${DESIGN}_TOP
+} else {
+    set TOPO $DESIGN
+}
+#@ End verbose source ../scripts/setup_paths.tcl
+@file(1_init_design.tcl) 4: foreach dir {dft reports outputs} {
+  file mkdir $dir
+}
+@file(1_init_design.tcl) 8: set_db init_hdl_search_path $HDL_DIR
+  Setting attribute of root '/': 'init_hdl_search_path' = ../rtl/rsa_apb
+@file(1_init_design.tcl) 15: read_mmmc ../constraints/${DESIGN}.mmmc.tcl
+  Setting attribute of root '/': 'is_read_mmmc_flow' = true
+Sourcing '../constraints/rsa_apb.mmmc.tcl' (Wed Dec 09 11:46:24 -03 2026)...
+#@ Begin verbose source ../constraints/rsa_apb.mmmc.tcl
+@file(rsa_apb.mmmc.tcl) 7: set TECH_DIR ../../gpdk045_workspace/gsclib045_all_v4.4
+@file(rsa_apb.mmmc.tcl) 10: create_library_set -name Slow1.0 -timing $TECH_DIR/gsclib045/timing/slow_vdd1v0_basicCells.lib
+@file(rsa_apb.mmmc.tcl) 11: create_library_set -name Fast1.0 -timing $TECH_DIR/gsclib045/timing/fast_vdd1v0_basicCells.lib 
+@file(rsa_apb.mmmc.tcl) 15: create_rc_corner -name QX -qrc_tech $TECH_DIR/gsclib045_tech/qrc/qx/gpdk045.tch 
+@file(rsa_apb.mmmc.tcl) 16: create_timing_condition -name Cond1 -library_sets Slow1.0
+@file(rsa_apb.mmmc.tcl) 17: create_timing_condition -name Cond2 -library_sets Fast1.0
+@file(rsa_apb.mmmc.tcl) 19: create_delay_corner -name Corner1 -timing_condition Cond1  -rc_corner QX
+@file(rsa_apb.mmmc.tcl) 20: create_delay_corner -name Corner2 -timing_condition Cond2 -rc_corner QX
+@file(rsa_apb.mmmc.tcl) 22: create_constraint_mode -name Functional -sdc_files ../constraints/rsa_apb_functional.sdc
+@file(rsa_apb.mmmc.tcl) 23: create_constraint_mode -name Redu_clock -sdc_files ../constraints/rsa_apb_redu_clock.sdc
+@file(rsa_apb.mmmc.tcl) 25: create_analysis_view -name AV1 -constraint_mode Functional -delay_corner Corner1
+@file(rsa_apb.mmmc.tcl) 26: create_analysis_view -name AV2 -constraint_mode Functional -delay_corner Corner2
+@file(rsa_apb.mmmc.tcl) 27: create_analysis_view -name AV3 -constraint_mode Redu_clock -delay_corner Corner1
+@file(rsa_apb.mmmc.tcl) 28: create_analysis_view -name AV4 -constraint_mode Redu_clock -delay_corner Corner2
+@file(rsa_apb.mmmc.tcl) 30: set_analysis_view -setup AV1 AV2 AV3 AV4 -hold AV1 AV2 AV3 AV4
+
+  Message Summary for Library slow_vdd1v0_basicCells.lib:
+  *******************************************************
+  Missing a function attribute in the output pin definition. [LBR-518]: 1
+  *******************************************************
+ 
+Info    : Created nominal operating condition. [LBR-412]
+        : Operating condition '_nominal_' was created for the PVT values (1.000000, 0.900000, 125.000000) in library 'slow_vdd1v0_basicCells.lib'.
+        : The nominal operating condition is represented, either by the nominal PVT values specified in the library source (via nom_process,nom_voltage and nom_temperature respectively), or by the default PVT values (1.0,1.0,1.0).
+Warning : Library cell has no output pins defined. [LBR-9]
+        : Library cell 'ANTENNA' must have an output pin.
+        : Add the missing output pin(s), then reload the library. Else the library cell will be marked as timing model i.e. unusable. Timing_model means that the cell does not have any defined function. If there is no output pin, Genus will mark library cell as unusable i.e. the attribute 'usable' will be marked to 'false' on the libcell. Therefore, the cell is not used for mapping and it will not be picked up from the library for synthesis. If you query the attribute 'unusable_reason' on the libcell; result will be: 'Library cell has no output pins.'Note: The message LBR-9 is only for the logical pins and not for the power_ground pins. Genus will depend upon the output function defined in the pin group (output pin) of the cell, to use it for mapping. The pg_pin will not have any function defined.
+Warning : Library cell has no output pins defined. [LBR-9]
+        : Library cell 'ANTENNA' must have an output pin.
+Warning : Library cell has no output pins defined. [LBR-9]
+        : Library cell 'DECAP10' must have an output pin.
+Warning : Library cell has no output pins defined. [LBR-9]
+        : Library cell 'DECAP10' must have an output pin.
+Warning : Library cell has no output pins defined. [LBR-9]
+        : Library cell 'DECAP2' must have an output pin.
+Warning : Library cell has no output pins defined. [LBR-9]
+        : Library cell 'DECAP2' must have an output pin.
+Warning : Library cell has no output pins defined. [LBR-9]
+        : Library cell 'DECAP3' must have an output pin.
+Warning : Library cell has no output pins defined. [LBR-9]
+        : Library cell 'DECAP3' must have an output pin.
+Warning : Library cell has no output pins defined. [LBR-9]
+        : Library cell 'DECAP4' must have an output pin.
+Warning : Library cell has no output pins defined. [LBR-9]
+        : Library cell 'DECAP4' must have an output pin.
+Warning : Library cell has no output pins defined. [LBR-9]
+        : Library cell 'DECAP5' must have an output pin.
+Warning : Library cell has no output pins defined. [LBR-9]
+        : Library cell 'DECAP5' must have an output pin.
+Warning : Library cell has no output pins defined. [LBR-9]
+        : Library cell 'DECAP6' must have an output pin.
+Warning : Library cell has no output pins defined. [LBR-9]
+        : Library cell 'DECAP6' must have an output pin.
+Warning : Library cell has no output pins defined. [LBR-9]
+        : Library cell 'DECAP7' must have an output pin.
+Warning : Library cell has no output pins defined. [LBR-9]
+        : Library cell 'DECAP7' must have an output pin.
+Warning : Library cell has no output pins defined. [LBR-9]
+        : Library cell 'DECAP8' must have an output pin.
+Warning : Library cell has no output pins defined. [LBR-9]
+        : Library cell 'DECAP8' must have an output pin.
+Warning : Library cell has no output pins defined. [LBR-9]
+        : Library cell 'DECAP9' must have an output pin.
+Warning : Library cell has no output pins defined. [LBR-9]
+        : Library cell 'DECAP9' must have an output pin.
+Info    : Set default library domain. [LBR-109]
+        : The default library domain is 'library_domain:Cond1'.
+#@ End verbose source ../constraints/rsa_apb.mmmc.tcl
+@file(1_init_design.tcl) 17: set lefs [list \
+	$LIB_DIR/gsclib045/lef/gsclib045_tech.lef \
+	$LIB_DIR/gsclib045/lef/gsclib045_macro.lef ]
+@file(1_init_design.tcl) 21: foreach m $MACROS { lappend lefs $IP_DIR/$m/$m.lef }
+@file(1_init_design.tcl) 22: read_physical -lef $lefs
+Info    : Via with no resistance will have a value of '0.0' assigned for resistance value. [PHYS-129]
+        : Via 'M2_M1_HV' has no resistance value.
+        : If this is the expected behavior, this message can be ignored.
+Info    : Via with no resistance will have a value of '0.0' assigned for resistance value. [PHYS-129]
+        : Via 'M2_M1_VV' has no resistance value.
+Info    : Via with no resistance will have a value of '0.0' assigned for resistance value. [PHYS-129]
+        : Via 'M2_M1_VH' has no resistance value.
+Info    : Via with no resistance will have a value of '0.0' assigned for resistance value. [PHYS-129]
+        : Via 'M2_M1_HH' has no resistance value.
+Info    : Via with no resistance will have a value of '0.0' assigned for resistance value. [PHYS-129]
+        : Via 'M2_M1_2x1_HV_E' has no resistance value.
+Info    : Via with no resistance will have a value of '0.0' assigned for resistance value. [PHYS-129]
+        : Via 'M2_M1_2x1_HV_W' has no resistance value.
+Info    : Via with no resistance will have a value of '0.0' assigned for resistance value. [PHYS-129]
+        : Via 'M2_M1_1x2_HV_N' has no resistance value.
+Info    : Via with no resistance will have a value of '0.0' assigned for resistance value. [PHYS-129]
+        : Via 'M2_M1_1x2_HV_S' has no resistance value.
+Info    : Via with no resistance will have a value of '0.0' assigned for resistance value. [PHYS-129]
+        : Via 'M3_M2_VH' has no resistance value.
+Info    : Via with no resistance will have a value of '0.0' assigned for resistance value. [PHYS-129]
+        : Via 'M3_M2_HH' has no resistance value.
+Info    : Via with no resistance will have a value of '0.0' assigned for resistance value. [PHYS-129]
+        : Via 'M3_M2_HV' has no resistance value.
+Info    : Via with no resistance will have a value of '0.0' assigned for resistance value. [PHYS-129]
+        : Via 'M3_M2_VV' has no resistance value.
+Info    : Via with no resistance will have a value of '0.0' assigned for resistance value. [PHYS-129]
+        : Via 'M3_M2_M_NH' has no resistance value.
+Info    : Via with no resistance will have a value of '0.0' assigned for resistance value. [PHYS-129]
+        : Via 'M3_M2_M_SH' has no resistance value.
+Info    : Via with no resistance will have a value of '0.0' assigned for resistance value. [PHYS-129]
+        : Via 'M3_M2_2x1_VH_E' has no resistance value.
+Info    : Via with no resistance will have a value of '0.0' assigned for resistance value. [PHYS-129]
+        : Via 'M3_M2_2x1_VH_W' has no resistance value.
+Info    : Via with no resistance will have a value of '0.0' assigned for resistance value. [PHYS-129]
+        : Via 'M3_M2_1x2_VH_N' has no resistance value.
+Info    : Via with no resistance will have a value of '0.0' assigned for resistance value. [PHYS-129]
+        : Via 'M3_M2_1x2_VH_S' has no resistance value.
+Info    : Via with no resistance will have a value of '0.0' assigned for resistance value. [PHYS-129]
+        : Via 'M4_M3_HV' has no resistance value.
+Info    : Via with no resistance will have a value of '0.0' assigned for resistance value. [PHYS-129]
+        : Via 'M4_M3_VV' has no resistance value.
+Warning : Maximum message print count reached. [MESG-11]
+        : Maximum print count of '20' reached for message 'PHYS-129'.
+
+  According to lef_library, there are total 11 routing layers [ V(5) / H(6) ]
+
+Warning : Physical cell not defined in library. [PHYS-279]
+        : The physical (LEF) cell DFF2RX1 cannot be found in library.
+        : Ensure that the proper library files are available and have been imported.
+Warning : Physical cell not defined in library. [PHYS-279]
+        : The physical (LEF) cell DFF2RX2 cannot be found in library.
+Warning : Physical cell not defined in library. [PHYS-279]
+        : The physical (LEF) cell DFF2X1 cannot be found in library.
+Warning : Physical cell not defined in library. [PHYS-279]
+        : The physical (LEF) cell DFF2X2 cannot be found in library.
+Warning : Physical cell not defined in library. [PHYS-279]
+        : The physical (LEF) cell DFF4RX1 cannot be found in library.
+Warning : Physical cell not defined in library. [PHYS-279]
+        : The physical (LEF) cell DFF4RX2 cannot be found in library.
+Warning : Physical cell not defined in library. [PHYS-279]
+        : The physical (LEF) cell DFF4X1 cannot be found in library.
+Warning : Physical cell not defined in library. [PHYS-279]
+        : The physical (LEF) cell DFF4X2 cannot be found in library.
+Warning : Physical cell not defined in library. [PHYS-279]
+        : The physical (LEF) cell FILL1 cannot be found in library.
+Warning : Physical cell not defined in library. [PHYS-279]
+        : The physical (LEF) cell FILL16 cannot be found in library.
+Warning : Physical cell not defined in library. [PHYS-279]
+        : The physical (LEF) cell FILL2 cannot be found in library.
+Warning : Physical cell not defined in library. [PHYS-279]
+        : The physical (LEF) cell FILL32 cannot be found in library.
+Warning : Physical cell not defined in library. [PHYS-279]
+        : The physical (LEF) cell FILL4 cannot be found in library.
+Warning : Physical cell not defined in library. [PHYS-279]
+        : The physical (LEF) cell FILL64 cannot be found in library.
+Warning : Physical cell not defined in library. [PHYS-279]
+        : The physical (LEF) cell FILL8 cannot be found in library.
+Warning : Physical cell not defined in library. [PHYS-279]
+        : The physical (LEF) cell FSWNX1 cannot be found in library.
+Warning : Physical cell not defined in library. [PHYS-279]
+        : The physical (LEF) cell FSWX1 cannot be found in library.
+Warning : Physical cell not defined in library. [PHYS-279]
+        : The physical (LEF) cell HSWDNX1 cannot be found in library.
+Warning : Physical cell not defined in library. [PHYS-279]
+        : The physical (LEF) cell HSWDX1 cannot be found in library.
+Warning : Physical cell not defined in library. [PHYS-279]
+        : The physical (LEF) cell HSWNX1 cannot be found in library.
+Warning : Maximum message print count reached. [MESG-11]
+        : Maximum print count of '20' reached for message 'PHYS-279'.
+#@ End verbose source ../scripts-genus/1_init_design.tcl
+@file(genus_script.tcl) 2: source ../scripts-genus/2_elaborate.tcl
+Sourcing '../scripts-genus/2_elaborate.tcl' (Wed Dec 09 11:46:24 -03 2026)...
+#@ Begin verbose source ../scripts-genus/2_elaborate.tcl
+@file(2_elaborate.tcl) 2: read_hdl -sv $HDL_FILES
+@file(2_elaborate.tcl) 3: elaborate $DESIGN
+  Libraries have 324 usable logic and 128 usable sequential lib-cells.
+Info    : Elaborating Design. [ELAB-1]
+        : Elaborating top-level block 'rsa_apb' from file '../rtl/rsa_apb/rsa_apb.sv'.
+Warning : Using default parameter value for module elaboration. [CDFG-818]
+        : Elaborating block 'rsa_apb' with default parameters value.
+Warning : Unreachable statements for case item. [CDFG-472]
+        : Case item 'default' in module 'rsa_apb_sequencer_LOAD_GAP1' in file '../rtl/rsa_apb/rsa_apb.sv' on line 341.
+Warning : Unreachable statements for case item. [CDFG-472]
+        : Case item 'default' in module 'rsa_core_mod_DATA_WIDTH32_RESET1_START1' in file '../rtl/rsa_apb/rsa_core.sv' on line 176.
+Warning : Unreachable statements for case item. [CDFG-472]
+        : Case item 'default' in module 'rsa_core_mod_DATA_WIDTH32_RESET1_START1' in file '../rtl/rsa_apb/rsa_core.sv' on line 251.
+Info    : Done Elaborating Design. [ELAB-3]
+        : Done elaborating 'rsa_apb'.
+Checking for source RTL...
+Check completed for source RTL.
+Running Unified Mux Engine Tricks...
+Completed Unified Mux Engine Tricks
+
+Stage: post_elab
+-------------------------------------------------------
+| Trick             | Accepts | Rejects | Runtime (s) | 
+-------------------------------------------------------
+| ume_constant_bmux |       0 |       0 |        0.00 | 
+| ume_merge         |       0 |       0 |        0.00 | 
+| ume_ssm           |       0 |       0 |        0.00 | 
+| ume_cse           |       1 |       0 |        0.00 | 
+| ume_shrink        |       0 |       0 |        0.00 | 
+| ume_sweep         |       0 |       0 |        0.00 | 
+| ume_constant_bmux |       0 |       0 |        0.00 | 
+| ume_merge         |       0 |       0 |        0.00 | 
+| ume_ssm           |       0 |       0 |        0.00 | 
+| ume_cse           |       0 |       0 |        0.00 | 
+| ume_shrink        |       0 |       0 |        0.00 | 
+| ume_sweep         |       0 |       0 |        0.00 | 
+-------------------------------------------------------
+Starting optimize datapath shifters [v1.0] (stage: post_elab, startdef: rsa_apb, recur: true)
+Completed optimize datapath shifters (accepts: 0, rejects: 0, runtime: 0.000s)
+Starting clip mux common data inputs [v1.0] (stage: post_elab, startdef: rsa_apb, recur: true)
+Completed clip mux common data inputs (accepts: 0, rejects: 0, runtime: 0.000s)
+Starting clip the non-user hierarchies [v2.0] (stage: post_elab, startdef: rsa_apb, recur: true)
+Completed clip the non-user hierarchies (accepts: 0, rejects: 0, runtime: 0.000s)
+Starting basic netlist cleanup [v1.0] (stage: post_elab, startdef: rsa_apb, recur: true)
+Completed basic netlist cleanup (accepts: 0, rejects: 0, runtime: 0.000s)
+
+Stage: post_elab
+--------------------------------------------------------------------
+| Transform                      | Accepts | Rejects | Runtime (s) | 
+--------------------------------------------------------------------
+| hlo_optimize_datapath_shifters |       0 |       0 |        0.00 | 
+| hlo_clip_mux_input             |       0 |       0 |        0.00 | 
+| hlo_clip                       |       0 |       0 |        0.00 | 
+| hlo_cleanup                    |       0 |       0 |        0.00 | 
+--------------------------------------------------------------------
+UM:   flow.cputime  flow.realtime  timing.setup.tns  timing.setup.wns  snapshot
+UM:*                                                                   elaborate
+#@ End verbose source ../scripts-genus/2_elaborate.tcl
+@file(genus_script.tcl) 3: source ../scripts-genus/3_dft.tcl
+Sourcing '../scripts-genus/3_dft.tcl' (Wed Dec 09 11:46:24 -03 2026)...
+#@ Begin verbose source ../scripts-genus/3_dft.tcl
+@file(3_dft.tcl) 2: if {!$DFT} { return }
+@file(3_dft.tcl) 4: set_db dft_scan_style muxed_scan
+  Setting attribute of root '/': 'dft_scan_style' = muxed_scan
+@file(3_dft.tcl) 5: set_db dft_identify_top_level_test_clocks true
+  Setting attribute of root '/': 'dft_identify_top_level_test_clocks' = true
+@file(3_dft.tcl) 6: set_db dft_identify_test_signals true
+  Setting attribute of root '/': 'dft_identify_test_signals' = true
+@file(3_dft.tcl) 10: set cria [expr {[llength [get_db ports -if {.base_name == scan_en}]] ? "" : "-create_port"}]
+@file(3_dft.tcl) 11: define_dft shift_enable -name test_signal1 -active high {*}$cria scan_en
+@file(3_dft.tcl) 12: set cria [expr {[llength [get_db ports -if {.base_name == scanin}]] ? "" : "-create_ports"}]
+@file(3_dft.tcl) 13: define_dft scan_chain -name scan_chain_1 -sdi scanin -sdo scanout -shift_enable test_signal1 {*}$cria
+@file(3_dft.tcl) 21: set_compatible_test_clocks -all
+No test clocks available.  Nothing to do.
+@file(3_dft.tcl) 23: check_dft_rules > dft/${DESIGN}-DFTcheck
+  Checking DFT rules for 'rsa_apb' module under 'muxed_scan' style
+
+Detected 0 DFT rule violation(s)
+    ... see the log file for more details
+  Number of user specified non-Scan registers:   0
+      Number of registers that fail DFT rules:   0
+      Number of registers that pass DFT rules: 710
+  Percentage of total registers that are scannable: 100%
+@file(3_dft.tcl) 24: check_design -multiple_driver
+
+
+ 	 Check Design Report (c)
+	 ------------------- 
+
+ Multidriven Port(s)/Pin(s)
+--------------------------
+
+No multidriven combinational pin in 'rsa_apb'
+
+No multidriven sequential pin in 'rsa_apb'
+
+No multidriven hierarchical pin in 'rsa_apb'
+
+No multidriven ports in 'rsa_apb'
+
+No multidriven unloaded nets in 'rsa_apb'
+
+  Done Checking the design.
+@file(3_dft.tcl) 26: report dft_registers > dft/${DESIGN}-DFTregs
+@file(3_dft.tcl) 27: report_dft_violations > dft/${DESIGN}-DFTViols
+#@ End verbose source ../scripts-genus/3_dft.tcl
+@file(genus_script.tcl) 4: source ../scripts-genus/4_syn_generic.tcl
+Sourcing '../scripts-genus/4_syn_generic.tcl' (Wed Dec 09 11:46:25 -03 2026)...
+#@ Begin verbose source ../scripts-genus/4_syn_generic.tcl
+@file(4_syn_generic.tcl) 1: set_db syn_generic_effort high
+  Setting attribute of root '/': 'syn_generic_effort' = high
+@file(4_syn_generic.tcl) 2: set_db syn_map_effort high
+  Setting attribute of root '/': 'syn_map_effort' = high
+@file(4_syn_generic.tcl) 3: set_db syn_opt_effort high
+  Setting attribute of root '/': 'syn_opt_effort' = high
+@file(4_syn_generic.tcl) 4: set_db use_tiehilo_const unique
+Error   : <Start> word is not recognized. [TUI-182] [set_db]
+        : 'use_tiehilo_const' is not a recognized object/attribute. Type 'help root:' to get a list of all supported objects and attributes.
+        : Check if the given <Start> word is a valid object_type, object or attribute.
+#@ End verbose source ../scripts-genus/4_syn_generic.tcl
+#@ End verbose source ../scripts/genus_script.tcl
+1
+Encountered problems processing file: ../scripts/genus_script.tcl
+WARNING: This version of the tool is 593 days old.
+
+Another Ctrl-C within 1 second will terminate the tool.
+CURRENT RESOURCES: RT {elapsed: 60s, ST: 7s, FG: 7s, CPU: 3.9%}, MEM {curr: 1.4G, peak: 1.4G, phys curr: 0.5G, phys peak: 0.5G}, SYS {load: 0.2, cpu: 20, total: 30.8G, free: 0.6G}
+Abnormal exit.

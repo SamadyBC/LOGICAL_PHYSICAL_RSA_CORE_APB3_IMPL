@@ -1,7 +1,7 @@
 (DELAYFILE
   (SDFVERSION  "OVI 3.0")
   (DESIGN      "rsa_apb")
-  (DATE        "Wed Nov 18 15:22:42 -03 2026")
+  (DATE        "Wed Dec 09 11:48:09 -03 2026")
   (VENDOR      "Cadence, Inc.")
   (PROGRAM     "Genus(TM) Synthesis Solution")
   (VERSION     "22.18-s061_1")
@@ -55309,5 +55309,9 @@
           (IOPATH A Y (::0.189) (::0.208))
         )
      )
+  )
+  (CELL
+     (CELLTYPE "TIEHI")
+     (INSTANCE tie_1_cell)
   )
 )

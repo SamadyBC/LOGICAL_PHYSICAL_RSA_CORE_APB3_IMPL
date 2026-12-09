@@ -1,0 +1,19 @@
+Pegasus 22.25-s003 e/Vajsb+dN/RtiwPsG3/Ag 2026-12-09 10:36:49 2206037 rock8
+Copyright 2023 Cadence Design Systems, Inc.
+All rights reserved worldwide.
+
+INFO:    Command Line Options: -lvs -dp 4 -check_schematic lvs_rsa_apb.rul
+INFO:    Launch host CPU: Model: Intel(R) Core(TM) i5-14500, OS: Rocky Linux release 8.10 (Green Obsidian), Logical cores: 20, Physical cores: 14, Cache: 24576 KB, CPU Speed: 2600 MHz
+         Launch host Memory: MemTotal: 31573 MB,  MemFree: 480 MB,  SwapTotal: 15979 MB,  SwapFree: 15977 MB,  VmallocTotal: 33554431 MB,  VmallocUsed: 105 MB
+INFO:    Current path: /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/pegasus/lvs
+INFO:    Run directory same as current path
+INFO:    Log directory: /home/aluno/Labs/implementacao-logica-fisica/ILF-pasta-compartilhada/ILF/rsa/pegasus/lvs/pegasus-1796823409-rock8-2206037
+INFO:    Status: Initializing as of 2026-12-09 10:37:49   Elapsed: 00:01:00
+ERROR:   Terminating run, failed to start utility process
+INFO:    Resource usage by worker at exit:
+                  CPU      Elapsed  Threads    CPU       Peak Total  Peak Active
+         Worker:  time[s]  time[s]  Allocated  usage[%]  Memory[MB]  Memory[MB]
+         Worker resource usage  summary: Total CPU[s]: 0  Run duration[s]: 78  Max peak memory[MB]: 0
+         Worker CPU utilization summary: 0 of 0 available CPU seconds (0.00%) with 0 average available CPUs
+
+Pegasus finished abnormally with exit code 1 -- see above for earlier errors. 2026-12-09 10:38:08

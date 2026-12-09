@@ -8,12 +8,11 @@ catch { setAnalysisMode -analysisType onChipVariation }
 catch { setAnalysisMode -checkType setup }
 catch { setAnalysisMode -clkSrcPath true }
 catch { setAnalysisMode -clockPropagation sdcControl }
-catch { setAnalysisMode -skew true }
 catch { setAnalysisMode -usefulSkew true }
 catch { setAnalysisMode -virtualIPO false }
 catch { setOptMode -opt_view_pruning_hold_views_active_list { AV1 AV2 AV3 AV4 } }
 catch { setOptMode -opt_view_pruning_setup_views_active_list { AV1 AV2 AV3 AV4 } }
-catch { setOptMode -opt_view_pruning_hold_views_persistent_list { AV4} }
+catch { setOptMode -opt_view_pruning_hold_views_persistent_list { AV4 AV3} }
 catch { setOptMode -opt_view_pruning_setup_views_persistent_list { AV1} }
 catch { setOptMode -opt_view_pruning_tdgr_setup_views_persistent_list { AV1} }
 catch { setOptMode -opt_view_pruning_hold_target_slack_auto_flow 0 }
@@ -23,6 +22,7 @@ catch { setOptMode -opt_drv true }
 catch { setOptMode -opt_resize_flip_flops true }
 catch { setOptMode -opt_preserve_all_sequential false }
 catch { setOptMode -opt_setup_target_slack 0 }
+catch { setPathGroupOptions default -late -slackAdjustment -0 }
 catch { setPathGroupOptions reg2reg -effortLevel high -weight 2 }
 catch { setPathGroupOptions reg2reg -late -slackAdjustment -0 }
 catch { setExtractRCMode  -effortLevel medium -engine postRoute -total_c_th 5 -relative_c_th 0.03 -coupling_c_th 3 }
@@ -31,7 +31,7 @@ catch {setNanoRouteMode -quiet -droutePostRouteSpreadWire "auto"}
 catch {setNanoRouteMode -quiet -drouteStartIteration 0}
 catch {setNanoRouteMode -quiet -drouteUseLefPinTaperRule true}
 catch {setNanoRouteMode -quiet -drouteUseMinSpacingForBlockage auto}
-catch {setNanoRouteMode -quiet -extractDesignSignature 117459443}
+catch {setNanoRouteMode -quiet -extractDesignSignature 108105915}
 catch {setNanoRouteMode -quiet -extractRcModelFile "${::IMEX::libVar}/misc/rc_model.bin"}
 catch {setNanoRouteMode -quiet -extractThirdPartyCompatible false}
 catch {setNanoRouteMode -quiet -grouteExpTdStdDelay 41.700000}
@@ -40,11 +40,9 @@ catch {setNanoRouteMode -quiet -routeExpDesignModeBottomRoutingLayer 1}
 catch {setNanoRouteMode -quiet -routeExpDesignModeTopRoutingLayer 4}
 catch {setNanoRouteMode -quiet -routeStrictlyHonorNonDefaultRule "false"}
 catch {setNanoRouteMode -quiet -routeWithSiPostRouteFix false}
-catch {setNanoRouteMode -quiet -timingEngine ".timing_file_1316826.tif.gz"}
+catch {setNanoRouteMode -quiet -timingEngine ".timing_file_2300297.tif.gz"}
 
-catch { setPlaceMode -macroPlaceMode 0 }
 catch { setIlmMode -keepHighFanoutPorts true -keepLoopBack false -keepInstInSdc false -keepFlatten true }
-catch { setActiveLogicViewMode -keepHighFanoutCriticalInsts false }
 catch { setUsefulSkewMode -opt_skew_eco_route false }
 catch { setDelayCalMode -enable_high_fanout true }
 catch { setDelayCalMode -eng_enablePrePlacedFlow false }
@@ -55,7 +53,6 @@ catch { setDelayCalMode -socv_accuracy_mode low }
 catch { setHierMode -disableArt false }
 catch { setHierMode -reportPostRouteArtTiming false }
 catch { setHierMode -trialRouteHonorReadOnly false }
-catch { setImportMode -config true }
 catch { setImportMode -discardFloatingVNets false }
 catch { setImportMode -keepEmptyModule true }
 catch { setSIMode -separate_delta_delay_on_data true }
